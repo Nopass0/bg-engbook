@@ -59,6 +59,20 @@ test("Cafe: recover after a rough start and decide which replacement to accept",
   expect(chooseReply(scenario, repaired, "black").current).toBe("new-coffee");
 });
 
+test("Hotel: clarify the entrance, or leave the booking unconfirmed", () => {
+  const scenario = scenarios["hotel-after-midnight"];
+  const start = startDialogue(scenario);
+  const uncertain = chooseReply(scenario, start, "vague");
+  expect(chooseReply(scenario, uncertain, "leave").current).toBe("unresolved");
+  const closed = chooseReply(scenario, uncertain, "recover");
+  expect(chooseReply(scenario, start, "clear").current).toBe(closed.current);
+  expect(chooseReply(scenario, closed, "assume").current).toBe("compromise");
+  const entry = chooseReply(scenario, closed, "ask");
+  const resolved = chooseReply(scenario, entry, "readback");
+  expect(resolved.current).toBe("resolved");
+  expect(undoReply(resolved)).toEqual(entry);
+});
+
 test("Parcel: the next step differs for replacement, refund and an unresolved return", () => {
   const p = scenarios["parcel-support"];
   const start = startDialogue(p);
