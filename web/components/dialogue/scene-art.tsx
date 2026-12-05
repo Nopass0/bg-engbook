@@ -1,0 +1,32 @@
+import type { Scenario } from "./model";
+import styles from "./practice.module.scss";
+
+export function SceneArt({ variant }: { variant: Scenario["visual"] }) {
+  const discord = variant === "discord";
+  return (
+    <svg
+      className={styles.art}
+      width="360" height="112" viewBox="0 0 360 112"
+      role="img"
+      aria-label={discord ? "Два участника чата и часы: нужно согласовать время" : "Два стакана у стойки: нужно согласовать, что добавить в кофе"}
+    >
+      <rect width="360" height="112" rx="18" fill={discord ? "#28244e" : "#422517"} />
+      {discord ? (
+        <g strokeLinecap="round" strokeLinejoin="round" strokeWidth="4" fill="none">
+          <path stroke="#c2b1ff" d="M32 25h87a8 8 0 0 1 8 8v24a8 8 0 0 1-8 8H83l-18 10v-10H32a8 8 0 0 1-8-8V33a8 8 0 0 1 8-8Z" />
+          <path stroke="#a7eeda" d="M241 42h86a8 8 0 0 1 8 8v24a8 8 0 0 1-8 8h-18v9l-17-9h-51a8 8 0 0 1-8-8V50a8 8 0 0 1 8-8Z" />
+          <path stroke="#c2b1ff" d="M47 44h56" /><path stroke="#a7eeda" d="M256 61h56" />
+          <circle cx="180" cy="56" r="27" stroke="#ffc496" /><path stroke="#ffc496" d="M180 42v15l10 5" />
+        </g>
+      ) : (
+        <g strokeLinecap="round" strokeLinejoin="round" strokeWidth="4" fill="none">
+          <path d="M44 86h272" stroke="#c78661" />
+          <path d="M81 42h63l-8 42H89L81 42Zm-4 0h71M91 58h43" stroke="#ffcb9f" />
+          <path d="M213 42h63l-8 42h-47l-8-42Zm-4 0h71M223 58h43" stroke="#f0d388" />
+          <path d="M102 33c-8-8 9-11 2-18m120 18c-8-8 9-11 2-18" stroke="#ffcb9f" />
+          <path d="M161 61h34m-9-9 9 9-9 9" stroke="#fc9e76" />
+        </g>
+      )}
+    </svg>
+  );
+}

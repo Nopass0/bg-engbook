@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { useState, type ReactNode } from "react";
 import { useQuery } from "@tanstack/react-query";
-import { LockKeyhole, ArrowLeftRight, Check, CircleHelp } from "lucide-react";
+import { LockKeyhole, ArrowLeftRight, Check, CircleHelp, Ellipsis } from "lucide-react";
 import { api, RequestError, session, unwrap } from "../lib/api";
 import { Button } from "./ui/button";
 import Loading from "./loading";
@@ -90,7 +90,7 @@ export function Rule({
           ))}
         </div>
       )}
-      <code lang="en">{lesson.formula}</code>
+      <code lang="en" tabIndex={0}>{lesson.formula}</code>
       <p>
         <RichText text={lesson.contrast} />
       </p>
@@ -110,14 +110,20 @@ export function Illustration({
   position?: string;
 }) {
   return (
-    <figure className="lesson-figure">
+    <figure className="lesson-figure" tabIndex={0} data-engbook-figure>
       <img
         src={src}
         alt={alt}
         loading="lazy"
         style={{ objectPosition: position }}
       />
-      <figcaption>{caption}</figcaption>
+      <figcaption className="figure-caption-actions">
+        <span>{caption}</span>
+        <button type="button" aria-label="Действия с иллюстрацией" aria-haspopup="menu"
+          className="figure-menu-button" data-engbook-context-trigger>
+          <Ellipsis size={18} aria-hidden="true" />
+        </button>
+      </figcaption>
     </figure>
   );
 }

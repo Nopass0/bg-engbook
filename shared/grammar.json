@@ -750,5 +750,73 @@
         "targets": ["просьба", "признание аргумента", "крайний срок"]
       }
     ]
+  },
+  "discord-chat": {
+    "title": "Discord Chat English",
+    "rule": "Зайдите в голосовой канал, вежливо уточните детали и подтвердите встречу без путаницы.",
+    "formula": "Can / Could + you + base verb …?",
+    "example": "Could you resend the link, please?",
+    "example2": "Are we still on for Friday?",
+    "negative": "I can’t hear you. Let’s switch to text.",
+    "question": "Can you hear me now?",
+    "term": "voice channel",
+    "translation": "голосовой канал",
+    "memory": "Слышно? Что сделать? Когда встречаемся?",
+    "contrast": "[[Can you resend the link?]] — нормально среди знакомых. [[Could you resend the link, please?]] — мягче при обращении к модератору. После **can** и **could** нужна основная форма: **resend**, не **to resend**.",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "Модератор не знаком с вами. Как мягко попросить отправить ссылку повторно?",
+        "answer": "Could you resend the link, please?",
+        "options": [
+          "Resend it.",
+          "Could you resend the link, please?",
+          "Could you to resend the link?"
+        ]
+      },
+      {
+        "kind": "text",
+        "prompt": "Вставьте одно слово для уточнения времени: Is that your ___ or mine?",
+        "answer": "time"
+      },
+      {
+        "kind": "order",
+        "prompt": "Соберите вопрос: «Меня теперь слышно?»",
+        "answer": "Can you hear me now?",
+        "options": [
+          "me",
+          "hear",
+          "now?",
+          "you",
+          "Can"
+        ]
+      },
+      {
+        "kind": "match",
+        "prompt": "Свяжите три ситуации с подходящей репликой.",
+        "answer": "Can you unmute?|Let’s switch to text.|Either works for me.",
+        "options": [
+          "Either works for me.",
+          "Let’s switch to text.",
+          "Can you unmute?"
+        ],
+        "targets": [
+          "Микрофон выключен",
+          "Голосовой канал прерывается",
+          "Вам подходят оба из двух дней"
+        ]
+      },
+      {
+        "kind": "choice",
+        "prompt": "Лина живёт в другом часовом поясе. Как лучше подтвердить договорённость одной репликой?",
+        "answer": "Friday at 19:00 UTC, right?",
+        "options": [
+          "Friday at 19:00 UTC, right?",
+          "At seven, right?",
+          "See you later."
+        ]
+      }
+    ]
   }
 }

@@ -1,0 +1,85 @@
+.scene {
+  overflow: hidden;
+  border-radius: 18px;
+  margin: 0;
+  background: #252d51;
+  color: #fff2d1;
+}
+.scene img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 840 / 304;
+  object-fit: contain;
+}
+.scene figcaption {
+  padding: .85rem 1rem;
+  line-height: 1.5;
+}
+.switches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .55rem;
+  margin-block: .85rem;
+}
+.switch {
+  max-width: 100%;
+  cursor: pointer;
+  color: inherit;
+  background: transparent;
+  padding: .55rem .75rem;
+  border: 1px solid currentColor;
+  border-radius: .75rem;
+  text-align: left;
+}
+.switch[aria-pressed="true"] {
+  color: #20264a;
+  background: #bdb6ff;
+  border-color: #bdb6ff;
+}
+.switch:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+.pattern {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 1rem;
+  align-items: center;
+}
+.pattern img {
+  width: 100%;
+  max-height: 17rem;
+  object-fit: contain;
+  background: #252d51;
+  border-radius: 14px;
+}
+.deck {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  gap: 1rem;
+  margin-block-start: 1rem;
+}
+.word {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, currentColor 25%, transparent);
+  border-radius: 15px;
+}
+.word img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+.wordBody {
+  padding: .8rem;
+  overflow-wrap: anywhere;
+}
+.wordBody p {
+  margin: .5rem 0;
+}
+.word summary {
+  cursor: pointer;
+  font-weight: 650;
+}

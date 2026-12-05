@@ -1,10 +1,11 @@
 import { t } from "elysia";
 import { requestDecision } from "@/fast";
 import { ApiError } from "@/http";
+import { hasExtraToAfterDiscordModal } from "./free-answer-checks";
 
 export const feedbackMode = t.UnionEnum(["rule", "diagnosis", "identify"]);
 type Mode = typeof feedbackMode.static;
-type Exercise = { prompt: string; criteria: string };
+type Exercise = { prompt: string; criteria: string; formCheck?: string };
 type Verdict = "fits" | "revise" | "unclear";
 type Feedback = { verdict: Verdict; title: string; message: string };
 
@@ -24,7 +25,7 @@ const diagnosisHelp = {
   ],
   verb_form: [
     "Проверьте форму основного глагола",
-    "Посмотрите, какая форма требуется после вспомогательного глагола. После did нужна основная форма.",
+    "Проверьте форму глагола после вспомогательного или модального глагола. Сравните её с критериями ниже.",
   ],
   time_reference: [
     "Проверьте точку отсчёта",
@@ -92,6 +93,17 @@ export async function reviewAnswer(
   answer: string,
   mode: Mode,
 ): Promise<Feedback> {
+  if (
+    mode !== "identify" &&
+    exercise.formCheck === "discord-bare-infinitive" &&
+    hasExtraToAfterDiscordModal(answer)
+  )
+    return {
+      verdict: "revise",
+      title: "Уберите лишнее to",
+      message:
+        "Правило главы: после can you, could you и let’s нужен глагол без to. Например: «Could you resend the link?»",
+    };
   const state = {
     task: exercise.prompt,
     required: exercise.criteria,
@@ -146,7 +158,8 @@ export async function reviewAnswer(
             ? "unclear"
             : "revise",
       title,
-      message,
+      message:
+        selected.key === "verb_form" ? `${message} ${exercise.criteria}` : message,
     };
   }
   const selected = await pick(
