@@ -1,0 +1,10 @@
+.env
+.dm/
+.local/
+node_modules/
+.next/
+target/
+models/
+*.tsbuildinfo
+web/public/chapter-icons/
+web/next-env.d.ts

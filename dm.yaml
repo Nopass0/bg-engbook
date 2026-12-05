@@ -1,0 +1,32 @@
+version: 1
+project_name: ENGBOOK
+services:
+  fast:
+    path: ./fastservice
+    language: rust
+    run: cargo run
+    watch: true
+    restart_on_change: true
+    order: 10
+  api:
+    path: ./server
+    language: bun
+    run: bun dev.ts
+    watch: false
+    order: 20
+  web:
+    path: ./web
+    language: nextjs
+    run: bun run dev
+    watch: false
+    order: 30
+aliases:
+  check: bun run check
+  models: bun run models
+  chapters: bun web/scripts/chapters.ts
+  admin: bun scripts/admin.ts
+  smoke: bun server/smoke.ts
+  diagrams: bun web/scripts/diagrams.ts
+  decision: bun scripts/decision-model.ts
+  decision-setup: powershell -NoProfile -File scripts/setup-decision.ps1
+  study: bun server/study-smoke.ts

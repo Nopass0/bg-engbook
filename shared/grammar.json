@@ -1,0 +1,754 @@
+{
+  "present-simple": {
+    "title": "Present Simple",
+    "rule": "Регулярные действия и факты",
+    "example": "I work here.",
+    "example2": "She works here.",
+    "formula": "do/does + V",
+    "term": "every day",
+    "memory": "план/расписание",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "I usually ___ tea.",
+        "options": ["drink", "am drinking"],
+        "answer": "drink"
+      },
+      {
+        "kind": "text",
+        "prompt": "Запишите формулу целиком: Present Simple",
+        "answer": "do/does + V"
+      },
+      {
+        "kind": "order",
+        "prompt": "Соберите предложение",
+        "answer": "I work here",
+        "options": ["here", "work", "I"]
+      },
+      {
+        "kind": "match",
+        "prompt": "Соотнесите примеры и ситуации",
+        "targets": ["Утверждение", "Вопрос", "Отрицание"],
+        "options": ["She doesn’t work.", "Does she work?", "She works."],
+        "answer": "She works.|Does she work?|She doesn’t work."
+      }
+    ],
+    "negative": "She doesn’t work on Sundays.",
+    "question": "Does she work here?",
+    "contrast": "После does основной глагол возвращается к форме work. Для расписания: The train leaves at six.",
+    "translation": "каждый день"
+  },
+  "present-continuous": {
+    "title": "Present Continuous",
+    "rule": "Действие в процессе или временная ситуация",
+    "example": "I am working now.",
+    "example2": "She is working now.",
+    "formula": "am/is/are + V-ing",
+    "term": "right now",
+    "memory": "кадр в движении",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "Look! It ___ outside.",
+        "options": ["rains", "is raining"],
+        "answer": "is raining"
+      },
+      {
+        "kind": "text",
+        "prompt": "Запишите формулу целиком: Present Continuous",
+        "answer": "am/is/are + V-ing"
+      },
+      {
+        "kind": "order",
+        "prompt": "Соберите предложение",
+        "answer": "I am working now",
+        "options": ["now", "working", "am", "I"]
+      },
+      {
+        "kind": "choice",
+        "prompt": "They ___ a new app this month.",
+        "options": ["tries", "are trying"],
+        "answer": "are trying"
+      }
+    ],
+    "negative": "I am not working today.",
+    "question": "Are you working now?",
+    "contrast": "Глаголы состояния вроде know и believe обычно употребляются в Simple. Сравните I know her и I’m talking to her.",
+    "translation": "прямо сейчас"
+  },
+  "present-perfect": {
+    "title": "Present Perfect",
+    "rule": "Прошлое с результатом или опытом к настоящему",
+    "example": "I have lost my keys.",
+    "example2": "She has lost her keys.",
+    "formula": "have/has + V3",
+    "term": "already",
+    "memory": "результат сейчас",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "I can’t get in. I ___ my keys.",
+        "options": ["have lost", "lost yesterday"],
+        "answer": "have lost"
+      },
+      {
+        "kind": "text",
+        "prompt": "Запишите формулу целиком: Present Perfect",
+        "answer": "have/has + V3"
+      },
+      {
+        "kind": "order",
+        "prompt": "Соберите предложение",
+        "answer": "I have lost my keys",
+        "options": ["keys", "my", "lost", "have", "I"]
+      },
+      {
+        "kind": "match",
+        "prompt": "Соотнесите примеры и ситуации",
+        "targets": ["Опыт", "Результат", "Событие вчера"],
+        "options": [
+          "I went to Rome yesterday.",
+          "I’ve lost my ticket.",
+          "I’ve been to Rome."
+        ],
+        "answer": "I’ve been to Rome.|I’ve lost my ticket.|I went to Rome yesterday."
+      }
+    ],
+    "negative": "I haven’t found them yet.",
+    "question": "Have you seen my keys?",
+    "contrast": "Названный завершённый момент (yesterday, in 2023) обычно требует Past Simple. Сравните I lost them yesterday и I’ve lost them, so I can’t open the door.",
+    "translation": "уже"
+  },
+  "present-perfect-continuous": {
+    "title": "Present Perfect Continuous",
+    "rule": "Длительность процесса до настоящего",
+    "example": "I have been reading for an hour.",
+    "example2": "She has been reading for an hour.",
+    "formula": "have/has been + V-ing",
+    "term": "for an hour",
+    "memory": "нить до сейчас",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "I’m tired. I ___ all morning.",
+        "options": ["will be running", "have been running"],
+        "answer": "have been running"
+      },
+      {
+        "kind": "text",
+        "prompt": "Запишите формулу целиком: Present Perfect Continuous",
+        "answer": "have/has been + V-ing"
+      },
+      {
+        "kind": "order",
+        "prompt": "Соберите предложение",
+        "answer": "I have been reading for an hour",
+        "options": ["hour", "an", "for", "reading", "been", "have", "I"]
+      },
+      {
+        "kind": "choice",
+        "prompt": "Choose the time phrase: I’ve been here ___ Monday.",
+        "options": ["for", "since"],
+        "answer": "since"
+      }
+    ],
+    "negative": "She hasn’t been sleeping well.",
+    "question": "How long have you been reading?",
+    "contrast": "Perfect Simple часто подчёркивает результат (I’ve read three pages), а Continuous — длительность или недавние следы процесса (I’ve been reading all morning).",
+    "translation": "в течение часа"
+  },
+  "past-simple": {
+    "title": "Past Simple",
+    "rule": "Завершённое событие в прошлом",
+    "example": "I worked yesterday.",
+    "example2": "She worked yesterday.",
+    "formula": "V2; did + V",
+    "term": "yesterday",
+    "memory": "точка в прошлом",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "They ___ us yesterday.",
+        "options": ["visited", "have visited"],
+        "answer": "visited"
+      },
+      {
+        "kind": "text",
+        "prompt": "Запишите формулу целиком: Past Simple",
+        "answer": "V2; did + V"
+      },
+      {
+        "kind": "order",
+        "prompt": "Соберите предложение",
+        "answer": "I worked yesterday",
+        "options": ["yesterday", "worked", "I"]
+      },
+      {
+        "kind": "match",
+        "prompt": "Соотнесите примеры и ситуации",
+        "targets": ["Утверждение", "Вопрос", "Отрицание"],
+        "options": [
+          "He didn’t get a message.",
+          "Did he get a message?",
+          "He got a message."
+        ],
+        "answer": "He got a message.|Did he get a message?|He didn’t get a message."
+      }
+    ],
+    "negative": "She didn’t work yesterday.",
+    "question": "Did you work yesterday?",
+    "contrast": "После did употребляется начальная форма. У be отдельные формы was и were. У неправильных глаголов проверьте V2: go → went.",
+    "translation": "вчера"
+  },
+  "past-continuous": {
+    "title": "Past Continuous",
+    "rule": "Процесс в конкретный момент в прошлом",
+    "example": "I was cooking at six.",
+    "example2": "They were cooking at six.",
+    "formula": "was/were + V-ing",
+    "term": "at six yesterday",
+    "memory": "фон сцены",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "At six yesterday, I ___ dinner.",
+        "options": ["am cooking", "was cooking"],
+        "answer": "was cooking"
+      },
+      {
+        "kind": "text",
+        "prompt": "Запишите формулу целиком: Past Continuous",
+        "answer": "was/were + V-ing"
+      },
+      {
+        "kind": "order",
+        "prompt": "Соберите предложение",
+        "answer": "I was cooking at six",
+        "options": ["six", "at", "cooking", "was", "I"]
+      },
+      {
+        "kind": "match",
+        "prompt": "Соотнесите примеры и ситуации",
+        "targets": ["Фон", "Короткое событие"],
+        "options": ["The lights went out.", "I was reading."],
+        "answer": "I was reading.|The lights went out."
+      }
+    ],
+    "negative": "I wasn’t cooking at six.",
+    "question": "Were you cooking when I called?",
+    "contrast": "Длительное действие задаёт фон. Короткое событие на этом фоне обычно передаётся Past Simple: I was cooking when you called.",
+    "translation": "в шесть вчера"
+  },
+  "past-perfect": {
+    "title": "Past Perfect",
+    "rule": "Действие уже завершилось к моменту в прошлом",
+    "example": "The train had left before I arrived.",
+    "example2": "She had left before I arrived.",
+    "formula": "had + V3",
+    "term": "by then",
+    "memory": "раньше прошлого",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "When we arrived, the show ___ already ___.",
+        "options": ["had / started", "has / started"],
+        "answer": "had / started"
+      },
+      {
+        "kind": "text",
+        "prompt": "Запишите формулу целиком: Past Perfect",
+        "answer": "had + V3"
+      },
+      {
+        "kind": "order",
+        "prompt": "Соберите предложение",
+        "answer": "The train had left before I arrived",
+        "options": ["arrived", "I", "before", "left", "had", "train", "The"]
+      },
+      {
+        "kind": "choice",
+        "prompt": "I couldn’t pay because I ___ my wallet at home.",
+        "options": ["will have left", "had left"],
+        "answer": "had left"
+      }
+    ],
+    "negative": "The train hadn’t left yet.",
+    "question": "Had the train left when you arrived?",
+    "contrast": "Когда порядок уже ясен из before или after, Past Simple часто достаточно. Past Perfect делает более ранний результат явным.",
+    "translation": "к тому моменту"
+  },
+  "past-perfect-continuous": {
+    "title": "Past Perfect Continuous",
+    "rule": "Длительность процесса до точки в прошлом",
+    "example": "I had been waiting for an hour before the train came.",
+    "example2": "She had been waiting before I arrived.",
+    "formula": "had been + V-ing",
+    "term": "for an hour before",
+    "memory": "длинный фон",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "He was muddy because he ___ football.",
+        "options": ["has been playing", "had been playing"],
+        "answer": "had been playing"
+      },
+      {
+        "kind": "text",
+        "prompt": "Запишите формулу целиком: Past Perfect Continuous",
+        "answer": "had been + V-ing"
+      },
+      {
+        "kind": "order",
+        "prompt": "Соберите предложение",
+        "answer": "I had been waiting for an hour before the train came",
+        "options": [
+          "came",
+          "train",
+          "the",
+          "before",
+          "hour",
+          "an",
+          "for",
+          "waiting",
+          "been",
+          "had",
+          "I"
+        ]
+      },
+      {
+        "kind": "choice",
+        "prompt": "The kitchen smelled of garlic. Sam ___.",
+        "options": ["will be cooking", "had been cooking"],
+        "answer": "had been cooking"
+      }
+    ],
+    "negative": "She hadn’t been waiting for long.",
+    "question": "How long had you been waiting before the train came?",
+    "contrast": "Для результата удобно had + V3, для длительности и причины — had been + V-ing: He was tired because he had been working.",
+    "translation": "в течение часа до"
+  },
+  "future-simple": {
+    "title": "Future Simple",
+    "rule": "Решение в момент речи, обещание или прогноз",
+    "example": "I will call you.",
+    "example2": "She will call you.",
+    "formula": "will + V",
+    "term": "probably",
+    "memory": "решение сейчас",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "The phone is ringing. I ___ it.",
+        "options": ["will answer", "answered"],
+        "answer": "will answer"
+      },
+      {
+        "kind": "text",
+        "prompt": "Запишите формулу целиком: Future Simple",
+        "answer": "will + V"
+      },
+      {
+        "kind": "order",
+        "prompt": "Соберите предложение",
+        "answer": "I will call you",
+        "options": ["you", "call", "will", "I"]
+      },
+      {
+        "kind": "choice",
+        "prompt": "Can someone carry this? — Sure, I ___.",
+        "options": ["helped", "will help"],
+        "answer": "will help"
+      }
+    ],
+    "negative": "I won’t forget.",
+    "question": "Will you call me?",
+    "contrast": "Will подходит для обещания и реакции в момент речи. Для заранее принятого решения часто выбирают going to.",
+    "translation": "вероятно"
+  },
+  "future-continuous": {
+    "title": "Future Continuous",
+    "rule": "Процесс в определённый момент в будущем",
+    "example": "I will be working at noon.",
+    "example2": "She will be working at noon.",
+    "formula": "will be + V-ing",
+    "term": "this time tomorrow",
+    "memory": "кадр завтра",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "This time tomorrow, we ___ over the sea.",
+        "options": ["were flying", "will be flying"],
+        "answer": "will be flying"
+      },
+      {
+        "kind": "text",
+        "prompt": "Запишите формулу целиком: Future Continuous",
+        "answer": "will be + V-ing"
+      },
+      {
+        "kind": "order",
+        "prompt": "Соберите предложение",
+        "answer": "I will be working at noon",
+        "options": ["noon", "at", "working", "be", "will", "I"]
+      },
+      {
+        "kind": "choice",
+        "prompt": "Don’t call at ten. I ___ my exam then.",
+        "options": ["will have taken", "will be taking"],
+        "answer": "will be taking"
+      }
+    ],
+    "negative": "I won’t be working at noon.",
+    "question": "Will you be working at noon?",
+    "contrast": "Спросите Will you be using the car tonight?, чтобы узнать о планах собеседника без просьбы изменить их.",
+    "translation": "завтра в это время"
+  },
+  "future-perfect": {
+    "title": "Future Perfect",
+    "rule": "Результат к сроку в будущем",
+    "example": "I will have finished by noon.",
+    "example2": "She will have finished by noon.",
+    "formula": "will have + V3",
+    "term": "by noon",
+    "memory": "результат к сроку",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "By Friday, they ___ the report.",
+        "options": ["will have finished", "had finished"],
+        "answer": "will have finished"
+      },
+      {
+        "kind": "text",
+        "prompt": "Запишите формулу целиком: Future Perfect",
+        "answer": "will have + V3"
+      },
+      {
+        "kind": "order",
+        "prompt": "Соберите предложение",
+        "answer": "I will have finished by noon",
+        "options": ["noon", "by", "finished", "have", "will", "I"]
+      },
+      {
+        "kind": "match",
+        "prompt": "Соотнесите примеры и ситуации",
+        "targets": ["Итог к пятнице", "Действие до пятницы"],
+        "options": [
+          "I’ll keep it until Friday.",
+          "I’ll have sent it by Friday."
+        ],
+        "answer": "I’ll have sent it by Friday.|I’ll keep it until Friday."
+      }
+    ],
+    "negative": "I won’t have finished by noon.",
+    "question": "Will you have finished by noon?",
+    "contrast": "By noon задаёт крайний срок. Until noon указывает, что действие продолжается до полудня.",
+    "translation": "к полудню"
+  },
+  "future-perfect-continuous": {
+    "title": "Future Perfect Continuous",
+    "rule": "Длительность процесса к моменту в будущем",
+    "example": "I will have been teaching for ten years by June.",
+    "example2": "She will have been teaching for ten years by June.",
+    "formula": "will have been + V-ing",
+    "term": "for ten years by June",
+    "memory": "длительность к сроку",
+    "premium": true,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "By June, I ___ here for ten years.",
+        "options": [
+          "have been working since yesterday",
+          "will have been working"
+        ],
+        "answer": "will have been working"
+      },
+      {
+        "kind": "text",
+        "prompt": "Запишите формулу целиком: Future Perfect Continuous",
+        "answer": "will have been + V-ing"
+      },
+      {
+        "kind": "order",
+        "prompt": "Соберите предложение",
+        "answer": "I will have been teaching for ten years by June",
+        "options": [
+          "June",
+          "by",
+          "years",
+          "ten",
+          "for",
+          "teaching",
+          "been",
+          "have",
+          "will",
+          "I"
+        ]
+      },
+      {
+        "kind": "choice",
+        "prompt": "By September, Jo ___ at the same school for five years.",
+        "options": ["was working", "will have been working"],
+        "answer": "will have been working"
+      }
+    ],
+    "negative": "She won’t have been teaching for ten years by June.",
+    "question": "How long will you have been teaching by June?",
+    "contrast": "Здесь важен накопленный срок процесса, а не итоговая выполненная задача. Обычные ориентиры — for + период и by + будущая дата.",
+    "translation": "в течение десяти лет к июню"
+  },
+  "going-to": {
+    "title": "Be going to",
+    "rule": "Заранее принятое намерение или вывод из признаков",
+    "example": "I am going to travel.",
+    "example2": "She is going to travel.",
+    "formula": "am/is/are going to + V",
+    "term": "Look at those clouds!",
+    "memory": "план или видимый признак",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "Look at those clouds! It ___.",
+        "options": ["is going to rain", "rained"],
+        "answer": "is going to rain"
+      },
+      {
+        "kind": "text",
+        "prompt": "Запишите формулу целиком: Be going to",
+        "answer": "am/is/are going to + V"
+      },
+      {
+        "kind": "order",
+        "prompt": "Соберите предложение",
+        "answer": "I am going to travel",
+        "options": ["travel", "to", "going", "am", "I"]
+      },
+      {
+        "kind": "choice",
+        "prompt": "We bought the paint yesterday. We ___ the kitchen this weekend.",
+        "options": ["painted", "are going to paint"],
+        "answer": "are going to paint"
+      }
+    ],
+    "negative": "I’m not going to travel.",
+    "question": "Are you going to travel?",
+    "contrast": "Going to выражает намерение и прогноз на основе признаков. Для договорённости с точным временем удобно Present Continuous: I’m meeting Anna at six.",
+    "translation": "посмотри на эти облака"
+  },
+  "first-steps": {
+    "title": "First Steps",
+    "rule": "Представьтесь и спросите имя собеседника",
+    "formula": "I am · you are · he/she is",
+    "example": "I’m Mia.",
+    "example2": "She is my teacher.",
+    "negative": "I’m not from London.",
+    "question": "Are you new here?",
+    "term": "nice to meet you",
+    "translation": "приятно познакомиться",
+    "memory": "Смена значка на бейдже меняет форму be",
+    "contrast": "Выберите форму по подлежащему: [[I am Mia.]] · [[You are new here.]] · [[She is my teacher.]]",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "Hi, I ___ Mia.",
+        "answer": "am",
+        "options": ["are", "am", "is"]
+      },
+      {
+        "kind": "text",
+        "prompt": "Напишите полную форму I’m.",
+        "answer": "I am"
+      },
+      {
+        "kind": "order",
+        "prompt": "Соберите вопрос",
+        "answer": "Are you new here",
+        "options": ["here", "new", "you", "Are"]
+      },
+      {
+        "kind": "match",
+        "prompt": "Соотнесите подлежащее и форму",
+        "answer": "am|are|is",
+        "options": ["is", "am", "are"],
+        "targets": ["I", "you", "she"]
+      }
+    ]
+  },
+  "survival-questions": {
+    "title": "Survival Questions",
+    "rule": "Задайте вопрос в дороге или на стойке",
+    "formula": "Wh-word + be/do + subject",
+    "example": "Where is the station?",
+    "example2": "How much is the ticket?",
+    "negative": "I don’t know the way.",
+    "question": "Could you show me on the map?",
+    "term": "excuse me",
+    "translation": "извините, простите",
+    "memory": "Сначала вопросительное слово, затем короткое ядро",
+    "contrast": "[[Where is the station?]] содержит be. [[Where do you live?]] использует do, потому что основной глагол — live.",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "___ is the station?",
+        "answer": "Where",
+        "options": ["When", "Where", "How much"]
+      },
+      {
+        "kind": "text",
+        "prompt": "Вставьте помощник: When ___ the train leave?",
+        "answer": "does"
+      },
+      {
+        "kind": "order",
+        "prompt": "Соберите просьбу",
+        "answer": "Could you help me",
+        "options": ["me", "help", "you", "Could"]
+      },
+      {
+        "kind": "match",
+        "prompt": "Найдите слово для каждого вопроса",
+        "answer": "where|when|how much",
+        "options": ["when", "how much", "where"],
+        "targets": ["место", "время", "цена"]
+      }
+    ]
+  },
+  "linking-ideas": {
+    "title": "Linking Ideas",
+    "rule": "Свяжите причину, контраст и результат",
+    "formula": "although + clause · despite + noun/–ing",
+    "example": "Although it was late, we stayed.",
+    "example2": "Despite the rain, we stayed.",
+    "negative": "It wasn’t dry, but we stayed.",
+    "question": "Why did we stay despite the rain?",
+    "term": "on the other hand",
+    "translation": "с другой стороны",
+    "memory": "Although открывает предложение, despite берёт группу",
+    "contrast": "[[Although it rained, we stayed.]] и [[Despite the rain, we stayed.]] описывают один контраст разными способами.",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "___ it was cold, we opened the window.",
+        "answer": "Although",
+        "options": ["Despite", "Although"]
+      },
+      {
+        "kind": "text",
+        "prompt": "Вставьте одно слово: ___ the cold, we opened the window.",
+        "answer": "Despite"
+      },
+      {
+        "kind": "order",
+        "prompt": "Соберите предложение",
+        "answer": "Although it was late we stayed",
+        "options": ["stayed", "we", "late", "was", "it", "Although"]
+      },
+      {
+        "kind": "match",
+        "prompt": "Соотнесите связь и слово",
+        "answer": "because|so|although",
+        "options": ["although", "because", "so"],
+        "targets": ["причина", "результат", "контраст"]
+      }
+    ]
+  },
+  "academic-hedging": {
+    "title": "Academic Hedging",
+    "rule": "Ограничьте силу вывода по доказательствам",
+    "formula": "may/might + V · appears to + V · suggests that…",
+    "example": "The results suggest that the change may help.",
+    "example2": "The difference appears to be temporary.",
+    "negative": "The evidence does not establish causation.",
+    "question": "Could another factor explain the change?",
+    "term": "the evidence suggests",
+    "translation": "данные позволяют предположить",
+    "memory": "Отрегулируйте силу утверждения по качеству доказательств",
+    "contrast": "[[The study proves that…]] звучит гораздо сильнее, чем [[The study suggests that…]]. Выбирайте формулировку в зависимости от данных.",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "Выберите осторожный вывод из наблюдения.",
+        "answer": "The change may have helped.",
+        "options": [
+          "The change definitely caused it.",
+          "The change may have helped."
+        ]
+      },
+      {
+        "kind": "text",
+        "prompt": "Дополните: The results ___ that another factor could matter.",
+        "answer": "suggest"
+      },
+      {
+        "kind": "order",
+        "prompt": "Постройте осторожную формулировку",
+        "answer": "The difference appears to be temporary",
+        "options": ["temporary", "be", "to", "appears", "difference", "The"]
+      },
+      {
+        "kind": "match",
+        "prompt": "Соотнесите функцию и форму",
+        "answer": "may|within this sample|proves",
+        "options": ["proves", "may", "within this sample"],
+        "targets": ["осторожность", "граница", "сильное утверждение"]
+      }
+    ]
+  },
+  "register-and-nuance": {
+    "title": "Register and Nuance",
+    "rule": "Передайте одну просьбу с разной степенью дистанции",
+    "formula": "direct request · modal request · mitigated disagreement",
+    "example": "Would you mind sending the revised plan?",
+    "example2": "I see the point, though I’m not sure it applies here.",
+    "negative": "I wouldn’t frame it quite like that.",
+    "question": "Could we revisit that assumption?",
+    "term": "I take your point",
+    "translation": "я понимаю вашу мысль",
+    "memory": "Меняйте дистанцию и прямоту отдельно",
+    "contrast": "[[Send the draft today.]] и [[Could you send the draft today?]] одинаково сообщают срок, но по-разному управляют отношениями.",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "Выберите ясную и вежливую просьбу со сроком.",
+        "answer": "Could you send the draft by noon?",
+        "options": ["Send whenever.", "Could you send the draft by noon?"]
+      },
+      {
+        "kind": "text",
+        "prompt": "Дополните смягчённое несогласие: I take your ___.",
+        "answer": "point"
+      },
+      {
+        "kind": "order",
+        "prompt": "Соберите нейтральный вопрос",
+        "answer": "Could we revisit that assumption",
+        "options": ["assumption", "that", "revisit", "we", "Could"]
+      },
+      {
+        "kind": "match",
+        "prompt": "Соотнесите функцию и начало фразы",
+        "answer": "Could you…?|I take your point…|by noon",
+        "options": ["by noon", "I take your point…", "Could you…?"],
+        "targets": ["просьба", "признание аргумента", "крайний срок"]
+      }
+    ]
+  }
+}

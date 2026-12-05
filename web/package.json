@@ -1,0 +1,30 @@
+{
+  "name": "engbook-web",
+  "private": true,
+  "scripts": {
+    "dev": "bun scripts/dev.ts",
+    "build": "bun scripts/chapters.ts && bun --bun next build",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "@elysiajs/eden": "latest",
+    "zustand": "latest",
+    "@tanstack/react-query": "latest",
+    "lucide-react": "latest",
+    "tailwindcss": "latest",
+    "@tailwindcss/postcss": "latest",
+    "sass": "latest",
+    "clsx": "latest",
+    "tailwind-merge": "latest",
+    "@fontsource-variable/manrope": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "^24",
+    "typescript": "~5.9.3"
+  }
+}

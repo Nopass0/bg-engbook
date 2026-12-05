@@ -1,0 +1,311 @@
+.book-layout {
+  grid-template-columns: 292px minmax(0, 1fr);
+}
+.sidebar {
+  gap: 18px;
+  padding: 23px 14px 14px;
+  background: var(--panel);
+  box-shadow: 6px 0 36px #0001;
+}
+.sidebar .brand {
+  letter-spacing: 0.09em;
+}
+.sidebar-head {
+  padding: 0 9px 13px;
+  border-bottom: 1px solid var(--line);
+}
+.sidebar .sidebar-nav {
+  padding: 2px 1px 4px;
+}
+.sidebar .sidebar-nav > a {
+  min-height: 42px;
+  margin-bottom: 3px;
+  font-size: 0.88rem;
+  font-weight: 750;
+}
+.sidebar .nav-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 18px 9px 8px;
+  font-size: 0.69rem;
+  text-transform: uppercase;
+  letter-spacing: 0.13em;
+  font-weight: 800;
+}
+.sidebar .nav-heading::after {
+  content: "";
+  height: 1px;
+  background: var(--line);
+  flex: 1;
+}
+.sidebar .sidebar-nav summary {
+  padding: 8px 9px;
+  min-height: 38px;
+  font-weight: 800;
+  gap: 9px;
+  background: color-mix(in srgb, var(--raised), transparent 30%);
+}
+.group-caret {
+  margin-left: auto;
+  transition: transform 0.18s;
+}
+.sidebar details[open] > summary > .group-caret {
+  transform: rotate(180deg);
+}
+.sidebar .chapter-links {
+  margin: 7px 0 9px 12px;
+  padding-left: 9px;
+}
+.sidebar .chapter-link {
+  min-height: 35px;
+  margin: 2px 0;
+  padding: 4px 7px;
+  gap: 7px;
+  font-size: 0.77rem;
+  border: 1px solid transparent;
+}
+.sidebar .chapter-link.selected {
+  background: color-mix(in srgb, var(--accent) 13%, var(--panel));
+  border-color: color-mix(in srgb, var(--accent) 26%, transparent);
+  color: var(--accent);
+  font-weight: 850;
+}
+.chapter-icon {
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 23px;
+  border-radius: 6px;
+  color: var(--muted);
+  flex: none;
+}
+.chapter-icon svg {
+  width: 14px;
+  height: 14px;
+}
+.chapter-link.selected .chapter-icon {
+  color: var(--accent);
+}
+.chapter-label {
+  flex: 1;
+  min-width: 0;
+  line-height: 1.18;
+}
+.chapter-tag {
+  flex: none;
+  border-radius: 5px;
+  padding: 2px 5px;
+  background: var(--raised);
+  color: var(--muted);
+  font-size: 0.61rem;
+  line-height: 1.25;
+  font-weight: 800;
+}
+.premium-tag {
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 17%, var(--panel));
+}
+.sidebar .sidebar-bottom {
+  padding: 11px 1px 0;
+  gap: 8px;
+  border-top: 1px solid var(--line);
+}
+.sidebar .plus {
+  display: grid;
+  grid-template-columns: 29px 1fr auto;
+  gap: 8px;
+  padding: 7px;
+  font-size: 0.77rem;
+  background: color-mix(in srgb, var(--accent) 8%, var(--panel));
+  line-height: 1.35;
+}
+.plus-icon {
+  border-radius: 7px;
+  width: 29px;
+  height: 29px;
+  display: grid;
+  place-items: center;
+  background: color-mix(in srgb, var(--accent) 16%, var(--panel));
+}
+.sidebar .plus small {
+  display: block;
+  font-weight: 600;
+}
+.sidebar .profile-trigger {
+  display: grid;
+  gap: 6px;
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  background: var(--bg);
+  transition:
+    border-color 0.18s,
+    background 0.18s;
+}
+.sidebar .profile-trigger:hover,
+.profile-menu[open] .profile-trigger {
+  border-color: var(--accent);
+}
+.profile-identity {
+  display: grid;
+  grid-template-columns: 34px minmax(0, 1fr) 16px;
+  align-items: center;
+  gap: 8px;
+}
+.profile-name {
+  min-width: 0;
+  display: grid;
+  line-height: 1.24;
+  gap: 3px;
+}
+.profile-menu strong {
+  white-space: nowrap;
+  font-size: 0.86rem;
+}
+.profile-caret {
+  color: var(--muted);
+  transition: transform 0.18s;
+}
+.profile-menu[open] .profile-caret {
+  transform: rotate(180deg);
+}
+.sidebar .xp {
+  font-size: 0.69rem;
+  font-weight: 750;
+}
+.sidebar .xp span:last-child {
+  color: var(--muted);
+  font-weight: 650;
+}
+.sidebar .xp-total {
+  line-height: 1;
+}
+.sidebar .profile-actions {
+  bottom: calc(100% + 7px);
+  box-shadow: 0 10px 28px #0005;
+}
+.lesson-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  align-items: start;
+}
+.lesson-pair > p:empty {
+  display: none;
+}
+.lesson-cover.lesson-cover-text {
+  background: var(--panel);
+  color: var(--text);
+  min-height: 185px;
+  border: 1px solid var(--line);
+}
+.lesson-cover.lesson-cover-text::after {
+  display: none;
+}
+.lesson-cover.lesson-cover-text p {
+  color: var(--muted) !important;
+}
+.lesson-rule code {
+  display: inline-block;
+  margin: 4px 0 14px;
+  padding: 5px 10px;
+  color: var(--accent);
+  background: var(--raised);
+  border-radius: 6px;
+}
+.lesson-rule small {
+  color: var(--muted);
+}
+.lesson-figure {
+  margin: 0;
+  border-radius: 13px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--panel);
+}
+.lesson-figure img {
+  width: 100%;
+  height: clamp(145px, 21vw, 295px);
+  object-fit: cover;
+}
+.lesson-figure figcaption {
+  padding: 11px 15px;
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+.compare h2 {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.compare h2 svg,
+.compare-output svg {
+  color: var(--accent);
+  flex: none;
+}
+.compare-options {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.compare-options button[aria-pressed="true"] {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.compare-output {
+  margin: 14px 0 0;
+  background: var(--raised);
+  border-radius: 9px;
+  padding: 12px 15px;
+}
+.compare-output p {
+  margin: 3px 0 0;
+}
+.compare-output svg {
+  display: inline;
+  vertical-align: middle;
+}
+.lesson-reveal summary {
+  font-weight: 800;
+  color: var(--accent);
+}
+.lesson-reveal summary::before {
+  content: "+ ";
+}
+.lesson-reveal[open] summary::before {
+  content: "− ";
+}
+.lesson-reveal[open] summary {
+  margin-bottom: 11px;
+}
+@media (max-width: 920px) {
+  .lesson-pair {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 760px) {
+  .book-layout {
+    display: block;
+  }
+  .sidebar.drawer-open {
+    padding: 14px 14px max(14px, env(safe-area-inset-bottom));
+  }
+  .sidebar .chapter-link {
+    min-height: 42px;
+    font-size: 0.87rem;
+  }
+  .sidebar .chapter-label {
+    line-height: 1.35;
+  }
+  .sidebar .sidebar-nav > a {
+    min-height: 44px;
+  }
+}
+.lesson-stack {
+  display: grid;
+  gap: 16px;
+}
+.lesson-pair > [role="status"] {
+  grid-column: 1 / -1;
+}

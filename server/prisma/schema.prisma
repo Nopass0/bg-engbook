@@ -1,0 +1,77 @@
+generator client {
+  provider = "prisma-client-js"
+}
+datasource db {
+  provider = "postgresql"
+  url = env("DATABASE_URL")
+}
+enum Role {
+  USER
+  ADMIN
+}
+enum Cefr {
+  A1
+  A2
+  B1
+  B2
+  C1
+  C2
+}
+model User {
+  id String @id @default(uuid())
+  login String @unique
+  password String
+  displayName String?
+  avatar Bytes?
+  avatarType String?
+  role Role @default(USER)
+  xp Int @default(0)
+  level Int @default(1)
+  nextLevelXp Int @default(100)
+  cefr Cefr @default(A1)
+  totpSecret String?
+  pendingTotp String?
+  subscriptions Subscription[]
+  sessions Session[]
+  attempts Attempt[]
+  words Word[]
+  createdAt DateTime @default(now())
+}
+model Session {
+  hash String @id
+  expiresAt DateTime
+  userId String
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  @@index([userId])
+}
+model Subscription {
+  id String @id @default(uuid())
+  startsAt DateTime @default(now())
+  endsAt DateTime
+  userId String
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  @@index([userId, endsAt])
+}
+model Audio {
+  key String @id
+  data Bytes
+}
+model Attempt {
+  id String @id @default(uuid())
+  chapter String
+  score Int
+  total Int
+  createdAt DateTime @default(now())
+  userId String
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  @@index([userId, createdAt])
+}
+model Word {
+  id String @id @default(uuid())
+  term String
+  translation String
+  card Json
+  userId String
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  @@unique([userId, term])
+}

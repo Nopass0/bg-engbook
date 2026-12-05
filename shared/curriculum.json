@@ -1,0 +1,57 @@
+[
+  {
+    "level": "A1",
+    "title": "Начните говорить",
+    "goal": "Познакомиться, задать простой вопрос и описать распорядок.",
+    "paths": [
+      "basics/first-steps",
+      "basics/survival-questions",
+      "grammar/present-simple",
+      "grammar/present-continuous"
+    ]
+  },
+  {
+    "level": "A2",
+    "title": "Повседневные ситуации",
+    "goal": "Рассказать о завершённом событии, планах и занятиях в определённый момент.",
+    "paths": [
+      "grammar/past-simple",
+      "grammar/past-continuous",
+      "grammar/future-simple",
+      "grammar/going-to"
+    ]
+  },
+  {
+    "level": "B1",
+    "title": "Связная история",
+    "goal": "Связать причины и последствия, рассказать об опыте и предыстории.",
+    "paths": [
+      "grammar/present-perfect",
+      "grammar/present-perfect-continuous",
+      "grammar/past-perfect",
+      "communication/linking-ideas"
+    ]
+  },
+  {
+    "level": "B2",
+    "title": "Время и перспектива",
+    "goal": "Уточнять фон, дедлайны и длительность с разных точек отсчёта.",
+    "paths": [
+      "grammar/past-perfect-continuous",
+      "grammar/future-continuous",
+      "grammar/future-perfect"
+    ]
+  },
+  {
+    "level": "C1",
+    "title": "Точная аргументация",
+    "goal": "Формулировать вывод с разной степенью уверенности и обозначать границы данных.",
+    "paths": ["communication/academic-hedging"]
+  },
+  {
+    "level": "C2",
+    "title": "Регистр и нюансы",
+    "goal": "Менять прямоту и тон под адресата, сохраняя точный смысл.",
+    "paths": ["communication/register-and-nuance"]
+  }
+]

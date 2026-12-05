@@ -1,0 +1,25 @@
+{
+  "name": "engbook",
+  "private": true,
+  "workspaces": [
+    "server",
+    "web"
+  ],
+  "dependencies": {
+    "embedded-postgres": "19.0.0-beta.20",
+    "typescript": "~5.9.3",
+    "@types/bun": "latest"
+  },
+  "scripts": {
+    "check": "bun run --cwd server check && bun run --cwd web check",
+    "models": "bun scripts/models.ts"
+  },
+  "trustedDependencies": [
+    "@embedded-postgres/windows-x64",
+    "@embedded-postgres/linux-x64",
+    "@embedded-postgres/linux-arm64",
+    "@embedded-postgres/darwin-arm64",
+    "@embedded-postgres/darwin-x64",
+    "@parcel/watcher"
+  ]
+}

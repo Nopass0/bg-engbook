@@ -1,0 +1,21 @@
+{
+  "name": "@engbook/server",
+  "exports": "./src/app.ts",
+  "type": "module",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "dev": "bun dev.ts"
+  },
+  "dependencies": {
+    "elysia": "latest",
+    "@elysiajs/cors": "latest",
+    "@elysiajs/openapi": "latest",
+    "@prisma/client": "6.19.0",
+    "prisma": "6.19.0",
+    "otplib": "12.0.1",
+    "qrcode": "latest",
+    "@types/qrcode": "latest",
+    "ts-fsrs": "latest",
+    "@elysiajs/eden": "latest"
+  }
+}

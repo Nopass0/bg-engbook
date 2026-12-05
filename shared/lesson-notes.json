@@ -1,0 +1,1135 @@
+{
+  "present-simple": {
+    "heading": "Когда форма описывает привычку",
+    "paragraphs": [
+      "Present Simple помогает рассказать, что повторяется, что обычно происходит и что в целом верно. Слова usually, often и every day понимаются как частота, но напряжение во времени задаёт смысл всего высказывания.",
+      "I usually take the early train, but today I’m taking the bus. В первой части рассказ о привычке; во второй — временное исключение. Для расписаний тоже подходит Simple: The last train leaves at eleven.",
+      "Представьте, что пишете соседу инструкцию на неделю.\n[[I usually leave at eight.]] — распорядок говорящего. [[Mia leaves at nine.]] — тот же распорядок, но с другим подлежащим.\n**Сверьтесь с расписанием**: [[The evening train leaves at 8:30.]] В расписании поездов Present Simple ставит время отправления независимо от даты разговора."
+    ],
+    "patterns": [
+      {
+        "label": "Утверждение",
+        "example": "She takes the train.",
+        "explanation": "После he, she и it добавьте -s или -es."
+      },
+      {
+        "label": "Отрицание",
+        "example": "She doesn’t take the train.",
+        "explanation": "Doesn’t уже несёт признак третьего лица."
+      },
+      {
+        "label": "Вопрос",
+        "example": "Does she take the train?",
+        "explanation": "После does нужна базовая форма."
+      },
+      {
+        "label": "Глагол be",
+        "example": "Is she at the station?",
+        "explanation": "У be свой порядок, do ему не нужен."
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "Один хвостик -s",
+        "description": "Во фразе She works буква s у основного глагола. В вопросе Does she work? она уже спрятана внутри does. Два носителя отметки в одном вопросе не нужны."
+      },
+      {
+        "title": "Расписание на табло",
+        "description": "Если можно свериться с расписанием, попробуйте Simple даже при будущем времени: The flight leaves tomorrow at nine."
+      },
+      {
+        "title": "Лестница частоты",
+        "description": "Always → usually → often → sometimes → never. Перед обычным глаголом: I often walk. После be: I am often late."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "every other day",
+        "translation": "через день"
+      },
+      {
+        "term": "be usually on time",
+        "translation": "обычно приходить вовремя"
+      },
+      {
+        "term": "once a week",
+        "translation": "раз в неделю"
+      },
+      {
+        "term": "does she usually …?",
+        "translation": "она обычно …?"
+      }
+    ],
+    "free": {
+      "prompt": "Расскажите об одной привычке своего друга. Используйте he или she и указатель частоты.",
+      "criteria": "Подлежащее he/she, правильная форма глагола третьего лица и уместное выражение частоты, например usually, often или every day."
+    }
+  },
+  "present-continuous": {
+    "heading": "Камера снимает сейчас",
+    "paragraphs": [
+      "Представьте прямой эфир: действие уже идёт, но ещё не завершено. В английском кадр в движении складывается из am, is или are и формы с -ing. Слово now легко убрать, когда момент понятен из ситуации.",
+      "This week I’m working from home — временный период вокруг настоящего, даже если сейчас человек обедает. I work from home переводится похоже, но описывает обычный распорядок.",
+      "Звонок во время дороги — хороший способ услышать эту форму.\n[[I’m getting on the train now.]] — вы уже садитесь. [[I usually get on at this station.]] — вы поясняете свой обычный маршрут.\nВ конструкции **am/is/are** показывает, кто действует, а **-ing** удерживает внимание на действии."
+    ],
+    "patterns": [
+      {
+        "label": "Сейчас",
+        "example": "She is talking to a customer.",
+        "explanation": "Процесс виден или слышен."
+      },
+      {
+        "label": "Временный период",
+        "example": "She is working from home this week.",
+        "explanation": "Временное изменение обычного режима."
+      },
+      {
+        "label": "Отрицание",
+        "example": "She isn’t working today.",
+        "explanation": "Краткая форма is not."
+      },
+      {
+        "label": "Договорённость",
+        "example": "We’re meeting at the station at six.",
+        "explanation": "Есть договорённость о будущем."
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "Камера и паспорт",
+        "description": "Камера снимает действие: I’m talking. Паспорт хранит устойчивый факт: I know her. Know обычно не ставится в Continuous."
+      },
+      {
+        "title": "Два кирпичика",
+        "description": "Проверьте оба элемента: is + talking. Фраза She talking потеряла первый кирпичик, а She is talk — второй."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "at the moment",
+        "translation": "в настоящий момент"
+      },
+      {
+        "term": "for the time being",
+        "translation": "пока, временно"
+      },
+      {
+        "term": "work from home",
+        "translation": "работать из дома"
+      },
+      {
+        "term": "what are you doing?",
+        "translation": "что ты сейчас делаешь?"
+      }
+    ],
+    "free": {
+      "prompt": "На вокзале сейчас идёт какое-то действие. Опишите его одним английским предложением.",
+      "criteria": "Английская фраза о текущем действии с согласованным am/is/are и глаголом с -ing."
+    }
+  },
+  "present-perfect": {
+    "heading": "Прошлое, которое влияет на настоящее",
+    "paragraphs": [
+      "Present Perfect связывает действие с настоящим через результат, опыт или незавершившийся период. В I’ve left my umbrella on the train важен итог: зонта сейчас нет под рукой. Когда именно это произошло, можно уточнить в следующей фразе.",
+      "Сравните I’ve seen that film и I saw that film last night. В первой реплике говорящий сообщает об опыте. Во второй ставит событие в завершившийся отрезок прошлого, поэтому выбирает Past Simple.",
+      "Перескажите проблему у турникета.\n[[I’ve lost my ticket, so I can’t get in.]] — результат важен сейчас. На вопрос [[When did you lose it?]] вы можете ответить [[I lost it yesterday.]]\nОдна ситуация допускает обе формы на разных этапах разговора: сперва **результат**, затем **время события**."
+    ],
+    "patterns": [
+      {
+        "label": "Результат",
+        "example": "I’ve left my umbrella on the train.",
+        "explanation": "Появилась проблема сейчас."
+      },
+      {
+        "label": "Опыт",
+        "example": "Have you ever missed a flight?",
+        "explanation": "Вопрос об опыте до настоящего момента."
+      },
+      {
+        "label": "Ожидание",
+        "example": "The train hasn’t arrived yet.",
+        "explanation": "Ожидаемое событие пока не наступило."
+      },
+      {
+        "label": "Прошедшая дата",
+        "example": "The train arrived ten minutes ago.",
+        "explanation": "Ago задаёт завершённый момент, здесь Past Simple."
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "Два чека из одного магазина",
+        "description": "I’ve bought the tickets — держу результат. I bought them yesterday — показываю дату на чеке."
+      },
+      {
+        "title": "Have been и have gone",
+        "description": "She has been to London: сходила или съездила и вернулась. She has gone to London: сейчас уехала туда."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "so far",
+        "translation": "пока что, до сих пор"
+      },
+      {
+        "term": "have you ever …?",
+        "translation": "вы когда-нибудь …?"
+      },
+      {
+        "term": "not yet",
+        "translation": "пока нет"
+      },
+      {
+        "term": "already booked",
+        "translation": "уже забронировали"
+      }
+    ],
+    "free": {
+      "prompt": "Вы не можете показать билет, потому что потеряли его. Объясните это по-английски.",
+      "criteria": "Есть Present Perfect с have/has и V3, потеря названа как причина нынешней ситуации."
+    }
+  },
+  "present-perfect-continuous": {
+    "heading": "Длинная нить до настоящего",
+    "paragraphs": [
+      "Present Perfect Continuous показывает, чем человек занимался в течение некоторого времени. I’ve been waiting for forty minutes оставляет действие на временной линии вплоть до текущего разговора. Важен процесс ожидания, а не число выполненных задач.",
+      "Действие может только что закончиться. Your shoes are wet. Have you been running in the rain? Вопрос опирается на след процесса. Для устойчивых состояний выбирайте Perfect Simple: I’ve known her for years.",
+      "Представьте, что табло только что сообщило об отмене.\n[[We’ve been waiting for an hour.]] — человек оценивает длительность. [[We’ve called three times.]] — тот же человек перечисляет, сколько звонков было сделано.\nМысленно выберите, что хочется выделить: **время процесса** или **сделанное количество**."
+    ],
+    "patterns": [
+      {
+        "label": "Длительность",
+        "example": "I’ve been waiting for forty minutes.",
+        "explanation": "For отвечает на вопрос как долго."
+      },
+      {
+        "label": "Точка старта",
+        "example": "I’ve been waiting since six.",
+        "explanation": "Since называет начальный момент."
+      },
+      {
+        "label": "След процесса",
+        "example": "She’s been painting. Look at her hands.",
+        "explanation": "Действие недавно шло, видны последствия."
+      },
+      {
+        "label": "Количество",
+        "example": "She has painted three chairs.",
+        "explanation": "Finished объекты лучше считает Perfect Simple."
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "Since — кнопка Start",
+        "description": "Since Monday запускает таймер в понедельник; for five days показывает цифры на таймере."
+      },
+      {
+        "title": "Читаю или прочитал?",
+        "description": "I’ve been reading подчёркивает, чем я был занят. I’ve read fifty pages сообщает, сколько я сделал."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "how long have you been …?",
+        "translation": "как долго ты уже …?"
+      },
+      {
+        "term": "since the beginning of the year",
+        "translation": "с начала года"
+      },
+      {
+        "term": "for a while",
+        "translation": "некоторое время"
+      },
+      {
+        "term": "keep waiting",
+        "translation": "продолжать ждать"
+      }
+    ],
+    "free": {
+      "prompt": "Объясните другу, почему вы устали, через действие, которое шло некоторое время.",
+      "criteria": "Одна английская фраза с have или has been и формой -ing; процесс связан с настоящим, желательно указан срок."
+    }
+  },
+  "past-simple": {
+    "heading": "У события есть своё место в прошлом",
+    "paragraphs": [
+      "Past Simple рассказывает о завершённых событиях и последовательностях. Yesterday I missed the bus, bought a coffee and walked to work. Три действия можно поставить точками на одной линии: опоздал, купил, пошёл. В рассказе не обязательно повторять yesterday перед каждым глаголом.",
+      "В вопросе или отрицании `did` берёт отметку прошедшего времени на себя. В She got a message отметку несёт got. После перестройки в Did she get a message? её несёт уже did. Та же логика работает с didn’t: She didn’t get a message. Выбирайте базовую форму, даже если неправильный вариант звучит привычнее.",
+      "Сравните две реплики из одной переписки.\n[[He got a message yesterday.]] — ответ рассказывает о событии. [[Did he get a message yesterday?]] — вопрос проверяет, было ли событие.\nТри коротких исправления: [[Did she go home?]], [[Did they see the train?]], [[Did you buy the ticket?]] У вспомогательного **did** уже есть отметка прошлого, поэтому дальше идут **go**, **see** и **buy**."
+    ],
+    "patterns": [
+      {
+        "label": "Утверждение",
+        "example": "He got a message.",
+        "explanation": "Got — вторая форма get."
+      },
+      {
+        "label": "Отрицание",
+        "example": "He didn’t get a message.",
+        "explanation": "Прошедшее время несёт didn’t."
+      },
+      {
+        "label": "Вопрос",
+        "example": "Did he get a message?",
+        "explanation": "Прошедшее время несёт did, get возвращается в основу."
+      },
+      {
+        "label": "Вопрос к подлежащему",
+        "example": "Who got the message?",
+        "explanation": "Who заменяет подлежащее. В обычном таком вопросе did не появляется."
+      },
+      {
+        "label": "Форма be",
+        "example": "Was he at home?",
+        "explanation": "У was/were уже есть собственное прошедшее."
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "Магнит DID",
+        "description": "На предложение выдаётся один жетон прошедшего. В He got жетон у got. В Did he get? его перетягивает did. Лишний жетон создаёт ошибку Did he got?"
+      },
+      {
+        "title": "Соберите кадры",
+        "description": "Запомните три действия в виде кадров: I opened the door, stepped outside and called a friend. Глаголы V2 двигают рассказ вперёд."
+      },
+      {
+        "title": "Глагол be — отдельная дверь",
+        "description": "Для was/were не нужен помощник. He was late → Was he late? В отрицании: He wasn’t late."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "did you get …?",
+        "translation": "ты получил …?"
+      },
+      {
+        "term": "didn’t mean to",
+        "translation": "не собирался, сделал нечаянно"
+      },
+      {
+        "term": "the other day",
+        "translation": "на днях"
+      },
+      {
+        "term": "a few minutes ago",
+        "translation": "несколько минут назад"
+      },
+      {
+        "term": "used to",
+        "translation": "раньше обычно делал"
+      }
+    ],
+    "free": {
+      "prompt": "Напишите вопрос о том, получил ли ваш друг сообщение вчера.",
+      "criteria": "Используется конструкция Did + подлежащее + get, а не got. Вопрос относится к получению сообщения в прошлом."
+    }
+  },
+  "past-continuous": {
+    "heading": "Сцена шла, событие произошло",
+    "paragraphs": [
+      "В Past Continuous вы показываете действие изнутри: в нужный момент оно уже шло. At eight yesterday we were having dinner. Вы ничего не сообщаете о том, во сколько ужин закончился.",
+      "При совместном употреблении Past Simple отмечает короткое событие или смену сцены: We were having dinner when the lights went out. Для двух одновременных процессов подходят две длительные формы: While I was cooking, Sam was setting the table.",
+      "Репортёр описывает не весь вечер, а момент прямо перед отключением света.\n[[Everyone was eating dinner when the lights went out.]] Сначала представьте тянущуюся **сцену**, затем поставьте на ней короткую точку **went out**.\nДва действия могут идти одновременно: [[While I was cooking, she was setting the table.]]"
+    ],
+    "patterns": [
+      {
+        "label": "Сцена",
+        "example": "I was reading on the train.",
+        "explanation": "Длительный фон."
+      },
+      {
+        "label": "Прерывание",
+        "example": "I was reading when my phone rang.",
+        "explanation": "Reading — фон, rang — событие."
+      },
+      {
+        "label": "Параллельно",
+        "example": "While I was reading, she was writing.",
+        "explanation": "Два процесса шли одновременно."
+      },
+      {
+        "label": "Отрицание",
+        "example": "I wasn’t looking at the screen.",
+        "explanation": "В тот момент процесс не шёл."
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "Киноплёнка и хлопушка",
+        "description": "Was reading — несколько кадров плёнки, rang — один хлопок. Попробуйте нарисовать полосу и поставить на ней точку."
+      },
+      {
+        "title": "When и while — подсказки",
+        "description": "While часто вводит фон, when — событие. Сначала определите смысл двух действий, а затем выбирайте формы."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "while you were …",
+        "translation": "пока ты …"
+      },
+      {
+        "term": "when the lights went out",
+        "translation": "когда погас свет"
+      },
+      {
+        "term": "at that very moment",
+        "translation": "как раз в тот момент"
+      },
+      {
+        "term": "were you waiting?",
+        "translation": "ты ждал в тот момент?"
+      }
+    ],
+    "free": {
+      "prompt": "Расскажите, чем вы занимались, когда погас свет.",
+      "criteria": "В предложении есть фоновое действие was/were + -ing и короткое событие в Past Simple."
+    }
+  },
+  "past-perfect": {
+    "heading": "Поверните камеру назад из прошлого",
+    "paragraphs": [
+      "Past Perfect показывает событие, которое уже произошло к моменту другого прошлого события. When I arrived at the platform, the train had left. Если сначала поставить точку arrived и посмотреть влево, там уже лежит left.",
+      "Когда порядок и так ясен, Past Simple может быть достаточно: I paid before I left. Past Perfect полезен для объяснения неожиданного результата или когда рассказ перепрыгивает назад: I couldn’t board because I had left my ticket at home.",
+      "Пройдите по рассказу в обратном направлении.\n[[I arrived at six, but the train had already left.]] Сначала в речи прозвучало arrived, хотя фактически поезд уехал **раньше**.\nНа станции можно спросить [[Had it left before six?]] — вопрос касается того же более раннего события."
+    ],
+    "patterns": [
+      {
+        "label": "Раньше прошлого",
+        "example": "The train had left before I arrived.",
+        "explanation": "Сначала поезд уехал."
+      },
+      {
+        "label": "Результат в прошлом",
+        "example": "I couldn’t board. I had lost my ticket.",
+        "explanation": "Потеря объясняет, почему я не сел."
+      },
+      {
+        "label": "Вопрос",
+        "example": "Had you checked the platform?",
+        "explanation": "Had выносится вперёд."
+      },
+      {
+        "label": "Отрицание",
+        "example": "I hadn’t checked the platform.",
+        "explanation": "К моменту события проверка не была сделана."
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "Вспышка-воспоминание",
+        "description": "Поставьте мысленную закладку arrived, а затем достаньте из прошлого более ранний кадр had left."
+      },
+      {
+        "title": "Два вопроса",
+        "description": "Что случилось? I missed the train. Почему? It had already left. Had помогает развести ответы по двум временны́м точкам."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "by the time",
+        "translation": "к тому времени, когда"
+      },
+      {
+        "term": "had already left",
+        "translation": "уже уехал"
+      },
+      {
+        "term": "had never seen",
+        "translation": "никогда до того не видел"
+      },
+      {
+        "term": "before I realised",
+        "translation": "прежде чем я понял"
+      }
+    ],
+    "free": {
+      "prompt": "Вы пришли на станцию, а поезд уже уехал. Расскажите о двух событиях.",
+      "criteria": "Отъезд поезда описан через had left, прибытие человека — более позднее событие в прошлом."
+    }
+  },
+  "past-perfect-continuous": {
+    "heading": "У процесса есть прошлый финиш",
+    "paragraphs": [
+      "Past Perfect Continuous соединяет длительный процесс с более поздней точкой в прошлом. She had been studying for three hours when I called. Длительность измеряется до звонка, а не до сегодняшнего дня.",
+      "Форма объясняет состояние в прошлом: The floor was wet because it had been raining. Если важен итог, используйте Past Perfect: It had rained enough to fill the tank. В первой ситуации главная информация — что происходило, во второй — чего хватило для результата.",
+      "На остановке кто-то выглядит уставшим.\n[[By the time the bus arrived, they had been standing in the rain for an hour.]] Период заканчивается у **приезда автобуса**. Усталость относится к тому же прошлому моменту.\n[[They had missed two buses.]] сообщает итог, а не длительность ожидания."
+    ],
+    "patterns": [
+      {
+        "label": "Длительность",
+        "example": "They had been waiting for an hour.",
+        "explanation": "Сколько длился процесс к прошлому моменту."
+      },
+      {
+        "label": "Причина",
+        "example": "He was exhausted because he had been running.",
+        "explanation": "Процесс объясняет прошлое состояние."
+      },
+      {
+        "label": "Вопрос",
+        "example": "How long had they been waiting?",
+        "explanation": "В вопросе had стоит перед подлежащим."
+      },
+      {
+        "label": "Итог",
+        "example": "They had repaired three bikes.",
+        "explanation": "Для количества завершённых работ — Past Perfect."
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "Часы остановились вчера",
+        "description": "Нарисуйте таймер и остановите его на прошлом событии. Показание таймера — for an hour — не включает время после события."
+      },
+      {
+        "title": "Две линзы",
+        "description": "Had repaired держит фокус на готовых велосипедах. Had been repairing держит фокус на работе механика."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "had been working on",
+        "translation": "работал над чем-то до того момента"
+      },
+      {
+        "term": "for hours beforehand",
+        "translation": "часами до этого"
+      },
+      {
+        "term": "because it had been raining",
+        "translation": "потому что перед этим шёл дождь"
+      },
+      {
+        "term": "how long had you been …?",
+        "translation": "как долго вы занимались этим до того момента?"
+      }
+    ],
+    "free": {
+      "prompt": "Почему путешественник устал к моменту прибытия? Придумайте длительную причину.",
+      "criteria": "Процесс до прибытия построен как had been + -ing. Причина по смыслу объясняет усталость."
+    }
+  },
+  "future-simple": {
+    "heading": "Решение в момент разговора",
+    "paragraphs": [
+      "Will удобно использовать для обещания, добровольного предложения и решения, принятого на месте. We’ve run out of milk. I’ll buy some. Первая фраза сообщает новость; вторая — реакция на неё.",
+      "Для заранее принятого намерения подходит going to. Для расписания — Present Simple. Сравните The shop opens at nine, I’m going to buy milk before school и I’ll grab some milk for you. Выбор говорит слушателю, как устроен план.",
+      "Прочитайте диалог в двух ролях.\n[[The suitcase is too heavy.]] — сообщение о ситуации. [[I’ll carry it for you.]] — предложение в момент речи.\nЕсли вы до разговора уже решили помочь, можно сказать [[I’m going to help you with your suitcase.]] Разница в том, **когда принято решение**."
+    ],
+    "patterns": [
+      {
+        "label": "Обещание",
+        "example": "I’ll call you as soon as I arrive.",
+        "explanation": "В придаточном времени после as soon as обычно Present Simple."
+      },
+      {
+        "label": "Решение",
+        "example": "I’ll answer the phone.",
+        "explanation": "Решение реагирует на звонок."
+      },
+      {
+        "label": "Предположение",
+        "example": "I think it’ll rain later.",
+        "explanation": "Говорящий высказывает прогноз."
+      },
+      {
+        "label": "Отказ",
+        "example": "She won’t tell me.",
+        "explanation": "Won’t = will not."
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "Кнопка «сейчас решу»",
+        "description": "В диалоге услышали новую информацию и сразу предложили действие — попробуйте I’ll + V."
+      },
+      {
+        "title": "Один шаг после will",
+        "description": "После will форма не изменяется: she will come, а не she will comes. Will уже управляет конструкцией."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "I’ll take care of it",
+        "translation": "я этим займусь"
+      },
+      {
+        "term": "will probably happen",
+        "translation": "вероятно, случится"
+      },
+      {
+        "term": "as soon as I arrive",
+        "translation": "как только я приеду"
+      },
+      {
+        "term": "I won’t forget",
+        "translation": "я не забуду"
+      }
+    ],
+    "free": {
+      "prompt": "Телефон зазвонил. Ответьте по-английски, что сейчас возьмёте трубку.",
+      "criteria": "Фраза выражает решение на месте с will/’ll и базовой формой подходящего глагола."
+    }
+  },
+  "future-continuous": {
+    "heading": "Снимок будущего процесса",
+    "paragraphs": [
+      "Future Continuous описывает действие, которое будет идти в заданный будущий момент. This time tomorrow I’ll be flying over the sea: если мысленно перенестись на завтра в этот час, полёт в кадре уже идёт.",
+      "Эта форма помогает нейтрально узнать о будущем распорядке: Will you be using the printer this afternoon? Вопрос выясняет ожидаемую ситуацию и мягче звучит, когда говорящему тоже нужен принтер.",
+      "Представьте завтра в этот же час.\n[[At ten tomorrow I’ll be taking my exam.]] Экзамен окажется **в процессе**. [[I’ll start my exam at ten.]] ставит **начало** на десять.\nЕсли вам нужно занять соседний кабинет, спросите [[Will you be using this room at ten?]]"
+    ],
+    "patterns": [
+      {
+        "label": "Кадр будущего",
+        "example": "At noon I’ll be taking the exam.",
+        "explanation": "К полудню экзамен будет в процессе."
+      },
+      {
+        "label": "Нейтральный вопрос",
+        "example": "Will you be using the printer?",
+        "explanation": "Уточняем, что ожидается."
+      },
+      {
+        "label": "Отрицание",
+        "example": "I won’t be working on Sunday.",
+        "explanation": "В указанное время процесс не будет идти."
+      },
+      {
+        "label": "Контраст",
+        "example": "I’ll start the exam at noon.",
+        "explanation": "Future Simple отмечает начало, а не фоновый процесс."
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "Окно самолёта",
+        "description": "Представьте, что смотрите в окно завтра в этот час. Что в кадре уже происходит? Для этого подходит will be + V-ing."
+      },
+      {
+        "title": "Вопрос без просьбы",
+        "description": "Will you be using the car? помогает узнать план. Will you use the car? в зависимости от ситуации может звучать как вопрос о решении."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "this time tomorrow",
+        "translation": "завтра в это же время"
+      },
+      {
+        "term": "will be heading to",
+        "translation": "будет направляться к"
+      },
+      {
+        "term": "will you be using …?",
+        "translation": "вы будете пользоваться …?"
+      },
+      {
+        "term": "throughout the afternoon",
+        "translation": "на протяжении дня после полудня"
+      }
+    ],
+    "free": {
+      "prompt": "Что вы будете делать завтра в это же время? Дайте один конкретный пример.",
+      "criteria": "Используется will be + -ing с разумным ориентиром будущего времени."
+    }
+  },
+  "future-perfect": {
+    "heading": "Результат успевает к дедлайну",
+    "paragraphs": [
+      "Future Perfect нужен, когда мы мысленно стоим у срока и проверяем, что к этой точке уже готово. By six, the team will have finished the report. Слушателю важен готовый отчёт к шести, а не время начала работы.",
+      "By Friday означает «к пятнице» и допускает завершение раньше. Until Friday означает, что состояние или процесс тянется до пятницы. Сравните I’ll have sent it by Friday и I’ll keep it until Friday.",
+      "Потренируйтесь обещать результат к сроку.\n[[I’ll have booked the tickets by six.]] Билеты будут забронированы до указанной точки. [[I’ll wait until six.]] Ожидание длится до шести.\n**By** указывает срок результата. **Until** обозначает, как долго продолжается состояние или действие."
+    ],
+    "patterns": [
+      {
+        "label": "Результат к сроку",
+        "example": "We will have finished by Friday.",
+        "explanation": "Готовый результат проверяем у срока."
+      },
+      {
+        "label": "Отрицание",
+        "example": "I won’t have finished by six.",
+        "explanation": "Результата к сроку ещё не будет."
+      },
+      {
+        "label": "Вопрос",
+        "example": "Will you have sent it by noon?",
+        "explanation": "Уточняем готовность к полудню."
+      },
+      {
+        "label": "К моменту другого события",
+        "example": "We’ll have left by the time you arrive.",
+        "explanation": "После by the time для будущего здесь Present Simple."
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "Галочка на дедлайне",
+        "description": "Поставьте флажок by Friday и проверьте, можно ли рядом поставить галочку «готово». Галочка подсказывает will have + V3."
+      },
+      {
+        "title": "By — к сроку; until — до срока",
+        "description": "By можно нарисовать стрелкой, указывающей в точку. Until — линией, которая тянется к этой точке."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "by the deadline",
+        "translation": "к крайнему сроку"
+      },
+      {
+        "term": "will have completed",
+        "translation": "уже завершит к сроку"
+      },
+      {
+        "term": "by the end of the week",
+        "translation": "к концу недели"
+      },
+      {
+        "term": "not have enough time",
+        "translation": "не иметь достаточно времени"
+      }
+    ],
+    "free": {
+      "prompt": "Пообещайте, что отчёт будет готов к пятнице. Используйте Future Perfect.",
+      "criteria": "Фраза содержит will have + V3 и уместный срок by Friday или эквивалент."
+    }
+  },
+  "future-perfect-continuous": {
+    "heading": "Длительность к будущему рубежу",
+    "paragraphs": [
+      "Future Perfect Continuous проверяет накопленный срок процесса к заданной будущей точке. [[By June, I’ll have been teaching for ten years.]] Отсчёт начался раньше июня, а в июне стаж достигнет отметки в десять лет.",
+      "Общий вопрос — how long, а не how many. Мы можем сказать I’ll have been teaching for ten years и в том же разговоре I’ll have taught a hundred courses. Первая фраза про время процесса, вторая про количество результатов.",
+      "Стаж удобно представить бегущим счётчиком.\n[[By October, she’ll have been teaching for six years.]] В октябре на счётчике будет шесть лет. [[By October, she’ll have taught fifty courses.]] сообщает о числе завершённых курсов.\nОриентир тот же, но первый способ измеряет **длительность**, второй — **результат**."
+    ],
+    "patterns": [
+      {
+        "label": "Стаж",
+        "example": "By June, I’ll have been teaching for ten years.",
+        "explanation": "Процесс длится до будущей точки."
+      },
+      {
+        "label": "Вопрос",
+        "example": "How long will you have been living there?",
+        "explanation": "Запрашиваем срок, не начало."
+      },
+      {
+        "label": "Длительность и результат",
+        "example": "I will have been writing for six hours.",
+        "explanation": "Считаем часы, а не готовые страницы."
+      },
+      {
+        "label": "Состояние",
+        "example": "I’ll have known him for a decade.",
+        "explanation": "Для know обычно используем Future Perfect."
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "Счётчик стажа",
+        "description": "Переставьте календарь вперёд и взгляните на счётчик: сколько часов или лет накопилось к выбранной точке?"
+      },
+      {
+        "title": "Формула из трёх сигналов",
+        "description": "Will обозначает будущую точку; have — взгляд назад от неё; been + -ing — длительный процесс."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "for a full decade",
+        "translation": "целое десятилетие"
+      },
+      {
+        "term": "will have been studying",
+        "translation": "будет заниматься уже к тому моменту"
+      },
+      {
+        "term": "how long will you have been …?",
+        "translation": "как долго вы будете уже …?"
+      },
+      {
+        "term": "reach a milestone",
+        "translation": "достигнуть важной отметки"
+      }
+    ],
+    "free": {
+      "prompt": "К следующему месяцу исполнится три года с начала какого-то занятия. Опишите стаж.",
+      "criteria": "Есть will have been + -ing, длительность for three years и временная точка в будущем."
+    }
+  },
+  "going-to": {
+    "heading": "Намерение и видимая подсказка",
+    "paragraphs": [
+      "Be going to говорит о намерении, которое уже возникло, или о будущем, к которому есть наблюдаемая предпосылка. I’m going to practise tonight — план был принят раньше. Look at those clouds: it’s going to rain — прогноз основан на том, что видно.",
+      "В контексте билетов, времени и участников часто можно выбрать Present Continuous: I’m meeting Jo at seven. Если решение появилось прямо в разговоре, чаще звучит will: The train is late. I’ll call Jo now.",
+      "Для этой конструкции найдите причину прогноза или заранее принятый план.\n[[Look at that cup. It’s going to fall.]] — вы видите чашку на краю. [[We’re going to paint the kitchen this weekend.]] — краска уже куплена и намерение сформировано.\nСтоит начать с **am/is/are**. После **going to** используйте основу глагола."
+    ],
+    "patterns": [
+      {
+        "label": "Намерение",
+        "example": "We’re going to practise tonight.",
+        "explanation": "Действие задумано заранее."
+      },
+      {
+        "label": "Прогноз по признаку",
+        "example": "Those boxes are going to fall.",
+        "explanation": "Видим, что они стоят неустойчиво."
+      },
+      {
+        "label": "Отрицание",
+        "example": "I’m not going to buy another ticket.",
+        "explanation": "Я принял решение этого не делать."
+      },
+      {
+        "label": "Вопрос",
+        "example": "Are you going to book in advance?",
+        "explanation": "Форма be ставится перед подлежащим."
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "Два входа: план и признак",
+        "description": "Представьте две двери. За первой — записанный заранее план. За второй — видимый знак. Обе ведут к be going to."
+      },
+      {
+        "title": "Be согласуется с человеком",
+        "description": "I am, she is, we are. Going to остаётся одинаковым, а после to используйте базовую форму."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "be going to book",
+        "translation": "собираться забронировать"
+      },
+      {
+        "term": "in advance",
+        "translation": "заранее"
+      },
+      {
+        "term": "look at those clouds",
+        "translation": "посмотри на эти облака"
+      },
+      {
+        "term": "have something in mind",
+        "translation": "иметь что-то в виду"
+      }
+    ],
+    "free": {
+      "prompt": "Представьте, что вы видите тучи. Сделайте прогноз по этому признаку.",
+      "criteria": "Одно уместное предложение с be going to + базовая форма о погоде или дожде."
+    }
+  },
+  "first-steps": {
+    "heading": "Представьтесь и спросите имя собеседника",
+    "paragraphs": [
+      "Начните знакомство с **подлежащего** и формы **be**. [[Hi, I’m Mia.]] — так можно представиться. В формальном письме легко выбрать полное [[My name is Mia.]]",
+      "Для простого обмена репликами достаточно двух вопросов.\n[[What’s your name?]] — вы спрашиваете имя.\n[[Are you new here?]] — уточняете, впервые ли человек здесь.\nВ кратком утвердительном ответе сохраняйте полную форму: [[Yes, I am.]]",
+      "Произнесите четыре фразы: [[I’m Mia.]] [[I’m new here.]] [[I’m from London.]] [[Nice to meet you.]] Затем замените имя и место своими."
+    ],
+    "patterns": [
+      {
+        "label": "О себе",
+        "example": "I’m Mia.",
+        "explanation": "I выбирает am."
+      },
+      {
+        "label": "О собеседнике",
+        "example": "You’re early.",
+        "explanation": "You выбирает are."
+      },
+      {
+        "label": "О другом человеке",
+        "example": "She’s my teacher.",
+        "explanation": "He и she выбирают is."
+      },
+      {
+        "label": "Вопрос",
+        "example": "Are you new here?",
+        "explanation": "Форма be выходит перед подлежащим."
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "Бейдж для be",
+        "description": "Подпишите три бейджа: I → am, you → are, she → is. Меняйте бейдж одновременно с человеком."
+      },
+      {
+        "title": "Поменяйте порядок",
+        "description": "В утверждении [[You are ready.]] сначала человек. В вопросе [[Are you ready?]] сначала вспомогательная форма."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "nice to meet you",
+        "translation": "приятно познакомиться"
+      },
+      {
+        "term": "new here",
+        "translation": "здесь впервые"
+      },
+      {
+        "term": "my name is …",
+        "translation": "меня зовут …"
+      },
+      {
+        "term": "be from",
+        "translation": "быть родом из"
+      }
+    ],
+    "free": {
+      "prompt": "Представьтесь по-английски и скажите, откуда вы. Можно придумать имя и город.",
+      "criteria": "Есть короткое приветствие или имя и уместная форма I am / I’m, например I’m Dina. I’m from Kazan."
+    }
+  },
+  "survival-questions": {
+    "heading": "Задайте вопрос в дороге или на стойке",
+    "paragraphs": [
+      "Начать просьбу к незнакомцу поможет [[Excuse me.]] Затем называйте предмет вопроса: **where** для места, **when** для времени, **how much** для цены. [[How much is the ticket?]]",
+      "Разберите две конструкции.\n[[Where is the station?]] — в вопросе уже есть **is**.\n[[When does the train leave?]] — **does** помогает обычному глаголу, поэтому **leave** остаётся в основной форме.",
+      "Для просьбы попробуйте [[Could you show me on the map?]] Это готовая вежливая фраза. Вы можете заменить конец: [[Could you write it down, please?]]"
+    ],
+    "patterns": [
+      {
+        "label": "Место",
+        "example": "Where is the exit?",
+        "explanation": "Where запрашивает место."
+      },
+      {
+        "label": "Время",
+        "example": "When does it leave?",
+        "explanation": "Does переносит отметку третьего лица."
+      },
+      {
+        "label": "Цена",
+        "example": "How much is it?",
+        "explanation": "How much запрашивает стоимость."
+      },
+      {
+        "label": "Просьба",
+        "example": "Could you help me?",
+        "explanation": "После could используйте основу help."
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "Вопросительное окно",
+        "description": "Представьте три окна на табло: место = where, время = when, цена = how much."
+      },
+      {
+        "title": "Запасной вопрос",
+        "description": "Если ответ прозвучал слишком быстро, пригодится [[Could you say that again, please?]]"
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "show me on the map",
+        "translation": "покажите на карте"
+      },
+      {
+        "term": "how much is it?",
+        "translation": "сколько это стоит?"
+      },
+      {
+        "term": "say that again",
+        "translation": "повторить это"
+      },
+      {
+        "term": "the exit",
+        "translation": "выход"
+      }
+    ],
+    "free": {
+      "prompt": "Вежливо спросите на английском, где находится станция.",
+      "criteria": "Фраза должна быть вопросом о местонахождении станции и может начинаться с Excuse me."
+    }
+  },
+  "linking-ideas": {
+    "heading": "Свяжите причину, контраст и результат",
+    "paragraphs": [
+      "Сначала определите отношение между мыслями, потом выбирайте союз. **Because** вводит причину, **so** — результат. [[The roads were icy, so we left early.]]",
+      "Для контраста **although** присоединяет часть со своим подлежащим и глаголом: [[Although the roads were icy, we left early.]] После **despite** поставьте имя, местоимение или форму на -ing: [[Despite the icy roads, we left early.]]",
+      "В письме добавьте **however** между самостоятельными предложениями. [[The roads were icy. However, everyone arrived on time.]] Смысл меняется, если заменить however на therefore."
+    ],
+    "patterns": [
+      {
+        "label": "Причина",
+        "example": "We stayed because it was warm.",
+        "explanation": "Because отвечает почему."
+      },
+      {
+        "label": "Результат",
+        "example": "It was warm, so we stayed.",
+        "explanation": "So вводит последствие."
+      },
+      {
+        "label": "Контраст с предложением",
+        "example": "Although it rained, we stayed.",
+        "explanation": "После although есть подлежащее и глагол."
+      },
+      {
+        "label": "Контраст с именем",
+        "example": "Despite the rain, we stayed.",
+        "explanation": "После despite — the rain."
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "Два моста",
+        "description": "Although пропускает целое предложение. Despite пропускает именную группу или -ing."
+      },
+      {
+        "title": "Стрелка причинности",
+        "description": "От ледяной дороги ведите стрелку к раннему выезду. В сторону результата смотрит so."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "despite the delay",
+        "translation": "несмотря на задержку"
+      },
+      {
+        "term": "as a result",
+        "translation": "в результате"
+      },
+      {
+        "term": "on the other hand",
+        "translation": "с другой стороны"
+      },
+      {
+        "term": "even though",
+        "translation": "несмотря на то что"
+      }
+    ],
+    "free": {
+      "prompt": "Свяжите две мысли: шёл дождь, но мы продолжали идти. Используйте although или despite.",
+      "criteria": "Передан контраст, хотя прибегли к although с придаточным или despite с именной группой/формой -ing."
+    }
+  },
+  "academic-hedging": {
+    "heading": "Ограничьте силу вывода по доказательствам",
+    "paragraphs": [
+      "В академическом тексте важно показать, **нас­колько уверенно** можно защищать вывод. Небольшое наблюдательное исследование помогает выявить связь. Оно само по себе редко подтверждает причину.",
+      "[[The change caused the improvement.]] утверждает причинный эффект. [[The results suggest that the change may have contributed to the improvement.]] описывает более осторожный вывод. **May have contributed** оставляет место другим объяснениям.",
+      "Добавьте предел применимости. [[This interpretation may hold for small classes.]] ограничивает контекст. [[A larger study would be needed to confirm the effect.]] даёт читателю понять, что ещё следует проверить."
+    ],
+    "patterns": [
+      {
+        "label": "Осторожное предположение",
+        "example": "The results suggest a link.",
+        "explanation": "Suggest даёт гипотезу."
+      },
+      {
+        "label": "Альтернатива",
+        "example": "Another factor could explain it.",
+        "explanation": "Could сохраняет другое объяснение."
+      },
+      {
+        "label": "Граница",
+        "example": "The effect may not extend to larger groups.",
+        "explanation": "Вывод ограничен."
+      },
+      {
+        "label": "Сильное утверждение",
+        "example": "The results establish a causal link.",
+        "explanation": "Уместно при достаточном исследовательском дизайне."
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "Регулятор уверенности",
+        "description": "Поверните ручку от may через suggests к establishes. Каждое деление требует более сильного основания."
+      },
+      {
+        "title": "Границы рамки",
+        "description": "Добавьте group, context или data period, чтобы не распространить вывод на весь мир."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "there is limited evidence",
+        "translation": "данных недостаточно"
+      },
+      {
+        "term": "within this sample",
+        "translation": "в пределах этой выборки"
+      },
+      {
+        "term": "a plausible explanation",
+        "translation": "правдоподобное объяснение"
+      },
+      {
+        "term": "the finding suggests",
+        "translation": "результат позволяет предположить"
+      }
+    ],
+    "free": {
+      "prompt": "Сформулируйте осторожный вывод: в небольшом исследовании школьники сделали меньше ошибок после изменения расписания.",
+      "criteria": "Нужно осторожное английское утверждение с may, could, appears to или suggests, без заявления о доказанной причинности."
+    }
+  },
+  "register-and-nuance": {
+    "heading": "Передайте одну просьбу с разной степенью дистанции",
+    "paragraphs": [
+      "**Регистр** описывает, как ваша формулировка соотносится со сценой, адресатом и целью. В спешке [[Send me the link.]] естественно между коллегами, уже договорившимися. Незнакомому человеку можно написать [[Could you send me the link when you have a moment?]]",
+      "В несогласии сначала обозначьте понятое, затем уточните расхождение. [[I take your point about the schedule, though I’m not sure that estimate applies here.]] Благодаря this clause слушатель знает, с чем именно спорят.",
+      "Для срочного случая не прячьте срок за мягкими словами. [[Could you send the revised plan by noon? We need it for the meeting.]] сохраняет уважительный тон и оставляет понятный срок."
+    ],
+    "patterns": [
+      {
+        "label": "Краткая рабочая просьба",
+        "example": "Send me the latest draft, please.",
+        "explanation": "Подходит, когда роль и задача уже понятны."
+      },
+      {
+        "label": "Нейтральная просьба",
+        "example": "Could you send me the draft by noon?",
+        "explanation": "Сохраняет ясный срок с более мягкой формой."
+      },
+      {
+        "label": "Косвенное несогласие",
+        "example": "I take your point, though I read the data differently.",
+        "explanation": "Признаёт услышанное и уточняет позицию."
+      },
+      {
+        "label": "Уточнение",
+        "example": "Could we revisit that assumption?",
+        "explanation": "Просит проверить основание, а не оценивать собеседника."
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "Две ручки, не одна",
+        "description": "Степень прямоты и формальность не обязаны двигаться вместе. Срочный срок может оставаться ясным при уважительном тоне."
+      },
+      {
+        "title": "Сначала точка согласия",
+        "description": "В Beginning [[I take your point…]] назовите конкретное основание. После though объясните, что меняете в интерпретации."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "I take your point",
+        "translation": "я понимаю вашу мысль"
+      },
+      {
+        "term": "with that in mind",
+        "translation": "учитывая это"
+      },
+      {
+        "term": "I’d put it differently",
+        "translation": "я бы сформулировал иначе"
+      },
+      {
+        "term": "when you have a moment",
+        "translation": "когда у вас будет минутка"
+      }
+    ],
+    "free": {
+      "prompt": "Вежливо попросите незнакомого коллегу отправить обновлённый план до полудня, объяснив зачем.",
+      "criteria": "Английская просьба уважительная, называет обновлённый план, срок до полудня и рабочую причину."
+    }
+  }
+}
