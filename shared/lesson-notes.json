@@ -1259,5 +1259,116 @@
       "prompt": "Вы не слышите собеседника, старый инвайт не открывается, а команда из разных городов. Напишите 2–3 короткие реплики: предложите перейти на текст, мягко попросите прислать ссылку заново и подтвердите субботу в 18:00 UTC.",
       "criteria": "Английские реплики предлагают перейти на текст (например, Let’s switch to text), вежливо просят заново прислать ссылку (Could you resend the link? или другой грамматически корректный эквивалент) и подтверждают субботу, 18:00, часовой пояс UTC. Разговорные сокращения и 6 p.m. UTC допустимы. Оценивайте ясность и смысл, а не совпадение с образцом."
     }
+  },
+  "hotel-late-arrival": {
+    "heading": "Четыре шага, чтобы не остаться перед закрытой стойкой",
+    "paragraphs": [
+      "У вас уже есть бронь на сегодняшнюю ночь. Поезд задерживается: вместо 22:10 на табло теперь 23:50, а от вокзала ещё ехать. Позвоните, пока стойка работает. Результат главы: за четыре короткие реплики вы назовёте бронь, сообщите время, выясните порядок заселения и подтвердите инструкцию. Пригодятся простые вопросы с **can** и чтение времени.",
+      "Сначала помогите администратору найти заказ: [[I have a booking under the name Patel. My booking reference is HN42.]] **Under the name** вводит имя, а **booking reference** — номер заказа. Британское **reception** и распространённое в американском английском **front desk** здесь обозначают стойку регистрации. В звонке необязательно произносить и имя, и номер, если сотрудник уже нашёл бронь.",
+      "Дайте оценку времени: [[My train is delayed. I expect to arrive around twelve twenty.]] **Around** означает «примерно». Если важно отличить день от ночи, добавьте [[That’s after midnight.]] **Around midnight** — примерно в полночь (до или после), **after midnight** — только после. Назовите также дату брони, если есть риск, что её спутают со следующей ночью.",
+      "Когда исход неизвестен, задайте условие: [[If I arrive after midnight, can I still check in?]] Слова **if I arrive** обозначают будущую возможность, хотя форма — настоящее время. Здесь не нужно [[If I will arrive after midnight…]] Вне условия прогноз со **will** уместен: [[I won’t arrive before midnight.]] Не путайте **check in** (заселиться) и **check out** (выехать).",
+      "Если отель может сохранить номер, но вы не знаете до какого времени, спросите [[Could you hold the room until twelve thirty?]] Глагол после **could you** — **hold**, не **to hold**. **Until** даёт границу ожидания. Если стойка закрывается, уточните альтернативу и повторите её: [[Let me check: I use the side entrance, right?]] Это подтверждение, а не просьба оставить дверь открытой.",
+      "В реальной поездке правила разных отелей отличаются. Пока сотрудник не подтвердил время и способ доступа, не считайте заселение согласованным. В примере номер и инструкции вымышлены; для упражнения не нужны настоящие личные данные."
+    ],
+    "patterns": [
+      {
+        "label": "Условие в будущем: if + настоящее",
+        "example": "If I arrive after midnight, can I still check in?",
+        "explanation": "После **if** здесь **I arrive**, не **I will arrive**. Во второй части задайте вопрос о возможном действии.",
+        "image": {
+          "src": "/art/hotel-late-arrival/if-clauses.webp",
+          "alt": "Две цветные части: условие о времени и вопрос о заселении."
+        }
+      },
+      {
+        "label": "Просьба: could you + глагол",
+        "example": "Could you hold the room until midnight?",
+        "explanation": "После **could you** используйте **hold**, без **to**. **Until** задаёт предел: держать номер до полуночи.",
+        "image": {
+          "src": "/art/hotel-late-arrival/could-hold.webp",
+          "alt": "Отдельно выделены could you, hold и крайний срок."
+        }
+      },
+      {
+        "label": "Подтверждение: let me check",
+        "example": "Let me check: I use the side entrance, right?",
+        "explanation": "Повторите инструкцию своими словами. **Right?** просит подтвердить, что вы верно её поняли.",
+        "image": {
+          "src": "/art/hotel-late-arrival/readback.webp",
+          "alt": "Стрелка от инструкции о боковом входе к её повторению гостем."
+        }
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "Условие и прогноз — не одно и то же",
+        "description": "В условии этого типа употребляйте **if I arrive**, а в самостоятельном прогнозе — **I’ll arrive**."
+      },
+      {
+        "title": "Повторить, не просто согласиться",
+        "description": "Завершите звонок конкретикой: [[The side entrance after eleven, right?]]"
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "booking reference",
+        "translation": "номер бронирования",
+        "example": "My booking reference is HN42.",
+        "image": {
+          "src": "/art/hotel-late-arrival/reference.webp",
+          "alt": "На письме о бронировании выделен номер HN42."
+        }
+      },
+      {
+        "term": "front desk",
+        "translation": "стойка регистрации",
+        "example": "The front desk closes at eleven.",
+        "image": {
+          "src": "/art/hotel-late-arrival/front-desk.webp",
+          "alt": "За стойкой с настольной лампой стоит администратор."
+        }
+      },
+      {
+        "term": "hold the room",
+        "translation": "сохранить номер за гостем",
+        "example": "Could you hold the room until midnight?",
+        "image": {
+          "src": "/art/hotel-late-arrival/hold-room.webp",
+          "alt": "Карточка номера с именем гостя остаётся на стойке до полуночи."
+        }
+      },
+      {
+        "term": "late check-in",
+        "translation": "позднее заселение",
+        "example": "Do you offer late check-in?",
+        "image": {
+          "src": "/art/hotel-late-arrival/late-check-in.webp",
+          "alt": "Гость с чемоданом входит в ярко освещённое лобби ночью."
+        }
+      },
+      {
+        "term": "after midnight",
+        "translation": "после полуночи",
+        "example": "We might arrive after midnight.",
+        "image": {
+          "src": "/art/hotel-late-arrival/after-midnight.webp",
+          "alt": "Отметка 00:20 находится правее полуночи на шкале времени."
+        }
+      },
+      {
+        "term": "I expect to arrive around…",
+        "translation": "планирую приехать примерно в…",
+        "example": "I expect to arrive around twelve twenty.",
+        "image": {
+          "src": "/art/hotel-late-arrival/eta.webp",
+          "alt": "На часах 00:20; пунктирный интервал показывает, что время приблизительное."
+        }
+      }
+    ],
+    "free": {
+      "formCheck": "hotel-late-arrival",
+      "prompt": "Поезд задержался. У вас бронь HN42 на эту ночь, и вы будете у отеля примерно в 00:20. Напишите 2–4 короткие реплики администратору: назовите бронь, время и спросите, как заселиться после полуночи.",
+      "criteria": "Упомянута вымышленная бронь HN42, время около 00:20 (twelve twenty a.m., twenty past midnight, 00:20 или эквивалент). Есть естественный вежливый вопрос о позднем заселении/входе; условный вопрос допустим, но не обязателен. Учитывайте смысл, не требуйте дословного совпадения. Не начисляйте баллы за этот свободный ответ."
+    }
   }
 }

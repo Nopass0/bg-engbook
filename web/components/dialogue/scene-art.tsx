@@ -2,6 +2,7 @@ import type { Scenario } from "./model";
 import styles from "./practice.module.scss";
 
 export function SceneArt({ variant }: { variant: Scenario["visual"] }) {
+  if (variant === "hotel") return <img className={styles.art} width="360" height="160" src="/art/hotel-late-arrival/front-desk.webp" alt="Администратор отеля у стойки регистрации поздно вечером." />;
   const discord = variant === "discord";
   return (
     <svg
