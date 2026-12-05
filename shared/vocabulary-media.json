@@ -1,4 +1,46 @@
 {
+  "parcel": {
+    "image": {
+      "src": "/art/damaged-parcel/parcel.webp",
+      "alt": "Посылка с почтовой наклейкой стоит на коврике у двери."
+    },
+    "example": "The parcel arrived this morning."
+  },
+  "cracked": {
+    "image": {
+      "src": "/art/damaged-parcel/cracked.webp",
+      "alt": "От края кружки идёт трещина, но кружка ещё не развалилась."
+    },
+    "example": "The mug was cracked."
+  },
+  "order number": {
+    "image": {
+      "src": "/art/damaged-parcel/order-number.webp",
+      "alt": "В письме магазина отмечен вымышленный номер заказа PK204."
+    },
+    "example": "My order number is PK204."
+  },
+  "replacement": {
+    "image": {
+      "src": "/art/damaged-parcel/replacement.webp",
+      "alt": "Повреждённую кружку меняют на целую, деньги не возвращают."
+    },
+    "example": "I’d like a replacement, please."
+  },
+  "refund": {
+    "image": {
+      "src": "/art/damaged-parcel/refund.webp",
+      "alt": "Сумма покупки возвращается на платёжную карту."
+    },
+    "example": "Could I get a refund?"
+  },
+  "return label": {
+    "image": {
+      "src": "/art/damaged-parcel/return-label.webp",
+      "alt": "На коробку наклеивают новую этикетку для отправки обратно."
+    },
+    "example": "Could you email me a return label?"
+  },
   "voice channel": {
     "image": {"src": "/art/discord-chat/voice-channel.webp", "alt": "Голосовой канал выделен среди трёх каналов"},
     "example": "Let’s join the voice channel."

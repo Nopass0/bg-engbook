@@ -28,3 +28,8 @@
 - [Cambridge English Grammar Today, Requests](https://dictionary.cambridge.org/grammar/british-grammar/requests) и [British Council, Can and could](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/can-could): **can** может сообщать о способности или выражать просьбу; в просьбе **could** обычно менее прямолинеен и не обязательно указывает на прошедшее.
 - [Cambridge English Grammar Today, Please and thank you](https://dictionary.cambridge.org/grammar/british-grammar/please-and-thank-you): **please** в конце — естественный вариант, но не обязательное положение. Разница между дружеским и более осторожным регистром не сводится к одному слову.
 - Сцена, реплики, обложка, иллюстрации и анимации авторские. Часовой пояс повторяется в учебном сценарии как способ устранить двусмысленность, а не как правило грамматики. Для обеих анимаций доступны статические WebP при системной настройке уменьшения движения.
+
+### Посылка пришла повреждённой (B1, дополнительная глава)
+
+- [British Council LearnEnglish: Passives](https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/passives) — пассив меняет фокус сообщения, для прошлого используется `was/were + past participle`.
+- [Cambridge Dictionary: replacement](https://dictionary.cambridge.org/dictionary/english/replacement), [refund](https://dictionary.cambridge.org/dictionary/english/refund) — замена товара и возврат денег различаются. Рассказ, подтверждение заказа, примеры, визуалы и варианты диалога авторские. Условия вымышленного магазина не объясняют правила возврата реальных магазинов.

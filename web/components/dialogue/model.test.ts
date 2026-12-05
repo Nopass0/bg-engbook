@@ -58,3 +58,16 @@ test("Cafe: recover after a rough start and decide which replacement to accept",
   expect(chooseReply(scenario, repaired, "soy").current).toBe("new-latte");
   expect(chooseReply(scenario, repaired, "black").current).toBe("new-coffee");
 });
+
+test("Parcel: the next step differs for replacement, refund and an unresolved return", () => {
+  const p = scenarios["parcel-support"];
+  const start = startDialogue(p);
+  const options = chooseReply(p, start, "describe");
+  const label = chooseReply(p, options, "replace");
+  expect(chooseReply(p, label, "confirm").current).toBe("replaced");
+  expect(chooseReply(p, label, "misread").current).toBe("unresolved");
+  expect(chooseReply(p, options, "refund").current).toBe("refunded");
+  const clarification = chooseReply(p, start, "blame");
+  expect(chooseReply(p, clarification, "repair").current).toBe(options.current);
+  expect(undoReply(label)).toEqual(options);
+});
