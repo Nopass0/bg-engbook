@@ -818,5 +818,73 @@
         ]
       }
     ]
+  },
+  "hotel-late-arrival": {
+    "title": "Позднее заселение в отель",
+    "rule": "Сообщите, когда приедете, уточните условие заселения и повторите инструкцию.",
+    "formula": "If + present simple, can I + base verb …?",
+    "example": "If I arrive after midnight, can I still check in?",
+    "example2": "Could you hold the room until midnight?",
+    "negative": "I won’t get there before midnight.",
+    "question": "Do you offer late check-in?",
+    "term": "booking reference",
+    "translation": "номер бронирования",
+    "memory": "Бронь → время → условие → подтверждение.",
+    "contrast": "[[I won’t get there before midnight.]] Это прогноз. [[If I get there after midnight, can I still check in?]] Это вопрос на случай, если условие выполнится.",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "Вы можете приехать после двенадцати ночи. Как спросить, заселят ли вас в этом случае?",
+        "answer": "If I arrive after midnight, can I still check in?",
+        "options": [
+          "If I will arrive after midnight, can I still check in?",
+          "If I arrive after midnight, can I still check in?",
+          "Can you check out at midnight?"
+        ]
+      },
+      {
+        "kind": "text",
+        "prompt": "Вставьте одно слово: Could you hold the room ___ midnight? («до полуночи»)",
+        "answer": "until"
+      },
+      {
+        "kind": "order",
+        "prompt": "Соберите мягкую просьбу сохранить номер за вами.",
+        "answer": "Could you hold the room?",
+        "options": [
+          "the",
+          "room?",
+          "you",
+          "Could",
+          "hold"
+        ]
+      },
+      {
+        "kind": "match",
+        "prompt": "Подберите подходящую реплику к каждой задаче.",
+        "answer": "My booking reference is HN42.|I expect to arrive around twelve twenty.|I use the side entrance, right?",
+        "options": [
+          "I use the side entrance, right?",
+          "My booking reference is HN42.",
+          "I expect to arrive around twelve twenty."
+        ],
+        "targets": [
+          "Назвать номер брони",
+          "Сообщить примерное время",
+          "Перепроверить инструкцию"
+        ]
+      },
+      {
+        "kind": "choice",
+        "prompt": "Администратор сказал, что главный вход ночью закрыт. Что лучше ответить?",
+        "answer": "Let me check: I use the side entrance, right?",
+        "options": [
+          "I think I have a reservation.",
+          "Let me check: I use the side entrance, right?",
+          "Yes, I will check out now."
+        ]
+      }
+    ]
   }
 }

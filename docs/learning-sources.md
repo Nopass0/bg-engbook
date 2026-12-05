@@ -28,3 +28,9 @@
 - [Cambridge English Grammar Today, Requests](https://dictionary.cambridge.org/grammar/british-grammar/requests) и [British Council, Can and could](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/can-could): **can** может сообщать о способности или выражать просьбу; в просьбе **could** обычно менее прямолинеен и не обязательно указывает на прошедшее.
 - [Cambridge English Grammar Today, Please and thank you](https://dictionary.cambridge.org/grammar/british-grammar/please-and-thank-you): **please** в конце — естественный вариант, но не обязательное положение. Разница между дружеским и более осторожным регистром не сводится к одному слову.
 - Сцена, реплики, обложка, иллюстрации и анимации авторские. Часовой пояс повторяется в учебном сценарии как способ устранить двусмысленность, а не как правило грамматики. Для обеих анимаций доступны статические WebP при системной настройке уменьшения движения.
+
+### Позднее заселение в отель (A2–B1, дополнительная глава)
+
+- [Cambridge Grammar Today: conditionals](https://dictionary.cambridge.org/grammar/british-grammar/first-conditional) — настоящее время в условии о вероятном будущем и допустимый вопрос с модальным глаголом в главной части. Тест проверяет этот конкретный шаблон, не все случаи употребления `will` после `if`.
+- [Cambridge Grammar Today: could](https://dictionary.cambridge.org/grammar/british-grammar/could) — `could` для вежливой просьбы, а не только для прошедшего времени.
+- [British Council LearnEnglish: an email to book a hotel](https://learnenglish.britishcouncil.org/free-resources/writing/a1/email-book-hotel) — базовая лексика брони и заселения. Глава тренирует другой навык: изменение времени приезда по телефону. Диалог, отель, номер брони и все примеры оригинальные и вымышленные.

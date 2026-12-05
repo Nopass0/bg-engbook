@@ -1,0 +1,27 @@
+.sequence {
+  margin: 1.25rem 0;
+  overflow: hidden;
+  border-radius: 1rem;
+  border: 1px solid color-mix(in srgb, currentColor 20%, transparent);
+}
+.sequence img, .tile img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: .65rem;
+}
+.sequence figcaption { padding: .8rem 1rem; }
+.grid {
+  display: grid;
+  gap: .85rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+}
+.tile {
+  min-width: 0;
+  padding: .8rem;
+  border: 1px solid color-mix(in srgb, currentColor 20%, transparent);
+  border-radius: .9rem;
+}
+.tile img { margin-block: .4rem; }
+.tile summary { cursor: pointer; }
+.tile summary:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }

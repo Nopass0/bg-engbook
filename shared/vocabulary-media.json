@@ -22,5 +22,47 @@
   "either works for me.": {
     "image": {"src": "/art/discord-chat/either-works.webp", "alt": "И пятница, и суббота ведут к одной отметке согласия"},
     "example": "Friday or Saturday? Either works for me."
+  },
+  "booking reference": {
+    "image": {
+      "src": "/art/hotel-late-arrival/reference.webp",
+      "alt": "На письме о бронировании выделен номер HN42."
+    },
+    "example": "My booking reference is HN42."
+  },
+  "front desk": {
+    "image": {
+      "src": "/art/hotel-late-arrival/front-desk.webp",
+      "alt": "За стойкой с настольной лампой стоит администратор."
+    },
+    "example": "The front desk closes at eleven."
+  },
+  "hold the room": {
+    "image": {
+      "src": "/art/hotel-late-arrival/hold-room.webp",
+      "alt": "Карточка номера с именем гостя остаётся на стойке до полуночи."
+    },
+    "example": "Could you hold the room until midnight?"
+  },
+  "late check-in": {
+    "image": {
+      "src": "/art/hotel-late-arrival/late-check-in.webp",
+      "alt": "Гость с чемоданом входит в ярко освещённое лобби ночью."
+    },
+    "example": "Do you offer late check-in?"
+  },
+  "after midnight": {
+    "image": {
+      "src": "/art/hotel-late-arrival/after-midnight.webp",
+      "alt": "Отметка 00:20 находится правее полуночи на шкале времени."
+    },
+    "example": "We might arrive after midnight."
+  },
+  "i expect to arrive around…": {
+    "image": {
+      "src": "/art/hotel-late-arrival/eta.webp",
+      "alt": "На часах 00:20; пунктирный интервал показывает, что время приблизительное."
+    },
+    "example": "I expect to arrive around twelve twenty."
   }
 }
