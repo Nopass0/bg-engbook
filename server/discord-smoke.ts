@@ -56,6 +56,14 @@ try {
   const after = (await api.words.get()).data;
   assert.equal(after?.length, 6);
   assert.deepEqual(after?.find((item) => item.term === "resend"), existing);
+  const feedback = await lesson.feedback.post({
+    mode: "rule",
+    answer: "Let's to switch to text. Could you to resend the link? Saturday at 18:00 UTC.",
+  });
+  assert.equal(feedback.status, 200);
+  assert.equal(feedback.data?.verdict, "revise");
+  assert.equal(feedback.data?.title, "Уберите лишнее to");
+  assert.equal((await api.me.get()).data?.xp, 30);
   const progress = (await api.progress.get()).data;
   assert.equal(progress?.level, initialProgress.level);
   assert.equal(progress?.next?.id, initialProgress.next?.id);
