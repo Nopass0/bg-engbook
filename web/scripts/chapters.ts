@@ -110,7 +110,9 @@ async function chapterMetadata(location: string) {
 }
 async function build(dir: string): Promise<Entry[]> {
   const items: Entry[] = [];
-  for (const item of await readdir(dir, { withFileTypes: true })) {
+  const entries = await readdir(dir, { withFileTypes: true });
+  entries.sort((a, b) => (a.name < b.name ? -1 : a.name > b.name ? 1 : 0));
+  for (const item of entries) {
     const location = resolve(dir, item.name);
     const id = relative(root, location).replaceAll("\\", "/");
     if (item.isDirectory()) {

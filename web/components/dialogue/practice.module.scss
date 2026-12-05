@@ -1,0 +1,121 @@
+.hub {
+  max-width: 840px;
+  margin-inline: auto;
+  min-width: 0;
+}
+.practice {
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: var(--panel);
+  overflow: hidden;
+  min-width: 0;
+  margin-block: 1rem;
+  color: var(--text);
+}
+.art {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 210px;
+  padding: 10px;
+}
+.body {
+  padding: clamp(16px, 4vw, 30px);
+}
+.eyebrow {
+  color: var(--accent);
+  font-size: .82rem;
+  font-weight: 800;
+  letter-spacing: .06em;
+  margin-bottom: .4rem;
+}
+.eyebrow span {
+  margin-inline-start: .5em;
+  padding: .14em .5em;
+  border: 1px solid var(--line);
+  border-radius: 2em;
+  color: var(--text);
+}
+.goal, .situation {
+  color: var(--muted);
+  max-width: 62ch;
+}
+.step {
+  font-size: 1rem;
+  margin-top: 1.2rem;
+  width: fit-content;
+}
+.bubble, .feedback {
+  background: var(--raised);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: .85rem 1rem;
+  min-width: 0;
+}
+.bubble b {
+  display: block;
+  font-size: .8rem;
+  color: var(--muted);
+}
+.feedback {
+  border-inline-start: 4px solid var(--accent);
+  margin-block-start: 1rem;
+}
+.feedback p:last-child {
+  margin: 0;
+}
+.replies {
+  display: grid;
+  gap: .6rem;
+  margin-block-start: 1rem;
+}
+.choice, .selector button {
+  display: flex;
+  align-items: center;
+  gap: .65rem;
+  min-width: 0;
+  min-height: 48px;
+  border: 1px solid var(--line);
+  color: var(--text);
+  background: var(--raised);
+  border-radius: 12px;
+  padding: .7rem .85rem;
+  font: inherit;
+  text-align: start;
+  transition: background-color .16s ease-out, border-color .16s ease-out;
+}
+.choice {
+  justify-content: space-between;
+}
+.selector button:hover, .choice:hover, .selector button[aria-pressed="true"] {
+  background: var(--bg);
+  border-color: var(--accent);
+}
+.choice svg, .selector svg {
+  flex: 0 0 auto;
+  color: var(--accent);
+}
+.actions, .selector {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .55rem;
+  margin-block-start: .9rem;
+}
+.transcript {
+  margin-block-start: 1rem;
+}
+.transcript summary {
+  cursor: pointer;
+  width: fit-content;
+  font-weight: 700;
+}
+.selector small {
+  display: block;
+  color: var(--muted);
+}
+@media (prefers-reduced-motion: reduce) {
+  .choice, .selector button {
+    transition: none;
+  }
+}

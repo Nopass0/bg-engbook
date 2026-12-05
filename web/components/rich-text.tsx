@@ -12,6 +12,7 @@ export function Speak({ text }: { text: string }) {
         lang="en"
         type="button"
         className="speak-inline"
+        data-engbook-phrase={text}
         aria-label={"Прослушать " + text}
         aria-busy={busy}
         disabled={busy}

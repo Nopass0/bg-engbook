@@ -6,7 +6,7 @@ const routes = new Set([
   "settings",
   "subscription",
   "history",
-  "dictionary", "route",
+  "dictionary", "route", "dialogues",
   "admin",
   ...chapters,
 ]);

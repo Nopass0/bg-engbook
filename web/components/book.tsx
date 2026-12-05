@@ -10,6 +10,7 @@ import {
   Clock3,
   House,
   Menu,
+  MessagesSquare,
   Moon,
   Settings,
   Shield,
@@ -37,6 +38,7 @@ import {
   History,
 } from "./profile";
 import Loading from "./loading";
+import { DialogueHub } from "./dialogue/hub";
 import { JourneyCard, JourneyPage, useJourney } from "./journey";
 
 function ChapterIcon({ name }: { name: string }) {
@@ -215,6 +217,15 @@ export function Book({ path }: { path: string }) {
             <BookOpenText size={18} />
             Словарь
           </Link>
+          <Link
+            href="/dialogues"
+            onClick={close}
+            className={path === "dialogues" ? "selected" : ""}
+            aria-current={path === "dialogues" ? "page" : undefined}
+          >
+            <MessagesSquare size={18} aria-hidden="true" />
+            Диалоги
+          </Link>
           {user.role === "ADMIN" && (
             <Link href="/admin" onClick={close}>
               <Shield size={18} />
@@ -346,6 +357,8 @@ export function Book({ path }: { path: string }) {
           <History user={user} />
         ) : path === "dictionary" ? (
           <Dictionary />
+        ) : path === "dialogues" ? (
+          <DialogueHub />
         ) : path === "route" ? (
           <JourneyPage />
         ) : path === "admin" ? (

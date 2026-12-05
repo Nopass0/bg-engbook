@@ -1,0 +1,26 @@
+{
+  "voice channel": {
+    "image": {"src": "/art/discord-chat/voice-channel.webp", "alt": "Голосовой канал выделен среди трёх каналов"},
+    "example": "Let’s join the voice channel."
+  },
+  "unmute": {
+    "image": {"src": "/art/discord-chat/unmute.webp", "alt": "Перечёркнутый микрофон сменяется включённым"},
+    "example": "Can you unmute for a second?"
+  },
+  "resend": {
+    "image": {"src": "/art/discord-chat/resend.webp", "alt": "Ссылка появляется во втором, заново отправленном сообщении"},
+    "example": "Could you resend the link?"
+  },
+  "switch to text": {
+    "image": {"src": "/art/discord-chat/switch-to-text.webp", "alt": "Стрелка ведёт от выключенного микрофона к текстовому сообщению"},
+    "example": "Let’s switch to text."
+  },
+  "are we still on for friday?": {
+    "image": {"src": "/art/discord-chat/still-on.webp", "alt": "На карточке календаря рядом с часами стоит галочка подтверждения"},
+    "example": "Are we still on for Friday?"
+  },
+  "either works for me.": {
+    "image": {"src": "/art/discord-chat/either-works.webp", "alt": "И пятница, и суббота ведут к одной отметке согласия"},
+    "example": "Friday or Saturday? Either works for me."
+  }
+}

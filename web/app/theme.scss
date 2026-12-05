@@ -586,3 +586,46 @@ progress {
     transform: translateY(100%);
   }
 }
+
+.element-context {
+  width: min(17rem, calc(100vw - 1rem));
+  max-height: calc(100vh - 1rem);
+  overflow-y: auto;
+}
+.element-context button {
+  width: 100%;
+  min-height: 2.75rem;
+  text-align: start;
+  white-space: normal;
+}
+.element-context button:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -2px;
+  border-radius: .4rem;
+}
+.element-context-status:empty { display: none; }
+.element-context-status:not(:empty) {
+  position: fixed;
+  inset: auto 1rem 1rem auto;
+  z-index: 110;
+  max-width: min(24rem, calc(100vw - 2rem));
+  background: var(--panel, Canvas);
+  color: var(--text, CanvasText);
+  border: 1px solid currentColor;
+  border-radius: .65rem;
+  padding: .65rem .9rem;
+}
+.figure-caption-actions {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  justify-content: space-between;
+}
+.figure-menu-button {
+  display: inline-grid;
+  place-items: center;
+  flex: 0 0 2.75rem;
+  min-height: 2.75rem;
+  border-radius: .6rem;
+}
+.figure-menu-button:hover { background: var(--raised); }
