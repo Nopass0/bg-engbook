@@ -1,3 +1,4 @@
+import { clinicScenario } from "./clinic-scenario";
 import { nightBusScenario } from "./night-bus-scenario";
 import { handoverScenario } from "./handover-scenario";
 import { parcelScenario } from "./parcel-scenario";
@@ -100,6 +101,7 @@ export const scenarios = {
     },
   },
   "parcel-support": parcelScenario,
+  "clinic-appointment": clinicScenario,
 } as const satisfies Readonly<Record<string, Scenario>>;
 
 export type ScenarioId = keyof typeof scenarios;

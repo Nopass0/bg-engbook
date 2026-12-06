@@ -1,4 +1,115 @@
 {
+  "clinic-appointment": {
+    "heading": "Перенести запись, а не потерять её",
+    "paragraphs": [
+      "Вы звоните в вымышленную регистратуру Maple Clinic: запись стоит на вторник в девять утра, но вы в это время заняты. Цель урока: попросить перенос, понять предложение, прочитать обратно день и время. Нужны базовые вопросы и числа; медицинские советы не обсуждаются.",
+      "Начните с ориентира: [[I have an appointment on Tuesday at nine.]] Если собеседник не слышал первую часть, повторите день и время, а не только [[My appointment.]] В этой фразе **appointment** — запланированный визит, не очередь и не номер талона.",
+      "Скажите, чего хотите: [[Could I reschedule my appointment?]] **Reschedule** означает назначить на другое время. **Cancel** означает отменить без обещания нового визита. После **could I** не ставьте **to**: вариант **could I to reschedule** не подходит.",
+      "Попросите конкретный диапазон: [[Is there an afternoon time slot on Thursday?]] Если предложили [[Thursday at half past three.]], это 15:30 в контексте разговора о второй половине дня. Если неясно, уточните [[Do you mean three thirty in the afternoon?]] Так вы проверяете, не предполагаете.",
+      "Если четверг подходит, скажите [[That works for me.]] После ответа регистратуры повторите [[Just to confirm, I’m coming in on Thursday at half past three.]] Форма **I’m coming in** здесь описывает согласованный будущий визит; указание на четверг помогает не понимать её как действие сейчас.",
+      "Если в нужное время мест нет, можно спросить [[Could you put me on the cancellation list?]] Лист ожидания сам по себе не означает новую запись. Уточните [[Should I keep my Tuesday appointment for now?]] и действуйте по ответу собеседника."
+    ],
+    "patterns": [
+      {
+        "label": "Просьба: could I + глагол",
+        "example": "Could I reschedule my appointment?",
+        "explanation": "После **could I** идёт базовая форма **reschedule**, без **to** и без **-ing**. Вы спрашиваете, можно ли перенести запись, а не отменяете её.",
+        "image": {
+          "src": "/art/clinic-appointment/request.webp",
+          "alt": "Выделены отдельные блоки Could I и reschedule, между ними нет to."
+        }
+      },
+      {
+        "label": "День и время: on и at",
+        "example": "Is there anything on Thursday at half past three?",
+        "explanation": "**On Thursday** выбирает день, **at half past three** — время на часах. Если важно, добавьте **in the afternoon** или **p.m.**",
+        "image": {
+          "src": "/art/clinic-appointment/on-at.webp",
+          "alt": "Четверг выделен в календаре, а 15:30 обозначено внутри выбранного дня."
+        }
+      },
+      {
+        "label": "Предложение не равно подтверждению",
+        "example": "Just to confirm, I’m coming in on Thursday at half past three.",
+        "explanation": "Повторяйте день и время после согласия сотрудника. **I’m coming in** здесь обозначает согласованный будущий визит, не поездку прямо сейчас.",
+        "image": {
+          "src": "/art/clinic-appointment/agreement.webp",
+          "alt": "Пунктир у предложенного времени сменяется галочкой только после согласия обеих сторон."
+        }
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "В какой день? В какой момент?",
+        "description": "**On** кладёт карточку на день в календаре; **at** ставит её на конкретное время."
+      },
+      {
+        "title": "Вариант → согласие → подтверждение",
+        "description": "Не считайте новый визит записанным после одного предложения времени. Сначала услышьте подтверждение, затем перечитайте детали."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "appointment",
+        "translation": "запись на приём",
+        "example": "I have an appointment on Tuesday.",
+        "image": {
+          "src": "/art/clinic-appointment/appointment.webp",
+          "alt": "Карточка подтверждённого приёма на вторник с именем и временем."
+        }
+      },
+      {
+        "term": "reschedule",
+        "translation": "перенести на другое время",
+        "example": "Could I reschedule my appointment?",
+        "image": {
+          "src": "/art/clinic-appointment/reschedule.webp",
+          "alt": "Карточка приёма перемещается со вторника на четверг."
+        }
+      },
+      {
+        "term": "time slot",
+        "translation": "свободный или выделенный промежуток времени",
+        "example": "Is there an afternoon time slot?",
+        "image": {
+          "src": "/art/clinic-appointment/slot.webp",
+          "alt": "В календаре среди занятых ячеек выделен свободный промежуток в 15:30."
+        }
+      },
+      {
+        "term": "cancellation list",
+        "translation": "список тех, кого оповестят об освободившейся записи",
+        "example": "Could you put me on the cancellation list?",
+        "image": {
+          "src": "/art/clinic-appointment/list.webp",
+          "alt": "После отмены записи освободившееся место предлагается человеку из списка ожидания."
+        }
+      },
+      {
+        "term": "does that work for you?",
+        "translation": "вам это подходит?",
+        "example": "We have Thursday at half past three. Does that work for you?",
+        "image": {
+          "src": "/art/clinic-appointment/works.webp",
+          "alt": "Администратор показывает время, а посетитель сверяет его со своим календарём."
+        }
+      },
+      {
+        "term": "confirm the time",
+        "translation": "подтвердить время",
+        "example": "Could you confirm the time, please?",
+        "image": {
+          "src": "/art/clinic-appointment/confirm.webp",
+          "alt": "Время в календаре и в сообщении совпадает: четверг, 15:30."
+        }
+      }
+    ],
+    "free": {
+      "prompt": "Напишите 2–3 реплики: старая запись во вторник в девять, новое время нужно позже полудня в четверг. Закончите повтором согласованного четверга в 15:30.",
+      "criteria": "Названы старый день и время; есть вежливый перенос, не отмена; новый день и время повторены после воображаемого согласия. Необязательно повторять образец дословно.",
+      "example": "I have an appointment on Tuesday at nine. Could I reschedule it for Thursday afternoon? Just to confirm, I’m coming in on Thursday at half past three."
+    }
+  },
   "night-bus": {
     "heading": "Спросите про маршрут, время и место выхода",
     "paragraphs": [

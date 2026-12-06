@@ -232,5 +232,47 @@
       "alt": "Сотрудник сверяет номер заявки и напоминает о ней по телефону."
     },
     "example": "Please follow up on ticket 18 before seven."
+  },
+  "appointment": {
+    "image": {
+      "src": "/art/clinic-appointment/appointment.webp",
+      "alt": "Карточка подтверждённого приёма на вторник с именем и временем."
+    },
+    "example": "I have an appointment on Tuesday."
+  },
+  "reschedule": {
+    "image": {
+      "src": "/art/clinic-appointment/reschedule.webp",
+      "alt": "Карточка приёма перемещается со вторника на четверг."
+    },
+    "example": "Could I reschedule my appointment?"
+  },
+  "time slot": {
+    "image": {
+      "src": "/art/clinic-appointment/slot.webp",
+      "alt": "В календаре среди занятых ячеек выделен свободный промежуток в 15:30."
+    },
+    "example": "Is there an afternoon time slot?"
+  },
+  "cancellation list": {
+    "image": {
+      "src": "/art/clinic-appointment/list.webp",
+      "alt": "После отмены записи освободившееся место предлагается человеку из списка ожидания."
+    },
+    "example": "Could you put me on the cancellation list?"
+  },
+  "does that work for you?": {
+    "image": {
+      "src": "/art/clinic-appointment/works.webp",
+      "alt": "Администратор показывает время, а посетитель сверяет его со своим календарём."
+    },
+    "example": "We have Thursday at half past three. Does that work for you?"
+  },
+  "confirm the time": {
+    "image": {
+      "src": "/art/clinic-appointment/confirm.webp",
+      "alt": "Время в календаре и в сообщении совпадает: четверг, 15:30."
+    },
+    "example": "Could you confirm the time, please?"
   }
 }

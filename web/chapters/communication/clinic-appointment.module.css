@@ -1,0 +1,9 @@
+.grid { display: grid; gap: .85rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 225px), 1fr)); }
+.tile { min-width: 0; padding: .8rem; border: 1px solid var(--line); border-radius: .9rem; }
+.tile img { margin-block: .4rem; }
+.tile summary { cursor: pointer; }
+.switches { display: flex; flex-wrap: wrap; gap: .5rem; margin-block: .7rem; }
+.switches button { padding: .55rem .85rem; border: 1px solid var(--line); border-radius: 2rem; cursor: pointer; }
+.switches button[aria-pressed=true] { border-color: var(--accent); color: var(--accent); }
+.switches button:focus-visible, .tile summary:focus-visible, .draft:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.draft { display: block; resize: vertical; width: 100%; min-height: 6rem; margin-block: .65rem; padding: .65rem; border: 1px solid var(--line); border-radius: .6rem; background: var(--panel); }
