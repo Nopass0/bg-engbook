@@ -1,3 +1,4 @@
+import { studioScenario } from "./studio-scenario";
 import { libraryScenario } from "./library-scenario";
 import { playtestScenario } from "./playtest-scenario";
 import { observatoryScenario } from "./observatory-scenario";
@@ -14,6 +15,7 @@ import { repairScenario } from "./repair-scenario";
 export const scenarios = {
   "playtest-feedback": playtestScenario,
   "library-renewal": libraryScenario,
+  "studio-lost-property": studioScenario,
   "observatory-night": observatoryScenario,
   "night-bus": nightBusScenario,
   "shift-handover": handoverScenario,

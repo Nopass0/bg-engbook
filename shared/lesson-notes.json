@@ -2506,5 +2506,121 @@
       "criteria": "Есть until для хранения, for для длительности и by для сдачи. Из текста понятно, что вторник, 18:00 — подтверждение дедлайна, а не предположение.",
       "example": "I need to keep the guide until Tuesday. Could I renew the loan for another week? Thanks. I’ll bring it back by six on Tuesday."
     }
+  },
+  "studio-lost-property": {
+    "heading": "Снаружи вопрос, внутри обычный порядок слов",
+    "paragraphs": [
+      "После занятия по керамике вы заметили, что синей тетради нет в сумке. На стойке лежат две похожие тетради. Нужно сначала узнать, сдавал ли её кто-нибудь, и только потом отличить свою по жёлтой резинке и инициалам.",
+      "Прямое [[Where is the sketchbook?]] нормально между знакомыми и в срочной ситуации. Обращаясь к незнакомому человеку, можно начать с [[Could you tell me where the sketchbook is?]] Здесь вопросительность уже выражена словами **Could you**. Не ставьте **is** перед **the sketchbook** второй раз.",
+      "В [[When does the studio close?]] **does** помогает задать вопрос. Во вложенной части возвращаем **closes**: [[Do you know when the studio closes?]] То же для прошлого: [[When did they find it?]] → [[Do you know when they found it?]] Меняется форма глагола, но здесь мы не пересказываем чужую реплику и не сдвигаем время автоматически.",
+      "Если нужен ответ «да» или «нет», используйте **if/whether**, а не **where**. [[Do you know if anyone handed it in?]] — нашли ли вообще. [[Could you tell me where they put it?]] — в каком месте. Если вещь пока не нашли, второй вопрос преждевременный.",
+      "В вопросе к подлежащему перестановки и так нет: [[Who handed it in?]] → [[Do you know who handed it in?]] А если вы не спрашиваете вслух, [[I wonder where they put it.]] обычно пишется с точкой.",
+      "Перенос: на вокзале сначала [[Do you know whether the last train has left?]] и, если нет, [[Could you tell me which platform it leaves from?]] Вторая фраза уточняет место, а не повторяет первый вопрос."
+    ],
+    "patterns": [
+      {
+        "label": "Wh-слово остаётся, порядок меняется",
+        "example": "Could you tell me where the sketchbook is?",
+        "explanation": "В прямом вопросе **Where is the sketchbook?** форма **is** раньше подлежащего. За **where** внутри реплики порядок как в утверждении: **the sketchbook is**.",
+        "image": {
+          "src": "/art/studio-lost-property/where-order.webp",
+          "alt": "Карточки SKETCHBOOK и IS меняются местами между двумя строками."
+        }
+      },
+      {
+        "label": "Когда do/does не нужны",
+        "example": "Could you tell me when the studio closes?",
+        "explanation": "В прямом **When does the studio close?** слово **does** только строит вопрос. Во вложенной части оно исчезает, а **close** становится **closes**. В [[Do you know what she does here?]] второе **does** значит «делает» и остаётся.",
+        "image": {
+          "src": "/art/studio-lost-property/does-order.webp",
+          "alt": "Карточка DOES исчезает, а CLOSE получает окончание S."
+        }
+      },
+      {
+        "label": "If и whether: ответ «да» или «нет»",
+        "example": "Do you know whether anyone handed it in?",
+        "explanation": "У прямого **Did anyone hand it in?** нет вопросительного слова. Добавьте **if** или **whether**, затем **anyone handed it in**. После **whether** в конце можно добавить **or not**.",
+        "image": {
+          "src": "/art/studio-lost-property/whether-fork.webp",
+          "alt": "Реплика WHETHER ANYONE HANDED IT IN разветвляется на YES и NO."
+        }
+      },
+      {
+        "label": "Вопросительный знак относится ко всей фразе",
+        "example": "I wonder where the sketchbook is.",
+        "explanation": "**Could you tell me …?** целиком вопрос, а **I wonder …** в нейтральном письме утверждение. В обоих вариантах внутри остаётся **the sketchbook is**.",
+        "image": {
+          "src": "/art/studio-lost-property/question-mark.webp",
+          "alt": "Одна внутренняя группа слов выделена цветом, внешние фразы заканчиваются вопросительным знаком и точкой."
+        }
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "Дверь и комната",
+        "description": "**Could you tell me** — дверь, через неё задаём вопрос. Внутри остаётся обычный порядок: **кто или что → что делает**."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "hand something in",
+        "translation": "сдать или передать вещь ответственному",
+        "example": "Did anyone hand in a sketchbook?",
+        "image": {
+          "src": "/art/studio-lost-property/hand-in.webp",
+          "alt": "Синюю тетрадь передают сотруднице через стойку."
+        }
+      },
+      {
+        "term": "lost property",
+        "translation": "найденные вещи; бюро находок",
+        "example": "Is there a lost property box?",
+        "image": {
+          "src": "/art/studio-lost-property/lost-property.webp",
+          "alt": "Ящик находок с шарфом, тетрадью и отдельными бирками."
+        }
+      },
+      {
+        "term": "leave something behind",
+        "translation": "забыть или оставить что-то после ухода",
+        "example": "I think I left my sketchbook behind.",
+        "image": {
+          "src": "/art/studio-lost-property/leave-behind.webp",
+          "alt": "Посетитель уходит, а синяя тетрадь остаётся на рабочем столе."
+        }
+      },
+      {
+        "term": "check the label",
+        "translation": "проверить этикетку или бирку",
+        "example": "Could you check the label for my initials?",
+        "image": {
+          "src": "/art/studio-lost-property/label.webp",
+          "alt": "На бирке тетради выделены инициалы M. K."
+        }
+      },
+      {
+        "term": "pick something up",
+        "translation": "забрать что-то",
+        "example": "Can I pick it up tomorrow morning?",
+        "image": {
+          "src": "/art/studio-lost-property/pick-up.webp",
+          "alt": "Посетитель забирает у стойки тетрадь по номеру бирки."
+        }
+      },
+      {
+        "term": "sketchbook",
+        "translation": "альбом или тетрадь для эскизов",
+        "example": "My sketchbook has a yellow elastic band.",
+        "image": {
+          "src": "/art/studio-lost-property/sketchbook.webp",
+          "alt": "Раскрытая тетрадь с эскизами чашек и жёлтой резинкой."
+        }
+      }
+    ],
+    "free": {
+      "prompt": "Оставьте на стойке три короткие строки: выясните, сдал ли кто-нибудь тетрадь, спросите, где её забрать, и назовите две приметы вещи.",
+      "criteria": "Есть вопрос с if или whether, один с where и обычным порядком слов, цвет тетради и ещё одна отличительная примета. Не обещайте прийти к неподтверждённому времени.",
+      "example": "Do you know if anyone handed in a sketchbook? Could you tell me where I can pick it up? Mine is blue with a yellow elastic band."
+    }
   }
 }

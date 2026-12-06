@@ -96,3 +96,9 @@
 - [British Council LearnEnglish: How long](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/how-long) — **for** измеряет длительность, но не задаёт конечную дату.
 - [British Council LearnEnglish: When (time and dates)](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/when-time-dates) — **on** с днями и **at** с часами. В отличие от упоминания until в главе про отель, здесь изучается контраст срока сдачи, периода хранения и длительности.
 - Иллюстрации, задания и правила вымышленной библиотеки авторские. Глава не меняет обязательный маршрут, свободный ответ сверяется по открытому образцу без начисления XP.
+
+### В керамической студии: косвенные вопросы (B1)
+
+- [Cambridge English Grammar Today: indirect questions and if/whether](https://dictionary.cambridge.org/uk/grammar/british-grammar/indirect-speech-reporting-questions): порядок слов и выбор союза. В главе это вопрос, задаваемый сейчас, а не пересказ прошлой реплики, поэтому правило о сдвиге времён здесь не вводится.
+- [British Council: Questions and negatives](https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/questions-and-negatives): прямые и косвенные вопросы. Свои ситуации и примеры построены вокруг двух похожих тетрадей; опорные навыки — базовые wh-вопросы, do/does/did и согласование в Present Simple.
+- Learner can ask whether a lost object was handed in, then ask where it can be collected and distinguish their own item. Урок дополнительный, обязательный маршрут не меняется.

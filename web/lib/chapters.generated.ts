@@ -310,6 +310,16 @@ export const chapters:ChapterNode[]=[
           "order": 13
         },
         "id": "communication/library-renewal"
+      },
+      {
+        "meta": {
+          "title": "В керамической студии: как вежливо уточнить, где искать",
+          "icon": "BookOpen",
+          "tag": "B1",
+          "lesson": "studio-lost-property",
+          "order": 14
+        },
+        "id": "communication/studio-lost-property"
       }
     ]
   }
@@ -331,6 +341,7 @@ export const pages:Record<string,ComponentType<{id:string}>>={"basics/first-step
 "communication/rehearsal-habits": dynamic(() => import("../chapters/communication/rehearsal-habits")),
 "communication/repair-counter": dynamic(() => import("../chapters/communication/repair-counter")),
 "communication/shift-handover": dynamic(() => import("../chapters/communication/shift-handover")),
+"communication/studio-lost-property": dynamic(() => import("../chapters/communication/studio-lost-property")),
 "grammar/future-continuous": dynamic(() => import("../chapters/grammar/future-continuous")),
 "grammar/future-perfect-continuous": dynamic(() => import("../chapters/grammar/future-perfect-continuous")),
 "grammar/future-perfect": dynamic(() => import("../chapters/grammar/future-perfect")),

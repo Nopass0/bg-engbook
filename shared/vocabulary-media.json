@@ -484,5 +484,47 @@
       "alt": "Книга раскрыта на столе читального зала и не уходит в сумку."
     },
     "example": "Is there a reference copy I can use here?"
+  },
+  "hand something in": {
+    "image": {
+      "src": "/art/studio-lost-property/hand-in.webp",
+      "alt": "Синюю тетрадь передают сотруднице через стойку."
+    },
+    "example": "Did anyone hand in a sketchbook?"
+  },
+  "lost property": {
+    "image": {
+      "src": "/art/studio-lost-property/lost-property.webp",
+      "alt": "Ящик находок с шарфом, тетрадью и отдельными бирками."
+    },
+    "example": "Is there a lost property box?"
+  },
+  "leave something behind": {
+    "image": {
+      "src": "/art/studio-lost-property/leave-behind.webp",
+      "alt": "Посетитель уходит, а синяя тетрадь остаётся на рабочем столе."
+    },
+    "example": "I think I left my sketchbook behind."
+  },
+  "check the label": {
+    "image": {
+      "src": "/art/studio-lost-property/label.webp",
+      "alt": "На бирке тетради выделены инициалы M. K."
+    },
+    "example": "Could you check the label for my initials?"
+  },
+  "pick something up": {
+    "image": {
+      "src": "/art/studio-lost-property/pick-up.webp",
+      "alt": "Посетитель забирает у стойки тетрадь по номеру бирки."
+    },
+    "example": "Can I pick it up tomorrow morning?"
+  },
+  "sketchbook": {
+    "image": {
+      "src": "/art/studio-lost-property/sketchbook.webp",
+      "alt": "Раскрытая тетрадь с эскизами чашек и жёлтой резинкой."
+    },
+    "example": "My sketchbook has a yellow elastic band."
   }
 }
