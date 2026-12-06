@@ -2738,5 +2738,121 @@
       "criteria": "Есть подтверждённый факт с even though, возможная ситуация с even if и необходимое условие с only if. Не перепутаны текущий факт и план.",
       "example": "Even though the tray is late, we are serving. Even if we run short of bowls, we’ll keep serving. We’ll serve dessert only if we have enough plates."
     }
+  },
+  "photo-walk": {
+    "heading": "Один и тот же запас, две разные оценки",
+    "paragraphs": [
+      "Восемь участников встретились у воды. В рюкзаке две запасные батареи, до темноты десять минут. Для одного группового кадра этого хватит. Для длинного обхода с раздачей батарей всей группе — нет.",
+      "[[We have a few spare batteries.]] Мы сообщаем, что запас всё-таки есть. [[We have few spare batteries.]] Те же две батареи становятся проблемой, если нужно выдать по одной каждому. Количество не обязательно меняется: меняется оценка.",
+      "[[We still have a little daylight.]] Небольшой запас дневного света ещё можно использовать. [[We have little daylight left.]] Свет почти закончился по меркам нашего плана. **A little** не гарантирует достаточность: можно сказать [[We have a little daylight, but not enough for the detour.]]",
+      "Считаются **batteries, shots** и **minutes**; поэтому [[a few minutes]]. **Time** и **daylight** в этих значениях — количество, не список предметов; поэтому [[a little time]]. Не говорите [[a few daylight]] или [[a little batteries]].",
+      "В разговоре **few** и **little** без a могут звучать формальнее, особенно как сухая сводка. Реплика [[We have very few batteries left.]] естественно подчёркивает нехватку; [[We don’t have many batteries left.]] передаёт близкую мысль более разговорно.",
+      "Проверьте перенос: [[A few people can help us.]] Вы нашли несколько помощников. [[Few people can help us.]] Помощников мало относительно задачи. Обе фразы могут описывать одну группу, если меняется цель."
+    ],
+    "patterns": [
+      {
+        "label": "A few + предметы",
+        "example": "We have a few spare batteries.",
+        "explanation": "Запасные батареи можно пересчитать. **A few** обращает внимание на то, что несколько штук всё-таки есть.",
+        "image": {
+          "src": "/art/photo-walk/a-few.webp",
+          "alt": "Две запасные батареи для одного запланированного кадра."
+        }
+      },
+      {
+        "label": "Few + предметы",
+        "example": "We have few spare batteries.",
+        "explanation": "Батареи те же, но для большой группы их мало. **Few** подчёркивает нехватку по сравнению с ожиданием.",
+        "image": {
+          "src": "/art/photo-walk/few.webp",
+          "alt": "Те же две батареи и шесть пустых мест в списке группы."
+        }
+      },
+      {
+        "label": "A little + количество",
+        "example": "We still have a little daylight.",
+        "explanation": "Дневной свет здесь не считаем поштучно. **A little** подчёркивает, что ещё есть запас света на один кадр.",
+        "image": {
+          "src": "/art/photo-walk/a-little.webp",
+          "alt": "У горизонта осталась полоска дневного света."
+        }
+      },
+      {
+        "label": "Little + количество",
+        "example": "We have little daylight left.",
+        "explanation": "Та же полоска света выглядит как предупреждение: на длинный маршрут уже поздно. **Little** подчёркивает малый запас.",
+        "image": {
+          "src": "/art/photo-walk/little.webp",
+          "alt": "Та же полоска света и длинный маршрут, для которого её мало."
+        }
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "Посчитайте, затем оцените",
+        "description": "Штуки → few, масса или запас → little. Малое количество, которое есть → добавьте a. Нехватка по меркам плана → уберите a."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "a spare battery",
+        "translation": "запасная батарея",
+        "example": "I’ve got a spare battery in my bag.",
+        "image": {
+          "src": "/art/photo-walk/battery.webp",
+          "alt": "Запасная батарея лежит в отдельном кармане."
+        }
+      },
+      {
+        "term": "a tripod",
+        "translation": "штатив",
+        "example": "Bring a tripod for the river shot.",
+        "image": {
+          "src": "/art/photo-walk/tripod.webp",
+          "alt": "Камера стоит на трёх опорах у воды."
+        }
+      },
+      {
+        "term": "daylight",
+        "translation": "дневной свет",
+        "example": "We can take one more shot in daylight.",
+        "image": {
+          "src": "/art/photo-walk/daylight.webp",
+          "alt": "Солнце почти за горизонтом, но берег ещё освещён."
+        }
+      },
+      {
+        "term": "a group shot",
+        "translation": "групповой снимок",
+        "example": "Let’s take a group shot before we leave.",
+        "image": {
+          "src": "/art/photo-walk/group.webp",
+          "alt": "Участники выстроились в ряд перед камерой."
+        }
+      },
+      {
+        "term": "a detour",
+        "translation": "обходной маршрут",
+        "example": "The riverside path is closed, so we’ll take a detour.",
+        "image": {
+          "src": "/art/photo-walk/detour.webp",
+          "alt": "На карте непрямой путь огибает закрытый участок."
+        }
+      },
+      {
+        "term": "pack up",
+        "translation": "собрать вещи",
+        "example": "Let’s pack up before it gets dark.",
+        "image": {
+          "src": "/art/photo-walk/pack.webp",
+          "alt": "Штатив сложен, батарея возвращается в сумку."
+        }
+      }
+    ],
+    "free": {
+      "prompt": "Напишите две реплики организатору: сообщите про некоторый запас батарей и объясните, почему света мало для обхода.",
+      "criteria": "После a few стоит исчисляемое слово во множественном числе. Little относится к дневному свету; вторая реплика не обещает длинную прогулку.",
+      "example": "We still have a few spare batteries, but we have little daylight left. Let’s take the group shot here."
+    }
   }
 }

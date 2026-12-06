@@ -108,3 +108,8 @@
 - [Cambridge English Grammar Today: Even though and even if](https://dictionary.cambridge.org/grammar/british-grammar/even-if-even-though): **even though** и **even if**, разные факты и возможные условия.
 - [Cambridge English Grammar Today: Although or though?](https://dictionary.cambridge.org/grammar/british-grammar/although-and-though): усиленный контраст, порядок частей. Урок не переучивает **despite** из Linking Ideas и не дублирует общий разбор условий из главы об обсерватории.
 - Опорные навыки: факт в Simple и базовое if-условие. Цель: различить факт, план, устойчивый к изменению, и необходимое условие в новом устном сообщении. Контекст кулинарного волонтёрства и все примеры авторские.
+
+### Фотопрогулка: a few, few, a little и little (B1, дополнительная глава)
+
+- [Cambridge English Grammar Today: Little, a little, few, a few](https://dictionary.cambridge.org/us/grammar/british-grammar/little-a-little-few-a-few) — исчисляемость, небольшой запас и оценка нехватки; без артикля эти формы могут звучать формальнее.
+- Учебная цель — выбрать форму и оценку для одной и той же ситуации, опираясь на знакомое множественное число. Фотопрогулка, примеры, визуалы и реплики авторские. Дополнительная практика не меняет обязательный маршрут; черновик сообщения сверяется локально.
