@@ -25,7 +25,7 @@ export type Scenario = {
   readonly title: string;
   readonly level: string;
   readonly goal: string;
-  readonly visual: "discord" | "cafe" | "hotel";
+  readonly visual: "discord" | "cafe" | "hotel" | "repair";
   readonly start: string;
   readonly scenes: Readonly<Record<string, Turn | Ending>>;
 };

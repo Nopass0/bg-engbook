@@ -34,3 +34,9 @@
 - [Cambridge Grammar Today: conditionals](https://dictionary.cambridge.org/grammar/british-grammar/first-conditional) — настоящее время в условии о вероятном будущем и допустимый вопрос с модальным глаголом в главной части. Тест проверяет этот конкретный шаблон, не все случаи употребления `will` после `if`.
 - [Cambridge Grammar Today: could](https://dictionary.cambridge.org/grammar/british-grammar/could) — `could` для вежливой просьбы, а не только для прошедшего времени.
 - [British Council LearnEnglish: an email to book a hotel](https://learnenglish.britishcouncil.org/free-resources/writing/a1/email-book-hotel) — базовая лексика брони и заселения. Глава тренирует другой навык: изменение времени приезда по телефону. Диалог, отель, номер брони и все примеры оригинальные и вымышленные.
+
+### Мастерская: ноутбук не включается (A2–B1, дополнительная глава)
+
+- [British Council LearnEnglish: Present simple](https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/present-simple) — повторяющиеся наблюдения и `doesn't +` начальная форма.
+- [Cambridge English Grammar Today: Conjunctions: time](https://dictionary.cambridge.org/us/grammar/british-grammar/conjunctions-time) — порядок событий и present simple в придаточном времени о будущем. Все ситуации, реплики и упражнения оригинальные.
+- [British Council LearnEnglish: Past simple](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/past-simple) — законченные попытки в прошлом и указатели вроде yesterday.

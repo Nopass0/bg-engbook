@@ -64,5 +64,47 @@
       "alt": "На часах 00:20; пунктирный интервал показывает, что время приблизительное."
     },
     "example": "I expect to arrive around twelve twenty."
+  },
+  "charger": {
+    "image": {
+      "src": "/art/repair-counter/charger.webp",
+      "alt": "Блок питания и его кабель лежат рядом с ноутбуком."
+    },
+    "example": "I brought the charger with me."
+  },
+  "power button": {
+    "image": {
+      "src": "/art/repair-counter/power-button.webp",
+      "alt": "Палец нажимает кнопку включения, а экран остаётся чёрным."
+    },
+    "example": "The screen stays black when I press the power button."
+  },
+  "turn on": {
+    "image": {
+      "src": "/art/repair-counter/turn-on.webp",
+      "alt": "У одного ноутбука экран светится, у другого нет."
+    },
+    "example": "My laptop doesn’t turn on."
+  },
+  "charging light": {
+    "image": {
+      "src": "/art/repair-counter/charging-light.webp",
+      "alt": "Оранжевый индикатор горит на корпусе рядом с разъёмом."
+    },
+    "example": "The charging light is on, but the screen stays black."
+  },
+  "repair estimate": {
+    "image": {
+      "src": "/art/repair-counter/estimate.webp",
+      "alt": "На смете указана предварительная, а не окончательная сумма."
+    },
+    "example": "Can I get a repair estimate first?"
+  },
+  "pick it up": {
+    "image": {
+      "src": "/art/repair-counter/pick-up.webp",
+      "alt": "Посетитель забирает ноутбук: от стойки к выходу."
+    },
+    "example": "Can I pick it up on Thursday?"
   }
 }

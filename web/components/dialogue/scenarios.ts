@@ -1,8 +1,10 @@
 import type { Scenario } from "./model";
 import { hotelScenario } from "./hotel-scenario";
+import { repairScenario } from "./repair-scenario";
 
 export const scenarios = {
   "hotel-after-midnight": hotelScenario,
+  "laptop-repair-intake": repairScenario,
   "discord-raid": {
     id: "discord-raid",
     title: "Discord: договориться о рейде",
