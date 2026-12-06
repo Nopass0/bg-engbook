@@ -3200,5 +3200,120 @@
       "criteria": "Есть три разные конструкции: suggest + -ing; suggest that + имя + базовый глагол (или should + глагол); let’s + базовый глагол.",
       "example": "I suggest testing two colours first. I suggest that Maya bring the paint samples. Let’s start with the lower corner."
     }
+  },
+  "ceramics-class": {
+    "heading": "Что уже сделали, а что было необязательно?",
+    "paragraphs": [
+      "У Сэма первое занятие в гончарной студии. Он принёс свой фартук и резец, а рядом видит комплект для новичка. Помогите ему отделить то, что уже произошло, от требований на будущее.",
+      "[[I needn’t have brought my apron.]] Свой фартук **уже принесли**. У конструкции **needn’t have** дальше идёт третья форма: **brought**, а не **bring**. Это замечание о лишнем действии, а не инструкция.",
+      "[[I didn’t need to bring an apron, so I left it at home.]] В первой части сказано только, что такой необходимости не было. Вторая сообщает, что фартук оставили дома. После **didn’t need to** употребляется базовое **bring**.",
+      "[[I didn’t need to bring an apron, but I brought one anyway.]] Та же грамматика совместима с другим исходом. Слова **but … anyway** прямо добавляют, что человек всё равно принёс фартук.",
+      "[[You don’t need to bring an apron next time.]] Теперь это рекомендация на будущее. Отсутствие требования не равно запрету: можете взять свой, если удобнее."
+    ],
+    "patterns": [
+      {
+        "label": "Сделали зря",
+        "example": "I needn’t have brought my apron.",
+        "explanation": "**Needn’t have + V3**: фартук уже принесли, а теперь выяснилось, что он был лишним. Для **bring** третья форма **brought**.",
+        "image": {
+          "src": "/art/ceramics-class/already.webp",
+          "alt": "Два фартука рядом: свой уже на столе, запасной висит на стене."
+        }
+      },
+      {
+        "label": "Не требовалось",
+        "example": "I didn’t need to bring an apron, so I left it at home.",
+        "explanation": "**Didn’t need to + bring**: необходимость отсутствовала; вторая часть прямо говорит, что фартук остался дома.",
+        "image": {
+          "src": "/art/ceramics-class/before.webp",
+          "alt": "Фартук остался на крючке дома; в студии есть выданный."
+        }
+      },
+      {
+        "label": "Всё равно сделали",
+        "example": "I didn’t need to bring an apron, but I brought one anyway.",
+        "explanation": "Та же форма **didn’t need to**, но **I brought one anyway** подтверждает действие. Не делайте вывод «не сделал» из одной первой части.",
+        "image": {
+          "src": "/art/ceramics-class/anyway.webp",
+          "alt": "Фартук складывают в сумку, хотя рядом уже лежит комплект студии."
+        }
+      },
+      {
+        "label": "Совет на следующий раз",
+        "example": "You don’t need to bring an apron next time.",
+        "explanation": "**Don’t need to + bring** относится к следующему визиту, а не оценивает прошлое.",
+        "image": {
+          "src": "/art/ceramics-class/today.webp",
+          "alt": "Чистый фартук отмечен на карточке следующего занятия."
+        }
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "Две графы: «надо» и «сделано»",
+        "description": "Сначала отделите обязательность от факта. Needn’t have заполняет обе графы: не надо, но сделали. Didn’t need to оставляет вторую графу контексту."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "a pottery wheel",
+        "translation": "гончарный круг",
+        "example": "We’ll share a pottery wheel during the class.",
+        "image": {
+          "src": "/art/ceramics-class/wheel.webp",
+          "alt": "На диске гончарного круга стоит заготовка для чашки."
+        }
+      },
+      {
+        "term": "an apron",
+        "translation": "фартук",
+        "example": "The studio lends every beginner an apron.",
+        "image": {
+          "src": "/art/ceramics-class/apron.webp",
+          "alt": "Глиняные капли на выданном плотном фартуке."
+        }
+      },
+      {
+        "term": "a trimming tool",
+        "translation": "резец для подрезки глины",
+        "example": "I left the trimming tool on the shelf.",
+        "image": {
+          "src": "/art/ceramics-class/tool.webp",
+          "alt": "Петелька резца лежит рядом с краем керамической заготовки."
+        }
+      },
+      {
+        "term": "a reclaim bucket",
+        "translation": "ведро для сбора глины на переработку",
+        "example": "Put the clean clay scraps in the reclaim bucket.",
+        "image": {
+          "src": "/art/ceramics-class/bucket.webp",
+          "alt": "В ведре собраны чистые обрезки глины."
+        }
+      },
+      {
+        "term": "a name tag",
+        "translation": "бирка с именем",
+        "example": "Attach a name tag to your board.",
+        "image": {
+          "src": "/art/ceramics-class/tag.webp",
+          "alt": "На доске с чашкой закреплена именная бирка."
+        }
+      },
+      {
+        "term": "a clay slab",
+        "translation": "пласт глины",
+        "example": "Roll the clay into a flat slab.",
+        "image": {
+          "src": "/art/ceramics-class/slab.webp",
+          "alt": "Между направляющими под скалкой лежит ровный пласт глины."
+        }
+      }
+    ],
+    "free": {
+      "prompt": "Объясните, что резец уже принесли зря. Затем про фартук скажите, что его брать не требовалось, но вы всё равно взяли.",
+      "criteria": "Первое предложение с needn’t have и V3 (brought); второе с didn’t need to + bring и явным уточнением but … anyway.",
+      "example": "I needn’t have brought a trimming tool. I didn’t need to bring an apron, but I brought one anyway."
+    }
   }
 }
