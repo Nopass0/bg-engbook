@@ -1,3 +1,4 @@
+import { wardrobeFittingScenario } from "./wardrobe-fitting-scenario";
 import { lanternTrailScenario } from "./lantern-trail-scenario";
 import { toolLibraryScenario } from "./tool-library-scenario";
 import { ceramicsScenario } from "./ceramics-scenario";
@@ -32,6 +33,7 @@ export const scenarios = {
   "ceramics-class": ceramicsScenario,
   "tool-library": toolLibraryScenario,
   "lantern-trail": lanternTrailScenario,
+  "wardrobe-fitting": wardrobeFittingScenario,
   "observatory-night": observatoryScenario,
   "night-bus": nightBusScenario,
   "shift-handover": handoverScenario,

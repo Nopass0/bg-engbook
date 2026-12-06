@@ -400,6 +400,16 @@ export const chapters:ChapterNode[]=[
           "order": 22
         },
         "id": "communication/lantern-trail"
+      },
+      {
+        "meta": {
+          "title": "В театральном ателье: have something done",
+          "icon": "BookOpen",
+          "tag": "B1–B2",
+          "lesson": "wardrobe-fitting",
+          "order": 23
+        },
+        "id": "communication/wardrobe-fitting"
       }
     ]
   }
@@ -430,6 +440,7 @@ export const pages:Record<string,ComponentType<{id:string}>>={"basics/first-step
 "communication/shift-handover": dynamic(() => import("../chapters/communication/shift-handover")),
 "communication/studio-lost-property": dynamic(() => import("../chapters/communication/studio-lost-property")),
 "communication/tool-library": dynamic(() => import("../chapters/communication/tool-library")),
+"communication/wardrobe-fitting": dynamic(() => import("../chapters/communication/wardrobe-fitting")),
 "grammar/future-continuous": dynamic(() => import("../chapters/grammar/future-continuous")),
 "grammar/future-perfect-continuous": dynamic(() => import("../chapters/grammar/future-perfect-continuous")),
 "grammar/future-perfect": dynamic(() => import("../chapters/grammar/future-perfect")),
