@@ -330,6 +330,16 @@ export const chapters:ChapterNode[]=[
           "order": 15
         },
         "id": "communication/community-kitchen"
+      },
+      {
+        "meta": {
+          "title": "Фотопрогулка: «немного» или «почти нет»?",
+          "icon": "BookOpen",
+          "tag": "B1",
+          "lesson": "photo-walk",
+          "order": 16
+        },
+        "id": "communication/photo-walk"
       }
     ]
   }
@@ -347,6 +357,7 @@ export const pages:Record<string,ComponentType<{id:string}>>={"basics/first-step
 "communication/linking-ideas": dynamic(() => import("../chapters/communication/linking-ideas")),
 "communication/museum-source-check": dynamic(() => import("../chapters/communication/museum-source-check")),
 "communication/observatory-night": dynamic(() => import("../chapters/communication/observatory-night")),
+"communication/photo-walk": dynamic(() => import("../chapters/communication/photo-walk")),
 "communication/playtest-feedback": dynamic(() => import("../chapters/communication/playtest-feedback")),
 "communication/register-and-nuance": dynamic(() => import("../chapters/communication/register-and-nuance")),
 "communication/rehearsal-habits": dynamic(() => import("../chapters/communication/rehearsal-habits")),

@@ -1939,5 +1939,75 @@
         ]
       }
     ]
+  },
+  "photo-walk": {
+    "title": "Фотопрогулка: «немного» или «почти нет»?",
+    "rule": "A few и few сочетаются с исчисляемым множественным числом, a little и little — с неисчисляемым. С a замечаем, что запас есть; без a — что его мало относительно ожидания.",
+    "formula": "(a) few + plural countable noun · (a) little + uncountable noun",
+    "example": "We have a few spare batteries.",
+    "example2": "We still have a little daylight.",
+    "negative": "We have little daylight left.",
+    "question": "Do we have a few minutes for a group shot?",
+    "term": "a spare battery",
+    "translation": "запасная батарея",
+    "memory": "Сначала выберите, что можно пересчитать. Потом решите, сообщаете вы о наличии запаса или предупреждаете о его нехватке.",
+    "contrast": "[[We have a few spare batteries.]] Несколько штук всё-таки есть. [[We have few spare batteries.]] Их мало по сравнению с тем, сколько нужно.",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "Для общего кадра хватит одной батареи. Две есть. Как сообщить о запасе, а не жаловаться на нехватку?",
+        "answer": "We have a few spare batteries.",
+        "options": [
+          "We have few spare batteries.",
+          "We have a few spare batteries.",
+          "We have a little spare batteries."
+        ]
+      },
+      {
+        "kind": "text",
+        "prompt": "Нужен весь вечер, но дневного света почти не осталось: We have very ___ daylight left. Вставьте одно слово.",
+        "answer": "little"
+      },
+      {
+        "kind": "order",
+        "prompt": "Соберите фразу о том, что пока ещё есть немного дневного света.",
+        "answer": "We still have a little daylight.",
+        "options": [
+          "a little",
+          "daylight.",
+          "We",
+          "have",
+          "still"
+        ]
+      },
+      {
+        "kind": "match",
+        "prompt": "Соотнесите реплику с тем, что говорящий подчёркивает.",
+        "answer": "We have a few spare batteries.|We have few spare batteries.|We still have a little daylight.|We have little daylight left.",
+        "options": [
+          "We have little daylight left.",
+          "We still have a little daylight.",
+          "We have few spare batteries.",
+          "We have a few spare batteries."
+        ],
+        "targets": [
+          "Несколько батарей есть",
+          "Батарей мало",
+          "Немного света ещё есть",
+          "Света осталось слишком мало для плана"
+        ]
+      },
+      {
+        "kind": "choice",
+        "prompt": "Перенос: у команды нашлось немного времени на один звонок. Как это сказать?",
+        "answer": "We have a little time for a quick call.",
+        "options": [
+          "We have a few time for a quick call.",
+          "We have a little time for a quick call.",
+          "We have little time for a quick call."
+        ]
+      }
+    ]
   }
 }
