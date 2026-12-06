@@ -904,5 +904,47 @@
       "alt": "Между линией строчки и срезом виден припуск."
     },
     "example": "Leave a small seam allowance here."
+  },
+  "a radio check": {
+    "image": {
+      "src": "/art/event-radio/check.webp",
+      "alt": "Две рации показывают, что одна передаёт, а другая принимает."
+    },
+    "example": "Let’s do a radio check before we open."
+  },
+  "a wristband": {
+    "image": {
+      "src": "/art/event-radio/wristband.webp",
+      "alt": "Бирюзовый бумажный браслет защёлкивается на запястье."
+    },
+    "example": "Please show your wristband at the gate."
+  },
+  "a side entrance": {
+    "image": {
+      "src": "/art/event-radio/side.webp",
+      "alt": "На плане площадки боковой вход справа от входной зоны."
+    },
+    "example": "The side entrance is next to the tent."
+  },
+  "to switch channels": {
+    "image": {
+      "src": "/art/event-radio/switch.webp",
+      "alt": "Индикатор рации меняется с первого канала на второй."
+    },
+    "example": "We need to switch channels when the stage team comes on."
+  },
+  "to stand by": {
+    "image": {
+      "src": "/art/event-radio/standby.webp",
+      "alt": "Дежурная держит рацию, но новый приказ пока не поступил."
+    },
+    "example": "Please stand by while I find out."
+  },
+  "a hand signal": {
+    "image": {
+      "src": "/art/event-radio/signal.webp",
+      "alt": "Волонтёр поднимает раскрытую ладонь, коллега видит её через площадку."
+    },
+    "example": "Use a hand signal if you can’t hear me."
   }
 }

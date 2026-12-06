@@ -2483,5 +2483,72 @@
         ]
       }
     ]
+  },
+  "event-radio": {
+    "title": "Рация на фестивале: передаём просьбы и инструкции",
+    "rule": "Прежде чем передавать сообщение, различите просьбу, инструкцию и факт. Для действия называйте адресата, сохраняйте not перед to и не выдавайте просьбу за выполненное действие.",
+    "formula": "asked / told + person + (not) to + verb · said + (that) + clause",
+    "example": "Mina asked Ben to bring the wristbands.",
+    "example2": "Mina told us to switch channels.",
+    "negative": "Mina told us not to open the side entrance.",
+    "question": "Did Mina ask Ben to bring the wristbands?",
+    "term": "a radio check",
+    "translation": "проверка связи",
+    "memory": "Кто сказал? Кому? Что сделать или не сделать?",
+    "contrast": "[[Mina told us not to open the side entrance.]] Это инструкция. [[Mina said the side entrance was closed.]] Это услышанный статус.",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "Мина вежливо попросила Бена принести браслеты. Передайте просьбу, не утверждая, что работа сделана.",
+        "answer": "Mina asked Ben to bring the wristbands.",
+        "options": [
+          "Mina said Ben to bring the wristbands.",
+          "Mina asked Ben to bring the wristbands.",
+          "Ben brought the wristbands."
+        ]
+      },
+      {
+        "kind": "text",
+        "prompt": "Вставьте два слова: Mina told us ___ open the side entrance. Она сказала не открывать вход.",
+        "answer": "not to"
+      },
+      {
+        "kind": "order",
+        "prompt": "Соберите инструкцию: Мина сказала нам переключиться на другой канал.",
+        "answer": "Mina told us to switch channels.",
+        "options": [
+          "to switch",
+          "Mina told",
+          "channels.",
+          "us"
+        ]
+      },
+      {
+        "kind": "match",
+        "prompt": "Сопоставьте сообщение с его задачей.",
+        "answer": "Mina said that the side entrance was closed.|Mina asked Ben to bring the wristbands.|Mina told us not to open the side entrance.",
+        "options": [
+          "Mina told us not to open the side entrance.",
+          "Mina asked Ben to bring the wristbands.",
+          "Mina said that the side entrance was closed."
+        ],
+        "targets": [
+          "Передаю услышанный статус входа",
+          "Сообщаю о просьбе принести браслеты",
+          "Передаю указание не открывать вход"
+        ]
+      },
+      {
+        "kind": "choice",
+        "prompt": "Новый пример: Нур попросила вас подождать. Как сообщить это коллеге?",
+        "answer": "Noor asked me to stand by.",
+        "options": [
+          "Noor asked me to stand by.",
+          "Noor asked to me stand by.",
+          "Noor said me to stand by."
+        ]
+      }
+    ]
   }
 }
