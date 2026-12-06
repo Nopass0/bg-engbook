@@ -40,6 +40,12 @@
 - [British Council LearnEnglish: Passives](https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/passives) — пассив меняет фокус сообщения, для прошлого используется `was/were + past participle`.
 - [Cambridge Dictionary: replacement](https://dictionary.cambridge.org/dictionary/english/replacement), [refund](https://dictionary.cambridge.org/dictionary/english/refund) — замена товара и возврат денег различаются. Рассказ, подтверждение заказа, примеры, визуалы и варианты диалога авторские. Условия вымышленного магазина не объясняют правила возврата реальных магазинов.
 
+### Последний автобус: уточнить маршрут (A2)
+
+- [Cambridge English Grammar Today: Get or go?](https://dictionary.cambridge.org/grammar/british-grammar/get-or-go) — различие посадки и выхода в общественном транспорте.
+- [Cambridge English Grammar Today: Take](https://dictionary.cambridge.org/us/grammar/british-grammar/take) — длительность действия через `it takes`.
+- [British Council LearnEnglish Teens: Giving directions (A2)](https://learnenglishteens.britishcouncil.org/skills/listening/a2-listening/giving-directions?page=0) — уровень и практический формат. Весь город, расписание, диалог и задачи главы придуманы отдельно.
+
 ### Мастерская: ноутбук не включается (A2–B1, дополнительная глава)
 
 - [British Council LearnEnglish: Present simple](https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/present-simple) — повторяющиеся наблюдения и `doesn't +` начальная форма.

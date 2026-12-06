@@ -32,6 +32,16 @@ export const chapters:ChapterNode[]=[
           "order": 1
         },
         "id": "basics/survival-questions"
+      },
+      {
+        "meta": {
+          "title": "Последний автобус: уточнить маршрут",
+          "icon": "Route",
+          "tag": "A2",
+          "lesson": "night-bus",
+          "order": 3
+        },
+        "id": "basics/night-bus"
       }
     ]
   },
@@ -235,6 +245,7 @@ export const chapters:ChapterNode[]=[
   }
 ];
 export const pages:Record<string,ComponentType<{id:string}>>={"basics/first-steps": dynamic(() => import("../chapters/basics/first-steps")),
+"basics/night-bus": dynamic(() => import("../chapters/basics/night-bus")),
 "basics/survival-questions": dynamic(() => import("../chapters/basics/survival-questions")),
 "communication/academic-hedging": dynamic(() => import("../chapters/communication/academic-hedging")),
 "communication/damaged-parcel": dynamic(() => import("../chapters/communication/damaged-parcel")),

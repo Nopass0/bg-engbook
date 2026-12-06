@@ -1,4 +1,120 @@
 {
+  "night-bus": {
+    "heading": "Спросите про маршрут, время и место выхода",
+    "paragraphs": [
+      "Вы уже умеете задавать простой вопрос в Present Simple. Здесь примените его к трём деталям одной поездки: идёт ли подходящий автобус куда нужно, когда он отправляется и где выйти. Не соглашайтесь на маршрут, пока не услышали пункт назначения. Ситуация и номера вымышлены.",
+      "[[Does the N8 go to Market Square?]] Вопрос о направлении. После **does** ставим **go**, не **goes**. В ответе вопросительного **does** больше нет: [[Yes, it goes to Market Square.]] Если спросить [[Does this bus stop at Market Square?]], речь уже о том, останавливается ли конкретный автобус в этом месте.",
+      "На табло 23:20 — время отправления. [[What time does it leave?]] → [[It leaves at eleven twenty.]] А [[How long does it take to get there?]] → [[It takes fifteen minutes.]] Это длительность, не время на часах. В этой истории вы ждёте с 23:05 до 23:20, а затем едете ещё 15 минут. Одинаковое число не делает ожидание и поездку одним промежутком.",
+      "[[Get on at Stop B.]] Здесь **at Stop B** отвечает, где сесть. [[Get off at Market Square.]] Здесь **at Market Square** отвечает, где выйти. **On/off** меняют направление действия; не заменяйте их на **go on/go off** в этих репликах.",
+      "Другой путь: [[Take the 31 to Library and change buses there.]] **Change buses** предполагает, что вы сядете в другой автобус, не просто выйдете. Назовите обе части: [[The 31 to Library, then the N5 to Market Square. Is that right?]] Слушатель сможет подтвердить номер и место пересадки.",
+      "Расписание в реальном городе меняется. Не превращайте [[It leaves at eleven twenty.]] в обещание, что автобус уже отправился или точно не задержится. Для конкретного вечера уточните [[Is it running tonight?]] — сейчас вас интересует, ходит ли маршрут сегодня."
+    ],
+    "patterns": [
+      {
+        "label": "Does… go?",
+        "example": "Does the N8 go to Market Square?",
+        "explanation": "**Does** уже несёт третье лицо. В вопросе — **go**; в ответе — **it goes**.",
+        "image": {
+          "src": "/art/night-bus/does-go.webp",
+          "alt": "Три последовательных блока: Does, the N8 и go; в ответе выделено goes."
+        }
+      },
+      {
+        "label": "What time или How long?",
+        "example": "How long does it take to get there?",
+        "explanation": "**What time** спрашивает точку на часах; **How long** — расстояние между двумя точками времени.",
+        "image": {
+          "src": "/art/night-bus/time-v-duration.webp",
+          "alt": "Слева часы 23:20, справа шкала поездки на пятнадцать минут."
+        }
+      },
+      {
+        "label": "At: место действия",
+        "example": "Get off at Market Square.",
+        "explanation": "**At** вводит конкретную остановку. **Get on at B** и **get off at Market Square** используют одно и то же at, но действие разное.",
+        "image": {
+          "src": "/art/night-bus/board-v-exit.webp",
+          "alt": "Посадка показана стрелкой внутрь у B, выход стрелкой наружу на площади."
+        }
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "Что услышать в ответе",
+        "description": "**What time** → точное время, **how long** → минуты, **where** → название места."
+      },
+      {
+        "title": "Вверх и вниз",
+        "description": "Представьте ступеньку автобуса: **get on** — вверх внутрь, **get off** — вниз наружу."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "night bus",
+        "translation": "ночной автобус",
+        "example": "The night bus leaves from Stop B.",
+        "image": {
+          "src": "/art/night-bus/night-bus.webp",
+          "alt": "На жёлтом табло ночного автобуса указан номер N8."
+        }
+      },
+      {
+        "term": "bus stop",
+        "translation": "автобусная остановка",
+        "example": "Is this the bus stop for the N8?",
+        "image": {
+          "src": "/art/night-bus/stop.webp",
+          "alt": "У знака Stop B стоит человек с чемоданом; автобус ещё не приехал."
+        }
+      },
+      {
+        "term": "get on",
+        "translation": "сесть в автобус",
+        "example": "Get on the N8 at Stop B.",
+        "image": {
+          "src": "/art/night-bus/board.webp",
+          "alt": "Стрелка ведёт от тротуара вверх на ступеньку в открытую дверь автобуса."
+        }
+      },
+      {
+        "term": "get off",
+        "translation": "выйти из автобуса",
+        "example": "Get off at Market Square.",
+        "image": {
+          "src": "/art/night-bus/exit.webp",
+          "alt": "Стрелка выходит из автобуса вниз к табличке Market Square."
+        }
+      },
+      {
+        "term": "change buses",
+        "translation": "пересесть на другой автобус",
+        "example": "Change buses at Library.",
+        "image": {
+          "src": "/art/night-bus/change.webp",
+          "alt": "У Library пассажир пересаживается с оранжевого автобуса 31 на синий N5."
+        }
+      },
+      {
+        "term": "run",
+        "translation": "ходить, курсировать (о маршруте)",
+        "example": "The number 24 isn’t running tonight.",
+        "image": {
+          "src": "/art/night-bus/run.webp",
+          "alt": "На табло рейсов строка 24 помечена CANCELLED, а строка N8 активна."
+        }
+      }
+    ],
+    "free": null,
+    "freePractice": {
+      "prompt": "Теперь вы едете не к гостинице, а к Riverside. Автобус 6 отправляется с площадки C в 23:30. Спросите, идёт ли он к Riverside, и переспросите время и место выхода на второй остановке.",
+      "example": "Does the number six go to Riverside? Does it leave at eleven thirty from Stop C? So I get off at the second stop, right?",
+      "criteria": [
+        "После does используется начальная форма go или leave.",
+        "Указаны номер автобуса и время отправления.",
+        "Площадка посадки не перепутана со второй остановкой."
+      ]
+    }
+  },
   "damaged-parcel": {
     "heading": "Как сообщить о проблеме без обвинений",
     "paragraphs": [

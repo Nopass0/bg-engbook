@@ -1,4 +1,72 @@
 {
+  "night-bus": {
+    "title": "Последний автобус: уточнить маршрут",
+    "rule": "Уточните, куда идёт автобус, во сколько он отправляется и где вам выйти.",
+    "formula": "Does + маршрут + go to + место?",
+    "example": "Does the N8 go to Market Square?",
+    "example2": "Yes, it goes to Market Square.",
+    "negative": "The number 24 doesn’t run tonight.",
+    "question": "Where do I get off?",
+    "term": "change buses",
+    "translation": "пересесть на другой автобус",
+    "memory": "What time → часы. How long → минуты. Where → место.",
+    "contrast": "[[What time does it leave?]] запрашивает конкретное время отправления. [[How long does it take?]] спрашивает длительность. [[Where do I get off?]] уточняет место выхода.",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "Спросите, идёт ли N8 к Market Square.",
+        "options": [
+          "Does the N8 goes to Market Square?",
+          "Does the N8 go to Market Square?",
+          "Where do I get off the N8?"
+        ],
+        "answer": "Does the N8 go to Market Square?"
+      },
+      {
+        "kind": "text",
+        "prompt": "Вставьте одно слово: How long does it ___ to get there?",
+        "answer": "take"
+      },
+      {
+        "kind": "order",
+        "prompt": "Соберите вопрос о месте выхода.",
+        "options": [
+          "off?",
+          "I",
+          "Where",
+          "do",
+          "get"
+        ],
+        "answer": "Where do I get off?"
+      },
+      {
+        "kind": "match",
+        "prompt": "Сопоставьте ответ и нужную информацию.",
+        "options": [
+          "It takes fifteen minutes.",
+          "Get off at Market Square.",
+          "It leaves at eleven twenty."
+        ],
+        "targets": [
+          "Время отправления",
+          "Длительность поездки",
+          "Место выхода"
+        ],
+        "answer": "It leaves at eleven twenty.|It takes fifteen minutes.|Get off at Market Square."
+      },
+      {
+        "kind": "choice",
+        "prompt": "Сотрудник сказал: «The 31 goes to Library, not Market Square». Что уточнить для пересадки?",
+        "options": [
+          "The 31 goes all the way, right?",
+          "How long is eleven twenty?",
+          "Where do I change buses for Market Square?"
+        ],
+        "answer": "Where do I change buses for Market Square?"
+      }
+    ]
+  },
   "damaged-parcel": {
     "title": "Посылка пришла повреждённой",
     "rule": "Опишите состояние товара, назовите нужное решение и уточните следующий шаг.",
