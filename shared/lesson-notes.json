@@ -1,113 +1,229 @@
 {
-  "shift-handover": {
-    "heading": "Передайте смену без абстрактного “всё почти готово”",
+  "clinic-appointment": {
+    "heading": "Перенести запись, а не потерять её",
     "paragraphs": [
-      "18:00 в небольшом магазине техники. Вы уходите, Алекс принимает смену. Остатки пересчитаны, но терминал всё ещё не работает. К концу урока вы сможете отдельно назвать готовое, честно обозначить ожидаемый ответ и передать оставшуюся задачу конкретному человеку. Опора: **have/has + past participle**, вопросы с **could**.",
-      "Начните с того, что следующей смене не нужно повторять: [[I’ve already finished the stock count.]] Здесь **already** сообщает о результате к текущему моменту. Если нужно время завершения, используйте отдельную реплику в Past Simple: [[I finished it at five thirty.]] Не добавляйте **at five thirty** внутрь предложения с Present Perfect.",
-      "Разведите два разных результата: [[I’ve logged an issue with the card reader.]] — запись есть; [[Support hasn’t fixed the card reader yet.]] — терминал пока не починен. **Logged** не означает **fixed**, а **open ticket** не означает, что запрос потерян.",
-      "Ожидаемый ответ можно проверить: [[Have they replied yet?]] Нейтрально сообщить: [[They haven’t replied yet.]] Если обещали ответ к пяти, но уже шесть: [[They still haven’t replied.]] Слово **still** подчёркивает задержку; не нужно говорить **still yet** в этой модели.",
-      "Замкните передачу: [[Could you follow up on ticket 18 before seven?]] Если Алекс отвечает [[Yes, I’ll take over.]], вы знаете следующего ответственного. Если он занят, договоритесь об ином человеке или оставьте заявку явно неназначенной. Не говорите [[Alex has taken over.]], пока он не согласился.",
-      "В репликах рабочей смены держите три поля, как в журнале: **готово → ожидаем → ответственный и срок**. В американском разговорном английском с **already** и **yet** встречается Past Simple; в упражнениях тренируем показанную модель Present Perfect, а не объявляем другие варианты ошибкой во всех ситуациях."
+      "Вы звоните в вымышленную регистратуру Maple Clinic: запись стоит на вторник в девять утра, но вы в это время заняты. Цель урока: попросить перенос, понять предложение, прочитать обратно день и время. Нужны базовые вопросы и числа; медицинские советы не обсуждаются.",
+      "Начните с ориентира: [[I have an appointment on Tuesday at nine.]] Если собеседник не слышал первую часть, повторите день и время, а не только [[My appointment.]] В этой фразе **appointment** — запланированный визит, не очередь и не номер талона.",
+      "Скажите, чего хотите: [[Could I reschedule my appointment?]] **Reschedule** означает назначить на другое время. **Cancel** означает отменить без обещания нового визита. После **could I** не ставьте **to**: вариант **could I to reschedule** не подходит.",
+      "Попросите конкретный диапазон: [[Is there an afternoon time slot on Thursday?]] Если предложили [[Thursday at half past three.]], это 15:30 в контексте разговора о второй половине дня. Если неясно, уточните [[Do you mean three thirty in the afternoon?]] Так вы проверяете, не предполагаете.",
+      "Если четверг подходит, скажите [[That works for me.]] После ответа регистратуры повторите [[Just to confirm, I’m coming in on Thursday at half past three.]] Форма **I’m coming in** здесь описывает согласованный будущий визит; указание на четверг помогает не понимать её как действие сейчас.",
+      "Если в нужное время мест нет, можно спросить [[Could you put me on the cancellation list?]] Лист ожидания сам по себе не означает новую запись. Уточните [[Should I keep my Tuesday appointment for now?]] и действуйте по ответу собеседника."
     ],
     "patterns": [
       {
-        "label": "Готово раньше контрольного момента",
-        "example": "I’ve already finished the stock count.",
-        "explanation": "**Already** в этой модели стоит между **have/has** и причастием. Сюда записываем только подтверждённое завершение.",
+        "label": "Просьба: could I + глагол",
+        "example": "Could I reschedule my appointment?",
+        "explanation": "После **could I** идёт базовая форма **reschedule**, без **to** и без **-ing**. Вы спрашиваете, можно ли перенести запись, а не отменяете её.",
         "image": {
-          "src": "/art/shift-handover/already.webp",
-          "alt": "Галочка готовой задачи стоит на временной оси левее начала новой смены."
+          "src": "/art/clinic-appointment/request.webp",
+          "alt": "Выделены отдельные блоки Could I и reschedule, между ними нет to."
         }
       },
       {
-        "label": "Ещё ждём: нейтрально или с акцентом на задержке",
-        "example": "They haven’t replied yet. They still haven’t replied.",
-        "explanation": "**Yet** в конце реплики: ответа пока нет. **Still** перед **haven’t** подчёркивает, что ожидание затянулось. В вопросе [[Have they replied yet?]] проверяем статус, а не сообщаем его.",
+        "label": "День и время: on и at",
+        "example": "Is there anything on Thursday at half past three?",
+        "explanation": "**On Thursday** выбирает день, **at half past three** — время на часах. Если важно, добавьте **in the afternoon** или **p.m.**",
         "image": {
-          "src": "/art/shift-handover/yet-still.webp",
-          "alt": "Пустой слот ответа показан у текущего времени, рядом отмечен уже прошедший срок."
+          "src": "/art/clinic-appointment/on-at.webp",
+          "alt": "Четверг выделен в календаре, а 15:30 обозначено внутри выбранного дня."
         }
       },
       {
-        "label": "Назначьте следующее действие",
-        "example": "Could you follow up on ticket 18 before seven?",
-        "explanation": "Назовите действие, номер заявки и срок. Это просьба, а не передача ответственности до ответа. Подтверждение: [[Yes, I’ll take over and call support.]]",
+        "label": "Предложение не равно подтверждению",
+        "example": "Just to confirm, I’m coming in on Thursday at half past three.",
+        "explanation": "Повторяйте день и время после согласия сотрудника. **I’m coming in** здесь обозначает согласованный будущий визит, не поездку прямо сейчас.",
         "image": {
-          "src": "/art/shift-handover/owner.webp",
-          "alt": "Карточка заявки 18 переходит Алексу; рядом отмечен срок до семи."
+          "src": "/art/clinic-appointment/agreement.webp",
+          "alt": "Пунктир у предложенного времени сменяется галочкой только после согласия обеих сторон."
         }
       }
     ],
     "mnemonics": [
       {
-        "title": "Already до, yet у текущей черты, still после ожидания",
-        "description": "**Already** — готово. **Yet** проверяет или отмечает отсутствие результата к этой минуте. **Still** подчёркивает, что ждём дольше, чем рассчитывали."
+        "title": "В какой день? В какой момент?",
+        "description": "**On** кладёт карточку на день в календаре; **at** ставит её на конкретное время."
       },
       {
-        "title": "Записали не значит решили",
-        "description": "**Logged** описывает запись. **Fixed** описывает результат. **Take over** называет принятие ответственности."
+        "title": "Вариант → согласие → подтверждение",
+        "description": "Не считайте новый визит записанным после одного предложения времени. Сначала услышьте подтверждение, затем перечитайте детали."
       }
     ],
     "vocabulary": [
       {
-        "term": "shift handover",
-        "translation": "передача смены",
-        "example": "Let’s do the shift handover before I go.",
+        "term": "appointment",
+        "translation": "запись на приём",
+        "example": "I have an appointment on Tuesday.",
         "image": {
-          "src": "/art/shift-handover/handover.webp",
-          "alt": "Двое сотрудников передают друг другу журнал смены возле стойки."
+          "src": "/art/clinic-appointment/appointment.webp",
+          "alt": "Карточка подтверждённого приёма на вторник с именем и временем."
         }
       },
       {
-        "term": "stock count",
-        "translation": "пересчёт остатков",
-        "example": "I’ve already finished the stock count.",
+        "term": "reschedule",
+        "translation": "перенести на другое время",
+        "example": "Could I reschedule my appointment?",
         "image": {
-          "src": "/art/shift-handover/stock.webp",
-          "alt": "На полке четыре устройства, каждое отмечено в листе пересчёта."
+          "src": "/art/clinic-appointment/reschedule.webp",
+          "alt": "Карточка приёма перемещается со вторника на четверг."
         }
       },
       {
-        "term": "log an issue",
-        "translation": "зарегистрировать проблему",
-        "example": "I’ve logged an issue with the card reader.",
+        "term": "time slot",
+        "translation": "свободный или выделенный промежуток времени",
+        "example": "Is there an afternoon time slot?",
         "image": {
-          "src": "/art/shift-handover/log.webp",
-          "alt": "Запись о неисправном терминале вносится в журнал."
+          "src": "/art/clinic-appointment/slot.webp",
+          "alt": "В календаре среди занятых ячеек выделен свободный промежуток в 15:30."
         }
       },
       {
-        "term": "open ticket",
-        "translation": "незакрытая заявка",
-        "example": "There’s one open ticket for the card reader.",
+        "term": "cancellation list",
+        "translation": "список тех, кого оповестят об освободившейся записи",
+        "example": "Could you put me on the cancellation list?",
         "image": {
-          "src": "/art/shift-handover/ticket.webp",
-          "alt": "На заявке о терминале стоит статус OPEN, не DONE."
+          "src": "/art/clinic-appointment/list.webp",
+          "alt": "После отмены записи освободившееся место предлагается человеку из списка ожидания."
         }
       },
       {
-        "term": "take over",
-        "translation": "взять задачу на себя",
-        "example": "Can you take over the ticket at six?",
+        "term": "does that work for you?",
+        "translation": "вам это подходит?",
+        "example": "We have Thursday at half past three. Does that work for you?",
         "image": {
-          "src": "/art/shift-handover/takeover.webp",
-          "alt": "Карточка задачи со сроком передаётся сотруднику следующей смены."
+          "src": "/art/clinic-appointment/works.webp",
+          "alt": "Администратор показывает время, а посетитель сверяет его со своим календарём."
         }
       },
       {
-        "term": "follow up on",
-        "translation": "вернуться к вопросу и уточнить статус",
-        "example": "Please follow up on ticket 18 before seven.",
+        "term": "confirm the time",
+        "translation": "подтвердить время",
+        "example": "Could you confirm the time, please?",
         "image": {
-          "src": "/art/shift-handover/followup.webp",
-          "alt": "Сотрудник сверяет номер заявки и напоминает о ней по телефону."
+          "src": "/art/clinic-appointment/confirm.webp",
+          "alt": "Время в календаре и в сообщении совпадает: четверг, 15:30."
         }
       }
     ],
     "free": {
-      "prompt": "Напишите три строки коллеге: пересчёт готов, ответ по заявке 18 ещё не получен, попросите взять её и связаться с поддержкой до 19:00.",
-      "criteria": "Раздельно названы готовое и открытое. Есть идентификатор, следующий шаг и срок. Просьба не выдаётся за подтверждённое согласие. Сравните смысл, не копируйте текст дословно.",
-      "example": "I’ve already finished the stock count. Support hasn’t replied about ticket 18 yet. Could you take it over and call support before seven?"
+      "prompt": "Напишите 2–3 реплики: старая запись во вторник в девять, новое время нужно позже полудня в четверг. Закончите повтором согласованного четверга в 15:30.",
+      "criteria": "Названы старый день и время; есть вежливый перенос, не отмена; новый день и время повторены после воображаемого согласия. Необязательно повторять образец дословно.",
+      "example": "I have an appointment on Tuesday at nine. Could I reschedule it for Thursday afternoon? Just to confirm, I’m coming in on Thursday at half past three."
+    }
+  },
+  "night-bus": {
+    "heading": "Спросите про маршрут, время и место выхода",
+    "paragraphs": [
+      "Вы уже умеете задавать простой вопрос в Present Simple. Здесь примените его к трём деталям одной поездки: идёт ли подходящий автобус куда нужно, когда он отправляется и где выйти. Не соглашайтесь на маршрут, пока не услышали пункт назначения. Ситуация и номера вымышлены.",
+      "[[Does the N8 go to Market Square?]] Вопрос о направлении. После **does** ставим **go**, не **goes**. В ответе вопросительного **does** больше нет: [[Yes, it goes to Market Square.]] Если спросить [[Does this bus stop at Market Square?]], речь уже о том, останавливается ли конкретный автобус в этом месте.",
+      "На табло 23:20 — время отправления. [[What time does it leave?]] → [[It leaves at eleven twenty.]] А [[How long does it take to get there?]] → [[It takes fifteen minutes.]] Это длительность, не время на часах. В этой истории вы ждёте с 23:05 до 23:20, а затем едете ещё 15 минут. Одинаковое число не делает ожидание и поездку одним промежутком.",
+      "[[Get on at Stop B.]] Здесь **at Stop B** отвечает, где сесть. [[Get off at Market Square.]] Здесь **at Market Square** отвечает, где выйти. **On/off** меняют направление действия; не заменяйте их на **go on/go off** в этих репликах.",
+      "Другой путь: [[Take the 31 to Library and change buses there.]] **Change buses** предполагает, что вы сядете в другой автобус, не просто выйдете. Назовите обе части: [[The 31 to Library, then the N5 to Market Square. Is that right?]] Слушатель сможет подтвердить номер и место пересадки.",
+      "Расписание в реальном городе меняется. Не превращайте [[It leaves at eleven twenty.]] в обещание, что автобус уже отправился или точно не задержится. Для конкретного вечера уточните [[Is it running tonight?]] — сейчас вас интересует, ходит ли маршрут сегодня."
+    ],
+    "patterns": [
+      {
+        "label": "Does… go?",
+        "example": "Does the N8 go to Market Square?",
+        "explanation": "**Does** уже несёт третье лицо. В вопросе — **go**; в ответе — **it goes**.",
+        "image": {
+          "src": "/art/night-bus/does-go.webp",
+          "alt": "Три последовательных блока: Does, the N8 и go; в ответе выделено goes."
+        }
+      },
+      {
+        "label": "What time или How long?",
+        "example": "How long does it take to get there?",
+        "explanation": "**What time** спрашивает точку на часах; **How long** — расстояние между двумя точками времени.",
+        "image": {
+          "src": "/art/night-bus/time-v-duration.webp",
+          "alt": "Слева часы 23:20, справа шкала поездки на пятнадцать минут."
+        }
+      },
+      {
+        "label": "At: место действия",
+        "example": "Get off at Market Square.",
+        "explanation": "**At** вводит конкретную остановку. **Get on at B** и **get off at Market Square** используют одно и то же at, но действие разное.",
+        "image": {
+          "src": "/art/night-bus/board-v-exit.webp",
+          "alt": "Посадка показана стрелкой внутрь у B, выход стрелкой наружу на площади."
+        }
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "Что услышать в ответе",
+        "description": "**What time** → точное время, **how long** → минуты, **where** → название места."
+      },
+      {
+        "title": "Вверх и вниз",
+        "description": "Представьте ступеньку автобуса: **get on** — вверх внутрь, **get off** — вниз наружу."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "night bus",
+        "translation": "ночной автобус",
+        "example": "The night bus leaves from Stop B.",
+        "image": {
+          "src": "/art/night-bus/night-bus.webp",
+          "alt": "На жёлтом табло ночного автобуса указан номер N8."
+        }
+      },
+      {
+        "term": "bus stop",
+        "translation": "автобусная остановка",
+        "example": "Is this the bus stop for the N8?",
+        "image": {
+          "src": "/art/night-bus/stop.webp",
+          "alt": "У знака Stop B стоит человек с чемоданом; автобус ещё не приехал."
+        }
+      },
+      {
+        "term": "get on",
+        "translation": "сесть в автобус",
+        "example": "Get on the N8 at Stop B.",
+        "image": {
+          "src": "/art/night-bus/board.webp",
+          "alt": "Стрелка ведёт от тротуара вверх на ступеньку в открытую дверь автобуса."
+        }
+      },
+      {
+        "term": "get off",
+        "translation": "выйти из автобуса",
+        "example": "Get off at Market Square.",
+        "image": {
+          "src": "/art/night-bus/exit.webp",
+          "alt": "Стрелка выходит из автобуса вниз к табличке Market Square."
+        }
+      },
+      {
+        "term": "change buses",
+        "translation": "пересесть на другой автобус",
+        "example": "Change buses at Library.",
+        "image": {
+          "src": "/art/night-bus/change.webp",
+          "alt": "У Library пассажир пересаживается с оранжевого автобуса 31 на синий N5."
+        }
+      },
+      {
+        "term": "run",
+        "translation": "ходить, курсировать (о маршруте)",
+        "example": "The number 24 isn’t running tonight.",
+        "image": {
+          "src": "/art/night-bus/run.webp",
+          "alt": "На табло рейсов строка 24 помечена CANCELLED, а строка N8 активна."
+        }
+      }
+    ],
+    "free": null,
+    "freePractice": {
+      "prompt": "Теперь вы едете не к гостинице, а к Riverside. Автобус 6 отправляется с площадки C в 23:30. Спросите, идёт ли он к Riverside, и переспросите время и место выхода на второй остановке.",
+      "example": "Does the number six go to Riverside? Does it leave at eleven thirty from Stop C? So I get off at the second stop, right?",
+      "criteria": [
+        "После does используется начальная форма go или leave.",
+        "Указаны номер автобуса и время отправления.",
+        "Площадка посадки не перепутана со второй остановкой."
+      ]
     }
   },
   "damaged-parcel": {
@@ -1700,115 +1816,115 @@
     ],
     "free": null
   },
-  "clinic-appointment": {
-    "heading": "Перенести запись, а не потерять её",
+  "shift-handover": {
+    "heading": "Передайте смену без абстрактного “всё почти готово”",
     "paragraphs": [
-      "Вы звоните в вымышленную регистратуру Maple Clinic: запись стоит на вторник в девять утра, но вы в это время заняты. Цель урока: попросить перенос, понять предложение, прочитать обратно день и время. Нужны базовые вопросы и числа; медицинские советы не обсуждаются.",
-      "Начните с ориентира: [[I have an appointment on Tuesday at nine.]] Если собеседник не слышал первую часть, повторите день и время, а не только [[My appointment.]] В этой фразе **appointment** — запланированный визит, не очередь и не номер талона.",
-      "Скажите, чего хотите: [[Could I reschedule my appointment?]] **Reschedule** означает назначить на другое время. **Cancel** означает отменить без обещания нового визита. После **could I** не ставьте **to**: вариант **could I to reschedule** не подходит.",
-      "Попросите конкретный диапазон: [[Is there an afternoon time slot on Thursday?]] Если предложили [[Thursday at half past three.]], это 15:30 в контексте разговора о второй половине дня. Если неясно, уточните [[Do you mean three thirty in the afternoon?]] Так вы проверяете, не предполагаете.",
-      "Если четверг подходит, скажите [[That works for me.]] После ответа регистратуры повторите [[Just to confirm, I’m coming in on Thursday at half past three.]] Форма **I’m coming in** здесь описывает согласованный будущий визит; указание на четверг помогает не понимать её как действие сейчас.",
-      "Если в нужное время мест нет, можно спросить [[Could you put me on the cancellation list?]] Лист ожидания сам по себе не означает новую запись. Уточните [[Should I keep my Tuesday appointment for now?]] и действуйте по ответу собеседника."
+      "18:00 в небольшом магазине техники. Вы уходите, Алекс принимает смену. Остатки пересчитаны, но терминал всё ещё не работает. К концу урока вы сможете отдельно назвать готовое, честно обозначить ожидаемый ответ и передать оставшуюся задачу конкретному человеку. Опора: **have/has + past participle**, вопросы с **could**.",
+      "Начните с того, что следующей смене не нужно повторять: [[I’ve already finished the stock count.]] Здесь **already** сообщает о результате к текущему моменту. Если нужно время завершения, используйте отдельную реплику в Past Simple: [[I finished it at five thirty.]] Не добавляйте **at five thirty** внутрь предложения с Present Perfect.",
+      "Разведите два разных результата: [[I’ve logged an issue with the card reader.]] — запись есть; [[Support hasn’t fixed the card reader yet.]] — терминал пока не починен. **Logged** не означает **fixed**, а **open ticket** не означает, что запрос потерян.",
+      "Ожидаемый ответ можно проверить: [[Have they replied yet?]] Нейтрально сообщить: [[They haven’t replied yet.]] Если обещали ответ к пяти, но уже шесть: [[They still haven’t replied.]] Слово **still** подчёркивает задержку; не нужно говорить **still yet** в этой модели.",
+      "Замкните передачу: [[Could you follow up on ticket 18 before seven?]] Если Алекс отвечает [[Yes, I’ll take over.]], вы знаете следующего ответственного. Если он занят, договоритесь об ином человеке или оставьте заявку явно неназначенной. Не говорите [[Alex has taken over.]], пока он не согласился.",
+      "В репликах рабочей смены держите три поля, как в журнале: **готово → ожидаем → ответственный и срок**. В американском разговорном английском с **already** и **yet** встречается Past Simple; в упражнениях тренируем показанную модель Present Perfect, а не объявляем другие варианты ошибкой во всех ситуациях."
     ],
     "patterns": [
       {
-        "label": "Просьба: could I + глагол",
-        "example": "Could I reschedule my appointment?",
-        "explanation": "После **could I** идёт базовая форма **reschedule**, без **to** и без **-ing**. Вы спрашиваете, можно ли перенести запись, а не отменяете её.",
+        "label": "Готово раньше контрольного момента",
+        "example": "I’ve already finished the stock count.",
+        "explanation": "**Already** в этой модели стоит между **have/has** и причастием. Сюда записываем только подтверждённое завершение.",
         "image": {
-          "src": "/art/clinic-appointment/request.webp",
-          "alt": "Выделены отдельные блоки Could I и reschedule, между ними нет to."
+          "src": "/art/shift-handover/already.webp",
+          "alt": "Галочка готовой задачи стоит на временной оси левее начала новой смены."
         }
       },
       {
-        "label": "День и время: on и at",
-        "example": "Is there anything on Thursday at half past three?",
-        "explanation": "**On Thursday** выбирает день, **at half past three** — время на часах. Если важно, добавьте **in the afternoon** или **p.m.**",
+        "label": "Ещё ждём: нейтрально или с акцентом на задержке",
+        "example": "They haven’t replied yet. They still haven’t replied.",
+        "explanation": "**Yet** в конце реплики: ответа пока нет. **Still** перед **haven’t** подчёркивает, что ожидание затянулось. В вопросе [[Have they replied yet?]] проверяем статус, а не сообщаем его.",
         "image": {
-          "src": "/art/clinic-appointment/on-at.webp",
-          "alt": "Четверг выделен в календаре, а 15:30 обозначено внутри выбранного дня."
+          "src": "/art/shift-handover/yet-still.webp",
+          "alt": "Пустой слот ответа показан у текущего времени, рядом отмечен уже прошедший срок."
         }
       },
       {
-        "label": "Предложение не равно подтверждению",
-        "example": "Just to confirm, I’m coming in on Thursday at half past three.",
-        "explanation": "Повторяйте день и время после согласия сотрудника. **I’m coming in** здесь обозначает согласованный будущий визит, не поездку прямо сейчас.",
+        "label": "Назначьте следующее действие",
+        "example": "Could you follow up on ticket 18 before seven?",
+        "explanation": "Назовите действие, номер заявки и срок. Это просьба, а не передача ответственности до ответа. Подтверждение: [[Yes, I’ll take over and call support.]]",
         "image": {
-          "src": "/art/clinic-appointment/agreement.webp",
-          "alt": "Пунктир у предложенного времени сменяется галочкой только после согласия обеих сторон."
+          "src": "/art/shift-handover/owner.webp",
+          "alt": "Карточка заявки 18 переходит Алексу; рядом отмечен срок до семи."
         }
       }
     ],
     "mnemonics": [
       {
-        "title": "В какой день? В какой момент?",
-        "description": "**On** кладёт карточку на день в календаре; **at** ставит её на конкретное время."
+        "title": "Already до, yet у текущей черты, still после ожидания",
+        "description": "**Already** — готово. **Yet** проверяет или отмечает отсутствие результата к этой минуте. **Still** подчёркивает, что ждём дольше, чем рассчитывали."
       },
       {
-        "title": "Вариант → согласие → подтверждение",
-        "description": "Не считайте новый визит записанным после одного предложения времени. Сначала услышьте подтверждение, затем перечитайте детали."
+        "title": "Записали не значит решили",
+        "description": "**Logged** описывает запись. **Fixed** описывает результат. **Take over** называет принятие ответственности."
       }
     ],
     "vocabulary": [
       {
-        "term": "appointment",
-        "translation": "запись на приём",
-        "example": "I have an appointment on Tuesday.",
+        "term": "shift handover",
+        "translation": "передача смены",
+        "example": "Let’s do the shift handover before I go.",
         "image": {
-          "src": "/art/clinic-appointment/appointment.webp",
-          "alt": "Карточка подтверждённого приёма на вторник с именем и временем."
+          "src": "/art/shift-handover/handover.webp",
+          "alt": "Двое сотрудников передают друг другу журнал смены возле стойки."
         }
       },
       {
-        "term": "reschedule",
-        "translation": "перенести на другое время",
-        "example": "Could I reschedule my appointment?",
+        "term": "stock count",
+        "translation": "пересчёт остатков",
+        "example": "I’ve already finished the stock count.",
         "image": {
-          "src": "/art/clinic-appointment/reschedule.webp",
-          "alt": "Карточка приёма перемещается со вторника на четверг."
+          "src": "/art/shift-handover/stock.webp",
+          "alt": "На полке четыре устройства, каждое отмечено в листе пересчёта."
         }
       },
       {
-        "term": "time slot",
-        "translation": "свободный или выделенный промежуток времени",
-        "example": "Is there an afternoon time slot?",
+        "term": "log an issue",
+        "translation": "зарегистрировать проблему",
+        "example": "I’ve logged an issue with the card reader.",
         "image": {
-          "src": "/art/clinic-appointment/slot.webp",
-          "alt": "В календаре среди занятых ячеек выделен свободный промежуток в 15:30."
+          "src": "/art/shift-handover/log.webp",
+          "alt": "Запись о неисправном терминале вносится в журнал."
         }
       },
       {
-        "term": "cancellation list",
-        "translation": "список тех, кого оповестят об освободившейся записи",
-        "example": "Could you put me on the cancellation list?",
+        "term": "open ticket",
+        "translation": "незакрытая заявка",
+        "example": "There’s one open ticket for the card reader.",
         "image": {
-          "src": "/art/clinic-appointment/list.webp",
-          "alt": "После отмены записи освободившееся место предлагается человеку из списка ожидания."
+          "src": "/art/shift-handover/ticket.webp",
+          "alt": "На заявке о терминале стоит статус OPEN, не DONE."
         }
       },
       {
-        "term": "does that work for you?",
-        "translation": "вам это подходит?",
-        "example": "We have Thursday at half past three. Does that work for you?",
+        "term": "take over",
+        "translation": "взять задачу на себя",
+        "example": "Can you take over the ticket at six?",
         "image": {
-          "src": "/art/clinic-appointment/works.webp",
-          "alt": "Администратор показывает время, а посетитель сверяет его со своим календарём."
+          "src": "/art/shift-handover/takeover.webp",
+          "alt": "Карточка задачи со сроком передаётся сотруднику следующей смены."
         }
       },
       {
-        "term": "confirm the time",
-        "translation": "подтвердить время",
-        "example": "Could you confirm the time, please?",
+        "term": "follow up on",
+        "translation": "вернуться к вопросу и уточнить статус",
+        "example": "Please follow up on ticket 18 before seven.",
         "image": {
-          "src": "/art/clinic-appointment/confirm.webp",
-          "alt": "Время в календаре и в сообщении совпадает: четверг, 15:30."
+          "src": "/art/shift-handover/followup.webp",
+          "alt": "Сотрудник сверяет номер заявки и напоминает о ней по телефону."
         }
       }
     ],
     "free": {
-      "prompt": "Напишите 2–3 реплики: старая запись во вторник в девять, новое время нужно позже полудня в четверг. Закончите повтором согласованного четверга в 15:30.",
-      "criteria": "Названы старый день и время; есть вежливый перенос, не отмена; новый день и время повторены после воображаемого согласия. Необязательно повторять образец дословно.",
-      "example": "I have an appointment on Tuesday at nine. Could I reschedule it for Thursday afternoon? Just to confirm, I’m coming in on Thursday at half past three."
+      "prompt": "Напишите три строки коллеге: пересчёт готов, ответ по заявке 18 ещё не получен, попросите взять её и связаться с поддержкой до 19:00.",
+      "criteria": "Раздельно названы готовое и открытое. Есть идентификатор, следующий шаг и срок. Просьба не выдаётся за подтверждённое согласие. Сравните смысл, не копируйте текст дословно.",
+      "example": "I’ve already finished the stock count. Support hasn’t replied about ticket 18 yet. Could you take it over and call support before seven?"
     }
   }
 }

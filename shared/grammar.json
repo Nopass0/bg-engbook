@@ -1,68 +1,137 @@
 {
-  "shift-handover": {
-    "title": "Передача смены: готово, в ожидании, кто дальше",
-    "rule": "В начале передачи отделите подтверждённый результат от ожидаемого. Назовите следующего ответственного и срок.",
-    "formula": "have/has + already + past participle; haven’t/hasn’t + past participle + yet",
-    "example": "I’ve already finished the stock count.",
-    "example2": "Their reply is overdue: they still haven’t replied.",
-    "negative": "They haven’t replied yet.",
-    "question": "Have they replied yet?",
-    "term": "shift handover",
-    "translation": "передача смены",
-    "memory": "Пересчёт готов → заявка открыта → Алекс подтверждает следующий шаг.",
-    "contrast": "[[I’ve already logged the issue.]] Запись уже создана. [[They haven’t fixed it yet.]] Проблема ещё не решена. [[They still haven’t replied.]] Ответ ожидали раньше.",
+  "clinic-appointment": {
+    "title": "Регистратура: перенести запись и подтвердить время",
+    "rule": "Назовите старую запись, попросите перенос и повторите новые день и время после подтверждения.",
+    "formula": "Could I + base verb? · on + day · at + clock time",
+    "example": "Could I reschedule my appointment?",
+    "example2": "Just to confirm, I’m coming in on Thursday at half past three.",
+    "negative": "I can’t make it on Tuesday.",
+    "question": "Is there an afternoon time slot?",
+    "term": "reschedule",
+    "translation": "перенести на другое время",
+    "memory": "Старая запись → запрос → свободное время → подтверждение.",
+    "contrast": "[[Could I reschedule my appointment?]] — просим перенос. [[Could you cancel my appointment?]] — просим отмену; новой даты может не быть.",
     "premium": false,
     "questions": [
       {
         "kind": "choice",
-        "prompt": "Пересчёт точно завершён. Передайте этот статус коллеге.",
-        "answer": "I’ve already finished the stock count.",
+        "prompt": "Вы не можете во вторник, но хотите прийти в другой день. Что сказать?",
+        "answer": "Could I reschedule my appointment?",
         "options": [
-          "I’ve already finished the stock count.",
-          "I haven’t finished the stock count yet.",
-          "I’ve already finish the stock count."
+          "Could you cancel my appointment?",
+          "Could I to reschedule my appointment?",
+          "Could I reschedule my appointment?"
         ]
       },
       {
         "kind": "text",
-        "prompt": "Ответ ожидали к пяти, уже шесть. Вставьте одно слово перед haven’t: They ___ haven’t replied.",
-        "answer": "still"
+        "prompt": "Впишите только предлог перед временем: I’m coming in on Thursday ___ half past three.",
+        "answer": "at"
       },
       {
         "kind": "order",
-        "prompt": "Соберите нейтральный вопрос о статусе ответа.",
-        "answer": "Have they replied yet?",
+        "prompt": "Соберите вежливую просьбу перенести запись.",
+        "answer": "Could I reschedule my appointment?",
         "options": [
-          "yet?",
-          "replied",
-          "Have",
-          "they"
+          "appointment?",
+          "reschedule",
+          "Could",
+          "my",
+          "I"
         ]
       },
       {
         "kind": "match",
-        "prompt": "Соотнесите реплику и статус.",
-        "answer": "I’ve already logged the issue.|They haven’t fixed it yet.|I’ll take over the ticket.",
+        "prompt": "Соотнесите реплику с её задачей.",
+        "answer": "I have an appointment on Tuesday.|Is there an afternoon time slot?|Thursday at half past three works for me.",
         "options": [
-          "I’ll take over the ticket.",
-          "I’ve already logged the issue.",
-          "They haven’t fixed it yet."
+          "Thursday at half past three works for me.",
+          "I have an appointment on Tuesday.",
+          "Is there an afternoon time slot?"
         ],
         "targets": [
-          "Запись уже сделана",
-          "Решения пока нет",
-          "Я беру задачу"
+          "Найдите старую запись",
+          "Уточните, есть ли свободное время",
+          "Примите предложенное время"
         ]
       },
       {
         "kind": "choice",
-        "prompt": "Алекс должен связаться с поддержкой до семи, но пока не подтвердил. Что стоит написать?",
-        "answer": "Could you follow up on ticket 18 before seven?",
+        "prompt": "Администратор предложил четверг в 15:30, вы согласились, администратор внёс запись. Что повторить напоследок?",
+        "answer": "Just to confirm, I’m coming in on Thursday at half past three.",
         "options": [
-          "Alex has already closed ticket 18.",
-          "Could you follow up on ticket 18 before seven?",
-          "Support has fixed the card reader."
+          "I’m coming in on Tuesday at half past three.",
+          "Could you cancel Thursday at half past three?",
+          "Just to confirm, I’m coming in on Thursday at half past three."
         ]
+      }
+    ]
+  },
+  "night-bus": {
+    "title": "Последний автобус: уточнить маршрут",
+    "rule": "Уточните, куда идёт автобус, во сколько он отправляется и где вам выйти.",
+    "formula": "Does + маршрут + go to + место?",
+    "example": "Does the N8 go to Market Square?",
+    "example2": "Yes, it goes to Market Square.",
+    "negative": "The number 24 doesn’t run tonight.",
+    "question": "Where do I get off?",
+    "term": "change buses",
+    "translation": "пересесть на другой автобус",
+    "memory": "What time → часы. How long → минуты. Where → место.",
+    "contrast": "[[What time does it leave?]] запрашивает конкретное время отправления. [[How long does it take?]] спрашивает длительность. [[Where do I get off?]] уточняет место выхода.",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "Спросите, идёт ли N8 к Market Square.",
+        "options": [
+          "Does the N8 goes to Market Square?",
+          "Does the N8 go to Market Square?",
+          "Where do I get off the N8?"
+        ],
+        "answer": "Does the N8 go to Market Square?"
+      },
+      {
+        "kind": "text",
+        "prompt": "Вставьте одно слово: How long does it ___ to get there?",
+        "answer": "take"
+      },
+      {
+        "kind": "order",
+        "prompt": "Соберите вопрос о месте выхода.",
+        "options": [
+          "off?",
+          "I",
+          "Where",
+          "do",
+          "get"
+        ],
+        "answer": "Where do I get off?"
+      },
+      {
+        "kind": "match",
+        "prompt": "Сопоставьте ответ и нужную информацию.",
+        "options": [
+          "It takes fifteen minutes.",
+          "Get off at Market Square.",
+          "It leaves at eleven twenty."
+        ],
+        "targets": [
+          "Время отправления",
+          "Длительность поездки",
+          "Место выхода"
+        ],
+        "answer": "It leaves at eleven twenty.|It takes fifteen minutes.|Get off at Market Square."
+      },
+      {
+        "kind": "choice",
+        "prompt": "Сотрудник сказал: «The 31 goes to Library, not Market Square». Что уточнить для пересадки?",
+        "options": [
+          "The 31 goes all the way, right?",
+          "How long is eleven twenty?",
+          "Where do I change buses for Market Square?"
+        ],
+        "answer": "Where do I change buses for Market Square?"
       }
     ]
   },
@@ -147,7 +216,10 @@
       {
         "kind": "choice",
         "prompt": "I usually ___ tea.",
-        "options": ["drink", "am drinking"],
+        "options": [
+          "drink",
+          "am drinking"
+        ],
         "answer": "drink"
       },
       {
@@ -159,13 +231,25 @@
         "kind": "order",
         "prompt": "Соберите предложение",
         "answer": "I work here",
-        "options": ["here", "work", "I"]
+        "options": [
+          "here",
+          "work",
+          "I"
+        ]
       },
       {
         "kind": "match",
         "prompt": "Соотнесите примеры и ситуации",
-        "targets": ["Утверждение", "Вопрос", "Отрицание"],
-        "options": ["She doesn’t work.", "Does she work?", "She works."],
+        "targets": [
+          "Утверждение",
+          "Вопрос",
+          "Отрицание"
+        ],
+        "options": [
+          "She doesn’t work.",
+          "Does she work?",
+          "She works."
+        ],
         "answer": "She works.|Does she work?|She doesn’t work."
       }
     ],
@@ -187,7 +271,10 @@
       {
         "kind": "choice",
         "prompt": "Look! It ___ outside.",
-        "options": ["rains", "is raining"],
+        "options": [
+          "rains",
+          "is raining"
+        ],
         "answer": "is raining"
       },
       {
@@ -199,12 +286,20 @@
         "kind": "order",
         "prompt": "Соберите предложение",
         "answer": "I am working now",
-        "options": ["now", "working", "am", "I"]
+        "options": [
+          "now",
+          "working",
+          "am",
+          "I"
+        ]
       },
       {
         "kind": "choice",
         "prompt": "They ___ a new app this month.",
-        "options": ["tries", "are trying"],
+        "options": [
+          "tries",
+          "are trying"
+        ],
         "answer": "are trying"
       }
     ],
@@ -226,7 +321,10 @@
       {
         "kind": "choice",
         "prompt": "I can’t get in. I ___ my keys.",
-        "options": ["have lost", "lost yesterday"],
+        "options": [
+          "have lost",
+          "lost yesterday"
+        ],
         "answer": "have lost"
       },
       {
@@ -238,12 +336,22 @@
         "kind": "order",
         "prompt": "Соберите предложение",
         "answer": "I have lost my keys",
-        "options": ["keys", "my", "lost", "have", "I"]
+        "options": [
+          "keys",
+          "my",
+          "lost",
+          "have",
+          "I"
+        ]
       },
       {
         "kind": "match",
         "prompt": "Соотнесите примеры и ситуации",
-        "targets": ["Опыт", "Результат", "Событие вчера"],
+        "targets": [
+          "Опыт",
+          "Результат",
+          "Событие вчера"
+        ],
         "options": [
           "I went to Rome yesterday.",
           "I’ve lost my ticket.",
@@ -270,7 +378,10 @@
       {
         "kind": "choice",
         "prompt": "I’m tired. I ___ all morning.",
-        "options": ["will be running", "have been running"],
+        "options": [
+          "will be running",
+          "have been running"
+        ],
         "answer": "have been running"
       },
       {
@@ -282,12 +393,23 @@
         "kind": "order",
         "prompt": "Соберите предложение",
         "answer": "I have been reading for an hour",
-        "options": ["hour", "an", "for", "reading", "been", "have", "I"]
+        "options": [
+          "hour",
+          "an",
+          "for",
+          "reading",
+          "been",
+          "have",
+          "I"
+        ]
       },
       {
         "kind": "choice",
         "prompt": "Choose the time phrase: I’ve been here ___ Monday.",
-        "options": ["for", "since"],
+        "options": [
+          "for",
+          "since"
+        ],
         "answer": "since"
       }
     ],
@@ -309,7 +431,10 @@
       {
         "kind": "choice",
         "prompt": "They ___ us yesterday.",
-        "options": ["visited", "have visited"],
+        "options": [
+          "visited",
+          "have visited"
+        ],
         "answer": "visited"
       },
       {
@@ -321,12 +446,20 @@
         "kind": "order",
         "prompt": "Соберите предложение",
         "answer": "I worked yesterday",
-        "options": ["yesterday", "worked", "I"]
+        "options": [
+          "yesterday",
+          "worked",
+          "I"
+        ]
       },
       {
         "kind": "match",
         "prompt": "Соотнесите примеры и ситуации",
-        "targets": ["Утверждение", "Вопрос", "Отрицание"],
+        "targets": [
+          "Утверждение",
+          "Вопрос",
+          "Отрицание"
+        ],
         "options": [
           "He didn’t get a message.",
           "Did he get a message?",
@@ -353,7 +486,10 @@
       {
         "kind": "choice",
         "prompt": "At six yesterday, I ___ dinner.",
-        "options": ["am cooking", "was cooking"],
+        "options": [
+          "am cooking",
+          "was cooking"
+        ],
         "answer": "was cooking"
       },
       {
@@ -365,13 +501,25 @@
         "kind": "order",
         "prompt": "Соберите предложение",
         "answer": "I was cooking at six",
-        "options": ["six", "at", "cooking", "was", "I"]
+        "options": [
+          "six",
+          "at",
+          "cooking",
+          "was",
+          "I"
+        ]
       },
       {
         "kind": "match",
         "prompt": "Соотнесите примеры и ситуации",
-        "targets": ["Фон", "Короткое событие"],
-        "options": ["The lights went out.", "I was reading."],
+        "targets": [
+          "Фон",
+          "Короткое событие"
+        ],
+        "options": [
+          "The lights went out.",
+          "I was reading."
+        ],
         "answer": "I was reading.|The lights went out."
       }
     ],
@@ -393,7 +541,10 @@
       {
         "kind": "choice",
         "prompt": "When we arrived, the show ___ already ___.",
-        "options": ["had / started", "has / started"],
+        "options": [
+          "had / started",
+          "has / started"
+        ],
         "answer": "had / started"
       },
       {
@@ -405,12 +556,23 @@
         "kind": "order",
         "prompt": "Соберите предложение",
         "answer": "The train had left before I arrived",
-        "options": ["arrived", "I", "before", "left", "had", "train", "The"]
+        "options": [
+          "arrived",
+          "I",
+          "before",
+          "left",
+          "had",
+          "train",
+          "The"
+        ]
       },
       {
         "kind": "choice",
         "prompt": "I couldn’t pay because I ___ my wallet at home.",
-        "options": ["will have left", "had left"],
+        "options": [
+          "will have left",
+          "had left"
+        ],
         "answer": "had left"
       }
     ],
@@ -432,7 +594,10 @@
       {
         "kind": "choice",
         "prompt": "He was muddy because he ___ football.",
-        "options": ["has been playing", "had been playing"],
+        "options": [
+          "has been playing",
+          "had been playing"
+        ],
         "answer": "had been playing"
       },
       {
@@ -461,7 +626,10 @@
       {
         "kind": "choice",
         "prompt": "The kitchen smelled of garlic. Sam ___.",
-        "options": ["will be cooking", "had been cooking"],
+        "options": [
+          "will be cooking",
+          "had been cooking"
+        ],
         "answer": "had been cooking"
       }
     ],
@@ -483,7 +651,10 @@
       {
         "kind": "choice",
         "prompt": "The phone is ringing. I ___ it.",
-        "options": ["will answer", "answered"],
+        "options": [
+          "will answer",
+          "answered"
+        ],
         "answer": "will answer"
       },
       {
@@ -495,12 +666,20 @@
         "kind": "order",
         "prompt": "Соберите предложение",
         "answer": "I will call you",
-        "options": ["you", "call", "will", "I"]
+        "options": [
+          "you",
+          "call",
+          "will",
+          "I"
+        ]
       },
       {
         "kind": "choice",
         "prompt": "Can someone carry this? — Sure, I ___.",
-        "options": ["helped", "will help"],
+        "options": [
+          "helped",
+          "will help"
+        ],
         "answer": "will help"
       }
     ],
@@ -522,7 +701,10 @@
       {
         "kind": "choice",
         "prompt": "This time tomorrow, we ___ over the sea.",
-        "options": ["were flying", "will be flying"],
+        "options": [
+          "were flying",
+          "will be flying"
+        ],
         "answer": "will be flying"
       },
       {
@@ -534,12 +716,22 @@
         "kind": "order",
         "prompt": "Соберите предложение",
         "answer": "I will be working at noon",
-        "options": ["noon", "at", "working", "be", "will", "I"]
+        "options": [
+          "noon",
+          "at",
+          "working",
+          "be",
+          "will",
+          "I"
+        ]
       },
       {
         "kind": "choice",
         "prompt": "Don’t call at ten. I ___ my exam then.",
-        "options": ["will have taken", "will be taking"],
+        "options": [
+          "will have taken",
+          "will be taking"
+        ],
         "answer": "will be taking"
       }
     ],
@@ -561,7 +753,10 @@
       {
         "kind": "choice",
         "prompt": "By Friday, they ___ the report.",
-        "options": ["will have finished", "had finished"],
+        "options": [
+          "will have finished",
+          "had finished"
+        ],
         "answer": "will have finished"
       },
       {
@@ -573,12 +768,22 @@
         "kind": "order",
         "prompt": "Соберите предложение",
         "answer": "I will have finished by noon",
-        "options": ["noon", "by", "finished", "have", "will", "I"]
+        "options": [
+          "noon",
+          "by",
+          "finished",
+          "have",
+          "will",
+          "I"
+        ]
       },
       {
         "kind": "match",
         "prompt": "Соотнесите примеры и ситуации",
-        "targets": ["Итог к пятнице", "Действие до пятницы"],
+        "targets": [
+          "Итог к пятнице",
+          "Действие до пятницы"
+        ],
         "options": [
           "I’ll keep it until Friday.",
           "I’ll have sent it by Friday."
@@ -635,7 +840,10 @@
       {
         "kind": "choice",
         "prompt": "By September, Jo ___ at the same school for five years.",
-        "options": ["was working", "will have been working"],
+        "options": [
+          "was working",
+          "will have been working"
+        ],
         "answer": "will have been working"
       }
     ],
@@ -657,7 +865,10 @@
       {
         "kind": "choice",
         "prompt": "Look at those clouds! It ___.",
-        "options": ["is going to rain", "rained"],
+        "options": [
+          "is going to rain",
+          "rained"
+        ],
         "answer": "is going to rain"
       },
       {
@@ -669,12 +880,21 @@
         "kind": "order",
         "prompt": "Соберите предложение",
         "answer": "I am going to travel",
-        "options": ["travel", "to", "going", "am", "I"]
+        "options": [
+          "travel",
+          "to",
+          "going",
+          "am",
+          "I"
+        ]
       },
       {
         "kind": "choice",
         "prompt": "We bought the paint yesterday. We ___ the kitchen this weekend.",
-        "options": ["painted", "are going to paint"],
+        "options": [
+          "painted",
+          "are going to paint"
+        ],
         "answer": "are going to paint"
       }
     ],
@@ -701,7 +921,11 @@
         "kind": "choice",
         "prompt": "Hi, I ___ Mia.",
         "answer": "am",
-        "options": ["are", "am", "is"]
+        "options": [
+          "are",
+          "am",
+          "is"
+        ]
       },
       {
         "kind": "text",
@@ -712,14 +936,27 @@
         "kind": "order",
         "prompt": "Соберите вопрос",
         "answer": "Are you new here",
-        "options": ["here", "new", "you", "Are"]
+        "options": [
+          "here",
+          "new",
+          "you",
+          "Are"
+        ]
       },
       {
         "kind": "match",
         "prompt": "Соотнесите подлежащее и форму",
         "answer": "am|are|is",
-        "options": ["is", "am", "are"],
-        "targets": ["I", "you", "she"]
+        "options": [
+          "is",
+          "am",
+          "are"
+        ],
+        "targets": [
+          "I",
+          "you",
+          "she"
+        ]
       }
     ]
   },
@@ -741,7 +978,11 @@
         "kind": "choice",
         "prompt": "___ is the station?",
         "answer": "Where",
-        "options": ["When", "Where", "How much"]
+        "options": [
+          "When",
+          "Where",
+          "How much"
+        ]
       },
       {
         "kind": "text",
@@ -752,14 +993,27 @@
         "kind": "order",
         "prompt": "Соберите просьбу",
         "answer": "Could you help me",
-        "options": ["me", "help", "you", "Could"]
+        "options": [
+          "me",
+          "help",
+          "you",
+          "Could"
+        ]
       },
       {
         "kind": "match",
         "prompt": "Найдите слово для каждого вопроса",
         "answer": "where|when|how much",
-        "options": ["when", "how much", "where"],
-        "targets": ["место", "время", "цена"]
+        "options": [
+          "when",
+          "how much",
+          "where"
+        ],
+        "targets": [
+          "место",
+          "время",
+          "цена"
+        ]
       }
     ]
   },
@@ -781,7 +1035,10 @@
         "kind": "choice",
         "prompt": "___ it was cold, we opened the window.",
         "answer": "Although",
-        "options": ["Despite", "Although"]
+        "options": [
+          "Despite",
+          "Although"
+        ]
       },
       {
         "kind": "text",
@@ -792,14 +1049,29 @@
         "kind": "order",
         "prompt": "Соберите предложение",
         "answer": "Although it was late we stayed",
-        "options": ["stayed", "we", "late", "was", "it", "Although"]
+        "options": [
+          "stayed",
+          "we",
+          "late",
+          "was",
+          "it",
+          "Although"
+        ]
       },
       {
         "kind": "match",
         "prompt": "Соотнесите связь и слово",
         "answer": "because|so|although",
-        "options": ["although", "because", "so"],
-        "targets": ["причина", "результат", "контраст"]
+        "options": [
+          "although",
+          "because",
+          "so"
+        ],
+        "targets": [
+          "причина",
+          "результат",
+          "контраст"
+        ]
       }
     ]
   },
@@ -835,14 +1107,29 @@
         "kind": "order",
         "prompt": "Постройте осторожную формулировку",
         "answer": "The difference appears to be temporary",
-        "options": ["temporary", "be", "to", "appears", "difference", "The"]
+        "options": [
+          "temporary",
+          "be",
+          "to",
+          "appears",
+          "difference",
+          "The"
+        ]
       },
       {
         "kind": "match",
         "prompt": "Соотнесите функцию и форму",
         "answer": "may|within this sample|proves",
-        "options": ["proves", "may", "within this sample"],
-        "targets": ["осторожность", "граница", "сильное утверждение"]
+        "options": [
+          "proves",
+          "may",
+          "within this sample"
+        ],
+        "targets": [
+          "осторожность",
+          "граница",
+          "сильное утверждение"
+        ]
       }
     ]
   },
@@ -864,7 +1151,10 @@
         "kind": "choice",
         "prompt": "Выберите ясную и вежливую просьбу со сроком.",
         "answer": "Could you send the draft by noon?",
-        "options": ["Send whenever.", "Could you send the draft by noon?"]
+        "options": [
+          "Send whenever.",
+          "Could you send the draft by noon?"
+        ]
       },
       {
         "kind": "text",
@@ -875,14 +1165,28 @@
         "kind": "order",
         "prompt": "Соберите нейтральный вопрос",
         "answer": "Could we revisit that assumption",
-        "options": ["assumption", "that", "revisit", "we", "Could"]
+        "options": [
+          "assumption",
+          "that",
+          "revisit",
+          "we",
+          "Could"
+        ]
       },
       {
         "kind": "match",
         "prompt": "Соотнесите функцию и начало фразы",
         "answer": "Could you…?|I take your point…|by noon",
-        "options": ["by noon", "I take your point…", "Could you…?"],
-        "targets": ["просьба", "признание аргумента", "крайний срок"]
+        "options": [
+          "by noon",
+          "I take your point…",
+          "Could you…?"
+        ],
+        "targets": [
+          "просьба",
+          "признание аргумента",
+          "крайний срок"
+        ]
       }
     ]
   },
@@ -1090,70 +1394,69 @@
       }
     ]
   },
-  "clinic-appointment": {
-    "title": "Регистратура: перенести запись и подтвердить время",
-    "rule": "Назовите старую запись, попросите перенос и повторите новые день и время после подтверждения.",
-    "formula": "Could I + base verb? · on + day · at + clock time",
-    "example": "Could I reschedule my appointment?",
-    "example2": "Just to confirm, I’m coming in on Thursday at half past three.",
-    "negative": "I can’t make it on Tuesday.",
-    "question": "Is there an afternoon time slot?",
-    "term": "reschedule",
-    "translation": "перенести на другое время",
-    "memory": "Старая запись → запрос → свободное время → подтверждение.",
-    "contrast": "[[Could I reschedule my appointment?]] — просим перенос. [[Could you cancel my appointment?]] — просим отмену; новой даты может не быть.",
+  "shift-handover": {
+    "title": "Передача смены: готово, в ожидании, кто дальше",
+    "rule": "В начале передачи отделите подтверждённый результат от ожидаемого. Назовите следующего ответственного и срок.",
+    "formula": "have/has + already + past participle; haven’t/hasn’t + past participle + yet",
+    "example": "I’ve already finished the stock count.",
+    "example2": "Their reply is overdue: they still haven’t replied.",
+    "negative": "They haven’t replied yet.",
+    "question": "Have they replied yet?",
+    "term": "shift handover",
+    "translation": "передача смены",
+    "memory": "Пересчёт готов → заявка открыта → Алекс подтверждает следующий шаг.",
+    "contrast": "[[I’ve already logged the issue.]] Запись уже создана. [[They haven’t fixed it yet.]] Проблема ещё не решена. [[They still haven’t replied.]] Ответ ожидали раньше.",
     "premium": false,
     "questions": [
       {
         "kind": "choice",
-        "prompt": "Вы не можете во вторник, но хотите прийти в другой день. Что сказать?",
-        "answer": "Could I reschedule my appointment?",
+        "prompt": "Пересчёт точно завершён. Передайте этот статус коллеге.",
+        "answer": "I’ve already finished the stock count.",
         "options": [
-          "Could you cancel my appointment?",
-          "Could I to reschedule my appointment?",
-          "Could I reschedule my appointment?"
+          "I’ve already finished the stock count.",
+          "I haven’t finished the stock count yet.",
+          "I’ve already finish the stock count."
         ]
       },
       {
         "kind": "text",
-        "prompt": "Впишите только предлог перед временем: I’m coming in on Thursday ___ half past three.",
-        "answer": "at"
+        "prompt": "Ответ ожидали к пяти, уже шесть. Вставьте одно слово перед haven’t: They ___ haven’t replied.",
+        "answer": "still"
       },
       {
         "kind": "order",
-        "prompt": "Соберите вежливую просьбу перенести запись.",
-        "answer": "Could I reschedule my appointment?",
+        "prompt": "Соберите нейтральный вопрос о статусе ответа.",
+        "answer": "Have they replied yet?",
         "options": [
-          "appointment?",
-          "reschedule",
-          "Could",
-          "my",
-          "I"
+          "yet?",
+          "replied",
+          "Have",
+          "they"
         ]
       },
       {
         "kind": "match",
-        "prompt": "Соотнесите реплику с её задачей.",
-        "answer": "I have an appointment on Tuesday.|Is there an afternoon time slot?|Thursday at half past three works for me.",
+        "prompt": "Соотнесите реплику и статус.",
+        "answer": "I’ve already logged the issue.|They haven’t fixed it yet.|I’ll take over the ticket.",
         "options": [
-          "Thursday at half past three works for me.",
-          "I have an appointment on Tuesday.",
-          "Is there an afternoon time slot?"
+          "I’ll take over the ticket.",
+          "I’ve already logged the issue.",
+          "They haven’t fixed it yet."
         ],
         "targets": [
-          "Найдите старую запись",
-          "Уточните, есть ли свободное время",
-          "Примите предложенное время"
+          "Запись уже сделана",
+          "Решения пока нет",
+          "Я беру задачу"
         ]
       },
       {
         "kind": "choice",
-        "prompt": "Администратор предложил четверг в 15:30, вы согласились, администратор внёс запись. Что повторить напоследок?",
-        "answer": "Just to confirm, I’m coming in on Thursday at half past three.",
+        "prompt": "Алекс должен связаться с поддержкой до семи, но пока не подтвердил. Что стоит написать?",
+        "answer": "Could you follow up on ticket 18 before seven?",
         "options": [
-          "I’m coming in on Tuesday at half past three.",
-          "Could you cancel Thursday at half past three?",
-          "Just to confirm, I’m coming in on Thursday at half past three."
+          "Alex has already closed ticket 18.",
+          "Could you follow up on ticket 18 before seven?",
+          "Support has fixed the card reader."
         ]
       }
     ]
