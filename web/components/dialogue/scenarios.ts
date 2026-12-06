@@ -1,3 +1,4 @@
+import { filmScenario } from "./film-scenario";
 import { photoScenario } from "./photo-scenario";
 import { kitchenScenario } from "./kitchen-scenario";
 import { studioScenario } from "./studio-scenario";
@@ -20,6 +21,7 @@ export const scenarios = {
   "studio-lost-property": studioScenario,
   "community-kitchen": kitchenScenario,
   "photo-walk": photoScenario,
+  "film-night": filmScenario,
   "observatory-night": observatoryScenario,
   "night-bus": nightBusScenario,
   "shift-handover": handoverScenario,

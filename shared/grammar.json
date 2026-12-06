@@ -2009,5 +2009,75 @@
         ]
       }
     ]
+  },
+  "film-night": {
+    "title": "Киновечер: кого выбрать, а о ком уточнить?",
+    "rule": "Определяющая часть говорит, о ком или о чём именно речь. Дополнительная часть даёт справку об уже понятном человеке или предмете и отделяется запятыми.",
+    "formula": "identifying detail: noun + who/which/that + clause · extra detail: known noun, who/which + clause, …",
+    "example": "Choose the film that has English subtitles.",
+    "example2": "Lantern Street, which has English subtitles, starts at seven.",
+    "negative": "The film we booked doesn’t start until seven.",
+    "question": "Is that the volunteer who has the seating plan?",
+    "term": "a screening",
+    "translation": "кинопоказ",
+    "memory": "Если без уточнения непонятно, кого или что выбрать, не отделяйте его запятыми. Если выбор уже известен, дайте справку между запятыми.",
+    "contrast": "[[Choose the film that has English subtitles.]] Признак нужен для выбора. [[Lantern Street, which has English subtitles, starts at seven.]] Название уже указывает, о каком фильме речь.",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "Два фильма, только один с английскими субтитрами. Что сказать, чтобы найти именно его?",
+        "answer": "Choose the film that has English subtitles.",
+        "options": [
+          "Choose the film that has English subtitles.",
+          "Choose the film, that has English subtitles.",
+          "Choose the film has English subtitles."
+        ]
+      },
+      {
+        "kind": "text",
+        "prompt": "Известное название уже на афише. Вставьте одно слово: Lantern Street, ___ has English subtitles, starts at seven.",
+        "answer": "which"
+      },
+      {
+        "kind": "order",
+        "prompt": "Напишите «Фильм, на который мы забронировали места, начинается в семь». Не добавляйте относительного местоимения.",
+        "answer": "The film we booked starts at seven.",
+        "options": [
+          "starts",
+          "we",
+          "at seven.",
+          "The film",
+          "booked"
+        ]
+      },
+      {
+        "kind": "match",
+        "prompt": "Определите, что делает выделяемая часть каждой фразы.",
+        "answer": "Choose the film that has English subtitles.|The film we booked starts at seven.|Lantern Street, which has English subtitles, starts at seven.|Ask the volunteer who has the seating plan.",
+        "options": [
+          "Lantern Street, which has English subtitles, starts at seven.",
+          "Ask the volunteer who has the seating plan.",
+          "Choose the film that has English subtitles.",
+          "The film we booked starts at seven."
+        ],
+        "targets": [
+          "Фильм нужен с определённым признаком; that подлежащее",
+          "The film уже объект в we booked; местоимение убрали",
+          "Фильм назван; между запятыми дополнительная справка",
+          "Выбираем человека; who служит подлежащим"
+        ]
+      },
+      {
+        "kind": "choice",
+        "prompt": "Перенос: у нас один знакомый зал, The Lantern Hall. Добавьте справку, что он рядом со станцией.",
+        "answer": "The Lantern Hall, which is near the station, opens at six.",
+        "options": [
+          "The Lantern Hall, that is near the station, opens at six.",
+          "The Lantern Hall, which is near the station, opens at six.",
+          "The Lantern Hall, is near the station, opens at six."
+        ]
+      }
+    ]
   }
 }

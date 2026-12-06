@@ -16,6 +16,7 @@ export function SceneArt({ variant }: { variant: Scenario["visual"] }) {
   if (variant === "studio") return <img className={styles.art} width="360" height="160" src="/art/studio-lost-property/counter.webp" alt="Две похожие синие тетради на стойке керамической мастерской." />;
   if (variant === "kitchen") return <img className={styles.art} width="360" height="160" src="/art/community-kitchen/counter.webp" alt="Миски и запасные стаканчики на стойке волонтёрской кухни." />;
   if (variant === "photo") return <img className={styles.art} width="360" height="160" src="/art/photo-walk/overlook.webp" alt="Точка съёмки у воды и длинный путь к мосту." />;
+  if (variant === "film") return <img className={styles.art} width="360" height="160" src="/art/film-night/lobby.webp" alt="Две афиши у кассы небольшого кинотеатра." />;
   const discord = variant === "discord";
   return (
     <svg
