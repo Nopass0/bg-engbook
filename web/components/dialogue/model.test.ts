@@ -72,3 +72,16 @@ test("Hotel: clarify the entrance, or leave the booking unconfirmed", () => {
   expect(resolved.current).toBe("resolved");
   expect(undoReply(resolved)).toEqual(entry);
 });
+
+test("Parcel: the next step differs for replacement, refund and an unresolved return", () => {
+  const p = scenarios["parcel-support"];
+  const start = startDialogue(p);
+  const options = chooseReply(p, start, "describe");
+  const label = chooseReply(p, options, "replace");
+  expect(chooseReply(p, label, "confirm").current).toBe("replaced");
+  expect(chooseReply(p, label, "misread").current).toBe("unresolved");
+  expect(chooseReply(p, options, "refund").current).toBe("refunded");
+  const clarification = chooseReply(p, start, "blame");
+  expect(chooseReply(p, clarification, "repair").current).toBe(options.current);
+  expect(undoReply(label)).toEqual(options);
+});

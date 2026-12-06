@@ -1,3 +1,4 @@
+import { parcelScenario } from "./parcel-scenario";
 import type { Scenario } from "./model";
 import { hotelScenario } from "./hotel-scenario";
 import { repairScenario } from "./repair-scenario";
@@ -94,6 +95,7 @@ export const scenarios = {
       "no-change": { speaker: "Barista", line: "All right. Let me know if you change your mind.", situation: "Заказ не исправлен. Вернись назад и попробуй назвать конкретную проблему.", outcome: "unresolved" },
     },
   },
+  "parcel-support": parcelScenario,
 } as const satisfies Readonly<Record<string, Scenario>>;
 
 export type ScenarioId = keyof typeof scenarios;

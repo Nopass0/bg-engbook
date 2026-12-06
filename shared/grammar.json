@@ -1,4 +1,72 @@
 {
+  "damaged-parcel": {
+    "title": "Посылка пришла повреждённой",
+    "rule": "Опишите состояние товара, назовите нужное решение и уточните следующий шаг.",
+    "formula": "subject + was / were + past participle",
+    "example": "The box was crushed in transit.",
+    "example2": "The parcel arrived damaged.",
+    "negative": "The parcel didn’t arrive yesterday.",
+    "question": "Could you email me a return label?",
+    "term": "replacement",
+    "translation": "товар взамен",
+    "memory": "Заказ → что случилось → что нужно → что дальше.",
+    "contrast": "[[The parcel arrived damaged.]] — посылка пришла уже повреждённой. [[The box was crushed in transit.]] — коробку помяли в пути. Первое описывает состояние при доставке, второе — действие над коробкой.",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "Скажите, что посылка приехала повреждённой, не утверждая, кто её повредил.",
+        "answer": "The parcel arrived damaged.",
+        "options": [
+          "The parcel arrived damaged.",
+          "The parcel was arrived damaged.",
+          "The parcel has damaging."
+        ]
+      },
+      {
+        "kind": "text",
+        "prompt": "Вставьте одно слово: The two boxes ___ crushed in transit.",
+        "answer": "were"
+      },
+      {
+        "kind": "order",
+        "prompt": "Соберите просьбу прислать товар взамен.",
+        "answer": "Could you send a replacement?",
+        "options": [
+          "a",
+          "send",
+          "Could",
+          "replacement?",
+          "you"
+        ]
+      },
+      {
+        "kind": "match",
+        "prompt": "Подберите фразу к нужному действию.",
+        "answer": "I’d like a replacement.|Could I get a refund?|Could you send me a return label?",
+        "options": [
+          "Could I get a refund?",
+          "Could you send me a return label?",
+          "I’d like a replacement."
+        ],
+        "targets": [
+          "Получить целый товар вместо повреждённого",
+          "Получить деньги обратно",
+          "Узнать, как оформить обратную отправку"
+        ]
+      },
+      {
+        "kind": "choice",
+        "prompt": "В коробке треснула кружка, а виновника вы не знаете. Что ясно описывает проблему?",
+        "answer": "When I opened the box, I saw a crack in the mug.",
+        "options": [
+          "The courier definitely broke it.",
+          "When I opened the box, I saw a crack in the mug.",
+          "The mug arrived cracking me."
+        ]
+      }
+    ]
+  },
   "present-simple": {
     "title": "Present Simple",
     "rule": "Регулярные действия и факты",

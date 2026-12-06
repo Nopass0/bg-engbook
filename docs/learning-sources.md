@@ -35,6 +35,11 @@
 - [Cambridge Grammar Today: could](https://dictionary.cambridge.org/grammar/british-grammar/could) — `could` для вежливой просьбы, а не только для прошедшего времени.
 - [British Council LearnEnglish: an email to book a hotel](https://learnenglish.britishcouncil.org/free-resources/writing/a1/email-book-hotel) — базовая лексика брони и заселения. Глава тренирует другой навык: изменение времени приезда по телефону. Диалог, отель, номер брони и все примеры оригинальные и вымышленные.
 
+### Посылка пришла повреждённой (B1, дополнительная глава)
+
+- [British Council LearnEnglish: Passives](https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/passives) — пассив меняет фокус сообщения, для прошлого используется `was/were + past participle`.
+- [Cambridge Dictionary: replacement](https://dictionary.cambridge.org/dictionary/english/replacement), [refund](https://dictionary.cambridge.org/dictionary/english/refund) — замена товара и возврат денег различаются. Рассказ, подтверждение заказа, примеры, визуалы и варианты диалога авторские. Условия вымышленного магазина не объясняют правила возврата реальных магазинов.
+
 ### Мастерская: ноутбук не включается (A2–B1, дополнительная глава)
 
 - [British Council LearnEnglish: Present simple](https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/present-simple) — повторяющиеся наблюдения и `doesn't +` начальная форма.
