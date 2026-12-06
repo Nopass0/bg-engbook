@@ -1,3 +1,4 @@
+import { playtestScenario } from "./playtest-scenario";
 import { observatoryScenario } from "./observatory-scenario";
 import { rehearsalScenario } from "./rehearsal-scenario";
 import { museumScenario } from "./museum-scenario";
@@ -10,6 +11,7 @@ import { hotelScenario } from "./hotel-scenario";
 import { repairScenario } from "./repair-scenario";
 
 export const scenarios = {
+  "playtest-feedback": playtestScenario,
   "observatory-night": observatoryScenario,
   "night-bus": nightBusScenario,
   "shift-handover": handoverScenario,

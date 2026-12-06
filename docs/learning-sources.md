@@ -83,3 +83,9 @@
 - [Cambridge: In case (of)](https://dictionary.cambridge.org/grammar/british-grammar/in-case): подготовка к возможному событию и отличие от if.
 - [British Council: Conditionals, B1–B2](https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-zero-first-second): опора на Present Simple в простом будущем условии. Глава бесплатная дополнительная, не меняет маршрут.
 - Все реплики, учебные задания, схема обсерватории и изображения созданы для этой главы; расписание и обсерватория вымышлены.
+
+### Игровой плейтест (B1)
+
+- [Cambridge English Grammar Today: So that or in order that?](https://dictionary.cambridge.org/grammar/british-grammar/so-that-or-in-order-that) и [Conjunctions: purpose](https://dictionary.cambridge.org/grammar/british-grammar/purpose): придаточное цели, модальные глаголы и менее частое значение следствия.
+- [Cambridge English Grammar Today: So](https://dictionary.cambridge.org/grammar/british-grammar/so): усилитель признака и конструкции результата. Материал, числа в отчётах, иллюстрации и сюжет тестирования авторские.
+- Бесплатная дополнительная практика опирается на Present/Past Simple и модальные глаголы. Порог и порядок основного маршрута не меняются.

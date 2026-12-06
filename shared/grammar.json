@@ -1665,5 +1665,74 @@
         ]
       }
     ]
+  },
+  "playtest-feedback": {
+    "title": "Игровой плейтест: цель правки и её результат",
+    "rule": "Цель отвечает «зачем мы это сделали?». Результат сообщает, что фактически случилось.",
+    "formula": "to + verb · so that + subject + verb · so + adjective + that + result",
+    "example": "We added captions so that players could follow the alarm.",
+    "example2": "The alarm was so quiet that two testers missed it.",
+    "negative": "We lowered the music so that the warning wouldn’t get buried.",
+    "question": "What did we change so that new players could spot the exit?",
+    "term": "closed captions",
+    "translation": "субтитры с обозначениями звуков",
+    "memory": "Зачем? → to / so that. Насколько сильно и с каким результатом? → so … that.",
+    "contrast": "[[We moved the prompt to make it easier to read.]] и [[We added captions so that players could follow the alarm.]] объясняют цель. [[The alarm was so quiet that two testers missed it.]] сообщает измеренный результат.",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "Вы хотите назвать цель: игроки должны замечать сигнал даже без звука. Что написать?",
+        "answer": "We added captions so that players could follow the alarm.",
+        "options": [
+          "The alarm was so quiet that two testers missed it.",
+          "We added captions so that players could follow the alarm.",
+          "We added so captions that players could follow the alarm."
+        ]
+      },
+      {
+        "kind": "text",
+        "prompt": "Одна вставка: The icon was so faint ___ two testers missed it.",
+        "answer": "that"
+      },
+      {
+        "kind": "order",
+        "prompt": "Соберите отчёт о наблюдении: «Сигнал оказался таким тихим, что его пропустили два участника теста».",
+        "answer": "The alarm was so quiet that two testers missed it.",
+        "options": [
+          "two testers",
+          "that",
+          "The alarm",
+          "quiet",
+          "missed it.",
+          "was so"
+        ]
+      },
+      {
+        "kind": "match",
+        "prompt": "Сопоставьте фразы с функцией в отчёте.",
+        "answer": "We moved the prompt to make it easier to read.|We added captions so that players could follow the alarm.|The alarm was so quiet that two testers missed it.",
+        "options": [
+          "The alarm was so quiet that two testers missed it.",
+          "We moved the prompt to make it easier to read.",
+          "We added captions so that players could follow the alarm."
+        ],
+        "targets": [
+          "Цель короткой правки",
+          "Цель с указанными адресатами",
+          "Фактически наблюдавшийся результат"
+        ]
+      },
+      {
+        "kind": "choice",
+        "prompt": "Новый контекст: на вокзале указатель оказался таким тёмным, что двое прошли мимо. Как это зафиксировать?",
+        "answer": "The sign was so dark that two people walked past it.",
+        "options": [
+          "We lit the sign so that two people could see it.",
+          "The sign was so dark that two people walked past it.",
+          "The sign was dark to walk past it."
+        ]
+      }
+    ]
   }
 }
