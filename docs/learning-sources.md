@@ -119,3 +119,10 @@
 - [Cambridge English Grammar Today: Relative clauses: defining and non-defining](https://dictionary.cambridge.org/grammar/british-grammar/relative-clauses-defining-and-non-defining) — что определяет предмет, что даёт дополнительную справку и когда нужны запятые.
 - [British Council LearnEnglish: Defining relative clauses](https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/relative-clauses-defining-relative-clauses) — относительное местоимение в роли подлежащего и объекта; опускается только объект в определяющей части.
 - Опора: базовый порядок слов и простое настоящее время. Реплики, афиши и фильм Lantern Street в главе вымышлены. Цель — выбрать нужный сеанс и передать детали без двусмысленности. Не меняет обязательный маршрут; открытое задание сверяется локально.
+
+### «У принтера: если…, сделайте…» (A2+)
+
+- [Cambridge English Grammar Today: Imperative clauses](https://dictionary.cambridge.org/grammar/british-grammar/imperative) — основа указания без подлежащего, `don't` для запрета, `please` для мягкой просьбы.
+- [Cambridge English Grammar Today: If](https://dictionary.cambridge.org/us/grammar/british-grammar/if) — условие и его место в предложении. Урок рассматривает короткое наблюдаемое условие с инструкцией, а не изучает все типы условных предложений.
+- [Council of Europe: CEFR Companion Volume, online interaction](https://rm.coe.int/commoneuropean-framework-of-reference-for-languages-learningteaching/16809ea0d4#page=197) — ориентир A2+ для простых совместных действий по инструкциям с наглядными подсказками. Учебная цель: дать проверяемый следующий шаг при печати, позвать сотрудника или предложить односторонний вариант. Опорные знания: настоящее простое, простые просьбы.
+- Примеры, схемы и развилки авторские. В тренажёре нельзя подменять выбор безопасного действия быстрым повтором печати. В британском примере естественно `a member of staff`; в американском контексте также говорят `a staff member`.
