@@ -51,3 +51,9 @@
 - [British Council: Present perfect with just, yet, still and already](https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/present-perfect-just-yet-still-already): положение наречий и отличие нейтрального ожидания от задержки.
 - [Cambridge English Grammar Today: Already](https://dictionary.cambridge.org/grammar/british-grammar/already): ранний результат; вариант с Past Simple в американском употреблении.
 - Авторская ситуация: передача смены в магазине техники, три разных подтверждения ответственности, вымышленные имена и номер заявки. Нет D3: итоговое сообщение сверяется по открытому образцу локально.
+
+### Регистратура: перенести запись и подтвердить время (A2, дополнительная глава)
+
+- [Cambridge Dictionary: appointment](https://dictionary.cambridge.org/dictionary/english/appointment) и [reschedule](https://dictionary.cambridge.org/dictionary/english/reschedule): отличие записи на определённое время от её переноса.
+- [Cambridge English Grammar Today: Could](https://dictionary.cambridge.org/grammar/british-grammar/could): вежливая просьба с базовой формой глагола; [At, on and in (time)](https://dictionary.cambridge.org/grammar/british-grammar/at-on-and-in-time): выбор предлога для дня и времени.
+- [British Council LearnEnglish: Talking about the future](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/talking-about-future): настоящее длительное для будущей договорённости. Реплики, упражнения и схема записи авторские; это урок английского, а не руководство по реальным медицинским услугам.

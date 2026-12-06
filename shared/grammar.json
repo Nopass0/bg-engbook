@@ -1089,5 +1089,73 @@
         ]
       }
     ]
+  },
+  "clinic-appointment": {
+    "title": "Регистратура: перенести запись и подтвердить время",
+    "rule": "Назовите старую запись, попросите перенос и повторите новые день и время после подтверждения.",
+    "formula": "Could I + base verb? · on + day · at + clock time",
+    "example": "Could I reschedule my appointment?",
+    "example2": "Just to confirm, I’m coming in on Thursday at half past three.",
+    "negative": "I can’t make it on Tuesday.",
+    "question": "Is there an afternoon time slot?",
+    "term": "reschedule",
+    "translation": "перенести на другое время",
+    "memory": "Старая запись → запрос → свободное время → подтверждение.",
+    "contrast": "[[Could I reschedule my appointment?]] — просим перенос. [[Could you cancel my appointment?]] — просим отмену; новой даты может не быть.",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "Вы не можете во вторник, но хотите прийти в другой день. Что сказать?",
+        "answer": "Could I reschedule my appointment?",
+        "options": [
+          "Could you cancel my appointment?",
+          "Could I to reschedule my appointment?",
+          "Could I reschedule my appointment?"
+        ]
+      },
+      {
+        "kind": "text",
+        "prompt": "Впишите только предлог перед временем: I’m coming in on Thursday ___ half past three.",
+        "answer": "at"
+      },
+      {
+        "kind": "order",
+        "prompt": "Соберите вежливую просьбу перенести запись.",
+        "answer": "Could I reschedule my appointment?",
+        "options": [
+          "appointment?",
+          "reschedule",
+          "Could",
+          "my",
+          "I"
+        ]
+      },
+      {
+        "kind": "match",
+        "prompt": "Соотнесите реплику с её задачей.",
+        "answer": "I have an appointment on Tuesday.|Is there an afternoon time slot?|Thursday at half past three works for me.",
+        "options": [
+          "Thursday at half past three works for me.",
+          "I have an appointment on Tuesday.",
+          "Is there an afternoon time slot?"
+        ],
+        "targets": [
+          "Найдите старую запись",
+          "Уточните, есть ли свободное время",
+          "Примите предложенное время"
+        ]
+      },
+      {
+        "kind": "choice",
+        "prompt": "Администратор предложил четверг в 15:30, вы согласились, администратор внёс запись. Что повторить напоследок?",
+        "answer": "Just to confirm, I’m coming in on Thursday at half past three.",
+        "options": [
+          "I’m coming in on Tuesday at half past three.",
+          "Could you cancel Thursday at half past three?",
+          "Just to confirm, I’m coming in on Thursday at half past three."
+        ]
+      }
+    ]
   }
 }

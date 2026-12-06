@@ -103,20 +103,26 @@ export function Illustration({
   alt,
   caption,
   position = "center",
+  motionSrc,
 }: {
   src: string;
   alt: string;
   caption: string;
   position?: string;
+  /** Optional moving illustration; the static src always works. */
+  motionSrc?: string;
 }) {
   return (
-    <figure className="lesson-figure" tabIndex={0} data-engbook-figure>
-      <img
-        src={src}
-        alt={alt}
-        loading="lazy"
-        style={{ objectPosition: position }}
-      />
+    <figure className={motionSrc ? "lesson-figure lesson-figure-motion" : "lesson-figure"} tabIndex={0} data-engbook-figure>
+      <picture>
+        {motionSrc && <source srcSet={motionSrc} media="(prefers-reduced-motion: no-preference)" type="image/gif" />}
+        <img
+          src={src}
+          alt={alt}
+          loading="lazy"
+          style={{ objectPosition: position }}
+        />
+      </picture>
       <figcaption className="figure-caption-actions">
         <span>{caption}</span>
         <button type="button" aria-label="Действия с иллюстрацией" aria-haspopup="menu"
