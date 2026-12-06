@@ -133,3 +133,10 @@
 - [Cambridge, Word patterns: suggest](https://dictionary.cambridge.org/grammar/british-grammar/word-patterns-suggest): когда после suggest идёт глагол, учим форму на -ing, не to-инфинитив; that-часть позволяет отдельно назвать исполнителя.
 - [Cambridge, Suggestions](https://dictionary.cambridge.org/grammar/british-grammar/suggestions): открытый вопрос и совместное действие передают разные намерения. Основной пример с that использует базовую форму, а вариант с should разобран отдельно.
 - Проверка: выбрать идею без исполнителя, заполнить that-часть, собрать вопрос, сопоставить три намерения, различить формы после let’s; самостоятельный черновик без начисления XP.
+
+### В гончарной студии: делать было не нужно (B2)
+
+- **Результат:** отличить совершённое лишнее действие от отсутствия необходимости, которое само по себе не указывает, было ли действие. Опора: прошедшее простое и третья форма глагола.
+- [Cambridge English Grammar Today, Need](https://dictionary.cambridge.org/grammar/british-grammar/need): противопоставление `needn’t have + V3` и `didn’t need to + глагол`; не считаем отсутствие необходимости запретом.
+- [British Council, Suggestions and obligations](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/suggestions-obligations): отдельные формы для настоящего и прошедшего. В уроке контекст `so…` / `but … anyway` явно задаёт факт прошлого действия.
+- Сопоставление смыслов, выбор, третья форма, перестановка и открытая самопроверка без начисления XP.

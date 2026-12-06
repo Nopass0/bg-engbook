@@ -2213,5 +2213,73 @@
         ]
       }
     ]
+  },
+  "ceramics-class": {
+    "title": "В гончарной студии: делать было не нужно",
+    "rule": "Needn’t have + V3 сообщает, что действие совершили, но зря. Didn’t need to + базовый глагол сообщает, что не было необходимости; произошло ли действие, показывает контекст.",
+    "formula": "needn’t have + V3 · didn’t need to + base verb",
+    "example": "I needn’t have brought my apron.",
+    "example2": "I didn’t need to bring an apron, so I left it at home.",
+    "negative": "I didn’t need to buy a trimming tool.",
+    "question": "Did we need to bring our own aprons?",
+    "term": "an apron",
+    "translation": "фартук",
+    "memory": "Сначала спросите: вещь уже принесли? Если подчёркиваете лишнее действие, берите needn’t have + V3.",
+    "contrast": "[[I needn’t have brought my apron.]] Фартук принесли. [[I didn’t need to bring an apron.]] Требования не было; остальное узнаём из контекста.",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "Фартук уже у вас на столе, но студия выдала свой. Как прямо сказать, что действие уже совершили зря?",
+        "answer": "I needn’t have brought my apron.",
+        "options": [
+          "I didn’t need to bring an apron, so I left it at home.",
+          "I needn’t have brought my apron.",
+          "I needn’t have bring my apron."
+        ]
+      },
+      {
+        "kind": "text",
+        "prompt": "Вставьте третью форму bring: I needn’t have ___ my apron.",
+        "answer": "brought"
+      },
+      {
+        "kind": "order",
+        "prompt": "Соберите: «Мне не нужно было приносить фартук, но я всё равно принёс его».",
+        "answer": "I didn’t need to bring an apron, but I brought one anyway.",
+        "options": [
+          "but I brought",
+          "an apron,",
+          "I didn’t need",
+          "one anyway.",
+          "to bring"
+        ]
+      },
+      {
+        "kind": "match",
+        "prompt": "Уточните, что произошло в каждом случае.",
+        "answer": "I needn’t have brought my apron.|I didn’t need to bring an apron, so I left it at home.|I didn’t need to bring an apron, but I brought one anyway.",
+        "options": [
+          "I didn’t need to bring an apron, so I left it at home.",
+          "I didn’t need to bring an apron, but I brought one anyway.",
+          "I needn’t have brought my apron."
+        ],
+        "targets": [
+          "Сама конструкция говорит: действие уже сделали зря",
+          "Оставили дома: так и сказано",
+          "Концовка but … anyway отдельно подтверждает действие"
+        ]
+      },
+      {
+        "kind": "choice",
+        "prompt": "Уточните требование к следующему занятию, а не прошлое действие.",
+        "answer": "You don’t need to bring an apron next time.",
+        "options": [
+          "I needn’t have brought my apron.",
+          "You don’t need to bring an apron next time.",
+          "I didn’t need to bring an apron yesterday."
+        ]
+      }
+    ]
   }
 }

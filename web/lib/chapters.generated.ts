@@ -370,6 +370,16 @@ export const chapters:ChapterNode[]=[
           "order": 19
         },
         "id": "communication/mural-planning"
+      },
+      {
+        "meta": {
+          "title": "В гончарной студии: делать было не нужно",
+          "icon": "BookOpen",
+          "tag": "B2",
+          "lesson": "ceramics-class",
+          "order": 20
+        },
+        "id": "communication/ceramics-class"
       }
     ]
   }
@@ -378,6 +388,7 @@ export const pages:Record<string,ComponentType<{id:string}>>={"basics/first-step
 "basics/night-bus": dynamic(() => import("../chapters/basics/night-bus")),
 "basics/survival-questions": dynamic(() => import("../chapters/basics/survival-questions")),
 "communication/academic-hedging": dynamic(() => import("../chapters/communication/academic-hedging")),
+"communication/ceramics-class": dynamic(() => import("../chapters/communication/ceramics-class")),
 "communication/clinic-appointment": dynamic(() => import("../chapters/communication/clinic-appointment")),
 "communication/community-kitchen": dynamic(() => import("../chapters/communication/community-kitchen")),
 "communication/damaged-parcel": dynamic(() => import("../chapters/communication/damaged-parcel")),
