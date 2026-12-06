@@ -76,3 +76,10 @@
 - [British Council LearnEnglish: Different uses of used to](https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2-grammar/different-uses-of-used-to) — прошлые привычки, знакомая практика и процесс привыкания в трёх разных конструкциях.
 - [Cambridge English Grammar Today: Used to](https://dictionary.cambridge.org/grammar/british-grammar/used-to) — значение прошлой привычки, написание **use to** после **did/didn’t** в учебном письме и смысловое отличие **be used to**.
 - Ранее в Past Simple встречался отдельный термин **used to**. Здесь самостоятельная цель: различить три модели и использовать их в репликах группы. Студия, диалоги, визуалы и темпы вымышлены; упражнение на свободный текст сверяется локально, без D3.
+
+### Ночь в обсерватории (B1)
+
+- [Cambridge English Grammar Today: conditional expressions](https://dictionary.cambridge.org/grammar/british-grammar/conditionals-other) и [Unless](https://dictionary.cambridge.org/grammar/british-grammar/unless): исключение, условие и формы в придаточном.
+- [Cambridge: In case (of)](https://dictionary.cambridge.org/grammar/british-grammar/in-case): подготовка к возможному событию и отличие от if.
+- [British Council: Conditionals, B1–B2](https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-zero-first-second): опора на Present Simple в простом будущем условии. Глава бесплатная дополнительная, не меняет маршрут.
+- Все реплики, учебные задания, схема обсерватории и изображения созданы для этой главы; расписание и обсерватория вымышлены.

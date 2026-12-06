@@ -358,5 +358,47 @@
       "alt": "Полоса песни от вступления через куплет и припев до финала."
     },
     "example": "Let’s do one full run-through before we stop."
+  },
+  "cloud cover": {
+    "image": {
+      "src": "/art/observatory-night/cloud.webp",
+      "alt": "Половину звёзд закрывает плотная полоса облаков."
+    },
+    "example": "The cloud cover is getting thicker."
+  },
+  "the sky clears": {
+    "image": {
+      "src": "/art/observatory-night/clear.webp",
+      "alt": "Облака расходятся, между ними снова видны звёзды."
+    },
+    "example": "Text us when the sky clears."
+  },
+  "torch": {
+    "image": {
+      "src": "/art/observatory-night/torch.webp",
+      "alt": "Ручной фонарь освещает тропинку, не небо."
+    },
+    "example": "Take a torch for the walk back."
+  },
+  "viewing slot": {
+    "image": {
+      "src": "/art/observatory-night/slot.webp",
+      "alt": "Из вечернего расписания выделен один сеанс в 21:00."
+    },
+    "example": "Our viewing slot starts at nine."
+  },
+  "backup plan": {
+    "image": {
+      "src": "/art/observatory-night/backup.webp",
+      "alt": "Основной маршрут к куполу и запасной маршрут в зал показаны двумя линиями."
+    },
+    "example": "The indoor talk is our backup plan."
+  },
+  "go ahead": {
+    "image": {
+      "src": "/art/observatory-night/ahead.webp",
+      "alt": "На схеме подтверждён именно путь к запланированной лекции."
+    },
+    "example": "The talk can go ahead indoors."
   }
 }

@@ -10,6 +10,7 @@ export function SceneArt({ variant }: { variant: Scenario["visual"] }) {
   if (variant === "clinic") return <img className={styles.art} width="360" height="160" src="/art/clinic-appointment/reception.webp" alt="У стойки регистратуры сотрудник сверяет календарь приёмов." />;
   if (variant === "museum") return <img className={styles.art} width="360" height="160" src="/art/museum-source-check/studio.webp" alt="Микрофон и редакторская карточка рядом с музейной витриной компаса." />;
   if (variant === "rehearsal") return <img className={styles.art} width="360" height="160" src="/art/rehearsal-habits/studio.webp" alt="Метроном и четыре доли отсчёта рядом с гитарой и барабаном в студии." />;
+  if (variant === "observatory") return <img className={styles.art} width="360" height="160" src="/art/observatory-night/dome.webp" alt="Купол обсерватории, подсвеченная терраса и западные облака." />;
   const discord = variant === "discord";
   return (
     <svg

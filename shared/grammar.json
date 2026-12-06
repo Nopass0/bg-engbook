@@ -1597,5 +1597,73 @@
         ]
       }
     ]
+  },
+  "observatory-night": {
+    "title": "Ночь в обсерватории: условия и план на всякий случай",
+    "rule": "Различайте исключение из плана, условие разрешения и подготовку заранее.",
+    "formula": "unless + exception · as long as + condition · in case + possible event",
+    "example": "We’ll open the dome unless the clouds get thicker.",
+    "example2": "Take a torch in case the path gets dark.",
+    "negative": "We won’t open the dome unless the sky clears.",
+    "question": "Can we use the terrace as long as the sky stays clear?",
+    "term": "cloud cover",
+    "translation": "облачность",
+    "memory": "Исключение, условие, запас: что ваше сообщение поручает сделать сейчас?",
+    "contrast": "[[We’ll open the dome unless the clouds get thicker.]] — откроем, если облака **не** сгустятся. [[We can use the terrace as long as the sky stays clear.]] — терраса доступна только при условии. [[Take a torch in case the path gets dark.]] — фонарь берём сейчас.",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "Обычно купол открывается. Более плотные облака отменяют этот план. Что написать?",
+        "answer": "We’ll open the dome unless the clouds get thicker.",
+        "options": [
+          "Take a torch in case the path gets dark.",
+          "We’ll open the dome unless the clouds get thicker.",
+          "If the clouds get thicker, we’ll open the dome."
+        ]
+      },
+      {
+        "kind": "text",
+        "prompt": "Заполните одно слово. Берём фонарь заранее: Take a torch in ___ the path gets dark.",
+        "answer": "case"
+      },
+      {
+        "kind": "order",
+        "prompt": "Соберите фразу «Мы можем пользоваться террасой при условии, что небо останется ясным».",
+        "answer": "We can use the terrace as long as the sky stays clear.",
+        "options": [
+          "stays clear.",
+          "as long as",
+          "We can",
+          "the sky",
+          "use the terrace"
+        ]
+      },
+      {
+        "kind": "match",
+        "prompt": "Подберите реплику к задаче сообщения.",
+        "answer": "We’ll open the dome unless the clouds get thicker.|We can use the terrace as long as the sky stays clear.|Take a torch in case the path gets dark.",
+        "options": [
+          "Take a torch in case the path gets dark.",
+          "We’ll open the dome unless the clouds get thicker.",
+          "We can use the terrace as long as the sky stays clear."
+        ],
+        "targets": [
+          "Что отменит основной план?",
+          "При каком условии разрешена терраса?",
+          "Что взять с собой уже сейчас?"
+        ]
+      },
+      {
+        "kind": "choice",
+        "prompt": "Новый сюжет: перед поездкой велят скачать карту заранее, а не ждать, пока пропадёт связь. Что сказать?",
+        "answer": "Download the map in case you lose signal.",
+        "options": [
+          "If you lose signal, download the map.",
+          "Download the map in case you lose signal.",
+          "Download the map unless you lose signal."
+        ]
+      }
+    ]
   }
 }

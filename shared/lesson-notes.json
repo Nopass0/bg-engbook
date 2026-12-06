@@ -2158,5 +2158,121 @@
       "criteria": "Прошлая привычка отделена от уже знакомого и от процесса привыкания. После be/get used to есть существительное либо -ing; предложен понятный следующий шаг.",
       "example": "I used to rehearse without a click. I’m used to playing to a click now. I’m getting used to starting after four clicks. Could we try the intro at eighty-four beats per minute?"
     }
+  },
+  "observatory-night": {
+    "heading": "Три решения на один вечер",
+    "paragraphs": [
+      "До сеанса в маленькой обсерватории осталось полчаса. С запада идут облака, но над террасой ещё видно несколько звёзд. Вы помогаете Эллис написать сообщение посетителям: что может отменить наблюдение, когда доступна терраса и что взять уже сейчас.",
+      "Начните с плана и исключения: [[We’ll open the dome unless the clouds get thicker.]] У **unless** есть смысл отрицания. Проверьте перевод обратной подстановкой: [[We’ll open the dome if the clouds don’t get thicker.]] Если тучи уже закрыли всё небо, сообщите факт, а не выдавайте его за открытое условие.",
+      "Теперь сформулируйте правило допуска: [[We can use the terrace as long as the sky stays clear.]] Ясное небо не обещает, что всё точно откроют. Уточняйте только то, за что отвечаете: здесь речь о террасе, а не обо всей экскурсии.",
+      "Подготовка и реакция происходят в разное время: [[Take a torch in case the path gets dark.]] означает взять вещь до выхода; [[If the path gets dark, switch on your torch.]] означает включить, когда стемнеет. Ошибка — выбрать **if** для команды скачать карту заранее: при отсутствии связи скачивание может оказаться невозможным.",
+      "В этих инструкциях **gets**, **stays** и **clears** стоят в Present Simple, хотя речь о будущем. Результат может быть с **will**, разрешение с **can**, а инструкция начинается прямо с глагола, например **take** или **switch on**.",
+      "Смена темы: для пикника напишите одно исключение из плана, одно условие доступа к площадке и один шаг подготовки. Если из текста неясно, что делать уже сейчас, прочитайте его глазами человека, который впервые услышал прогноз."
+    ],
+    "patterns": [
+      {
+        "label": "Unless: исключение из основного плана",
+        "example": "We’ll open the dome unless the clouds get thicker.",
+        "explanation": "По умолчанию открываем. Если облака сгустятся, не открываем. Здесь **unless** передаёт «если не»; не добавляйте ещё одно отрицание: **unless the clouds don’t get thicker** перевернёт смысл.",
+        "image": {
+          "src": "/art/observatory-night/unless.webp",
+          "alt": "Прямой маршрут ведёт к открытому куполу; условие «облака сгущаются» перекрывает его."
+        }
+      },
+      {
+        "label": "As long as: разрешение действует при условии",
+        "example": "We can use the terrace as long as the sky stays clear.",
+        "explanation": "Ясное небо — требование для террасы, а не гарантия открытия купола. Здесь **as long as** значит «при условии, что», а не «столько времени, сколько». Для простого будущего условия: **stays clear**, не **will stay clear**.",
+        "image": {
+          "src": "/art/observatory-night/condition.webp",
+          "alt": "Открытый проход на террасу виден со стороны ясного неба; под облаками проход закрыт."
+        }
+      },
+      {
+        "label": "In case: приготовьтесь заранее",
+        "example": "Take a torch in case the path gets dark.",
+        "explanation": "Берём фонарь сейчас, потому что тропинка **может** потемнеть позже. Возможно, фонарь вообще не понадобится. Это распоряжение не ждёт наступления условия.",
+        "image": {
+          "src": "/art/observatory-night/precaution.webp",
+          "alt": "Рука кладёт фонарь в рюкзак до того, как тропинка темнеет."
+        }
+      },
+      {
+        "label": "If: действие после сигнала",
+        "example": "If the path gets dark, switch on your torch.",
+        "explanation": "Фонарь уже у вас. Сначала темнеет, потом его включают. Поэтому **if** указывает, когда действовать, а **in case** в примере выше объясняет, почему готовимся заранее.",
+        "image": {
+          "src": "/art/observatory-night/trigger.webp",
+          "alt": "Сначала тропинка темнеет, затем включившийся фонарь освещает её."
+        }
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "План → исключение, доступ → условие, готовность → запас",
+        "description": "**Unless**: что отменит основной план? **As long as**: при каком условии можно? **In case**: к чему готовимся заранее? **If**: какое событие даст сигнал действовать?"
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "cloud cover",
+        "translation": "облачность",
+        "example": "The cloud cover is getting thicker.",
+        "image": {
+          "src": "/art/observatory-night/cloud.webp",
+          "alt": "Половину звёзд закрывает плотная полоса облаков."
+        }
+      },
+      {
+        "term": "the sky clears",
+        "translation": "небо проясняется",
+        "example": "Text us when the sky clears.",
+        "image": {
+          "src": "/art/observatory-night/clear.webp",
+          "alt": "Облака расходятся, между ними снова видны звёзды."
+        }
+      },
+      {
+        "term": "torch",
+        "translation": "фонарь; в США обычно flashlight",
+        "example": "Take a torch for the walk back.",
+        "image": {
+          "src": "/art/observatory-night/torch.webp",
+          "alt": "Ручной фонарь освещает тропинку, не небо."
+        }
+      },
+      {
+        "term": "viewing slot",
+        "translation": "сеанс наблюдения",
+        "example": "Our viewing slot starts at nine.",
+        "image": {
+          "src": "/art/observatory-night/slot.webp",
+          "alt": "Из вечернего расписания выделен один сеанс в 21:00."
+        }
+      },
+      {
+        "term": "backup plan",
+        "translation": "запасной план",
+        "example": "The indoor talk is our backup plan.",
+        "image": {
+          "src": "/art/observatory-night/backup.webp",
+          "alt": "Основной маршрут к куполу и запасной маршрут в зал показаны двумя линиями."
+        }
+      },
+      {
+        "term": "go ahead",
+        "translation": "состояться, пройти по плану",
+        "example": "The talk can go ahead indoors.",
+        "image": {
+          "src": "/art/observatory-night/ahead.webp",
+          "alt": "На схеме подтверждён именно путь к запланированной лекции."
+        }
+      }
+    ],
+    "free": {
+      "prompt": "Напишите три строки участникам пикника: что отменит сбор, при каком условии доступна крытая площадка и что взять заранее. Не копируйте обстоятельства из главы.",
+      "criteria": "Есть отдельное исключение с unless, условие с as long as и действие до возможного события с in case. Из текста понятно, что делать уже сейчас; в придаточных этого задания нет лишнего will.",
+      "example": "We’ll meet in the park unless the wind gets stronger. We can use the shelter as long as it’s free. Bring a jacket in case it gets cold."
+    }
   }
 }
