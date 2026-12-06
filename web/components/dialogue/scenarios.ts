@@ -1,3 +1,4 @@
+import { muralScenario } from "./mural-scenario";
 import { printScenario } from "./print-scenario";
 import { filmScenario } from "./film-scenario";
 import { photoScenario } from "./photo-scenario";
@@ -24,6 +25,7 @@ export const scenarios = {
   "photo-walk": photoScenario,
   "film-night": filmScenario,
   "print-desk": printScenario,
+  "mural-planning": muralScenario,
   "observatory-night": observatoryScenario,
   "night-bus": nightBusScenario,
   "shift-handover": handoverScenario,

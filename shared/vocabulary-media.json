@@ -694,5 +694,47 @@
       "alt": "Из принтера выходит один лист с тестовыми полосами."
     },
     "example": "Let’s print one test page first."
+  },
+  "a mural": {
+    "image": {
+      "src": "/art/mural-planning/mural.webp",
+      "alt": "На длинной стене нарисована птица над волнами."
+    },
+    "example": "We’re planning a mural for the courtyard."
+  },
+  "a paint sample": {
+    "image": {
+      "src": "/art/mural-planning/sample.webp",
+      "alt": "На бумажном веере видны образцы оттенков краски."
+    },
+    "example": "Could you bring a paint sample?"
+  },
+  "a test patch": {
+    "image": {
+      "src": "/art/mural-planning/patch.webp",
+      "alt": "На стене выделен маленький квадрат пробного выкраса."
+    },
+    "example": "Let’s paint a test patch first."
+  },
+  "an undercoat": {
+    "image": {
+      "src": "/art/mural-planning/undercoat.webp",
+      "alt": "На светлой стене валик наносит первый светлый слой."
+    },
+    "example": "The undercoat needs to dry before we paint the design."
+  },
+  "masking tape": {
+    "image": {
+      "src": "/art/mural-planning/tape.webp",
+      "alt": "Лента закрывает границу между двумя цветами."
+    },
+    "example": "We’ll use masking tape for a clean edge."
+  },
+  "to scale up": {
+    "image": {
+      "src": "/art/mural-planning/scale.webp",
+      "alt": "Маленькая сетка эскиза переносится на более крупную сетку стены."
+    },
+    "example": "Once we agree on the sketch, we can scale it up."
   }
 }

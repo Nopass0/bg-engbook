@@ -3085,5 +3085,120 @@
       "criteria": "Каждая фраза называет условие. Первая советует проверить диапазон, вторая содержит don’t + open. Можно начать одну фразу с действия.",
       "example": "Check the page range if the preview shows five pages. If the printer stops, don’t open the tray."
     }
+  },
+  "mural-planning": {
+    "heading": "Идея, исполнитель, решение",
+    "paragraphs": [
+      "Во дворе хотят расписать стену. На бумаге оба цвета удачные, но на кирпиче могут выглядеть иначе. Предложите маленькую проверку, прежде чем тратить краску на всю стену.",
+      "[[I suggest testing two colours first.]] После **suggest** непосредственно перед глаголом выбирайте форму **testing**, не **to test**. Исполнителя можно не называть, если всем понятно, кто участвует.",
+      "[[I suggest that Maya bring the paint samples.]] Здесь важно, кто делает шаг: после **that** назовите **Maya**. В этом типе предложения **bring** не меняется на **brings**. Вариант [[I suggest that Maya should bring the paint samples.]] тоже уместен.",
+      "[[How about painting a smaller section first?]] Открытый вопрос помогает обсудить альтернативу. Когда команда согласилась, [[Let’s start with the lower corner.]] показывает совместное действие; здесь форма **start**, не **starting**.",
+      "[[I suggest not painting the whole wall today.]] Так вы предлагаете пока не делать шаг, а не отказываетесь обсуждать идею. Назовите выполнимую замену: [[How about making a paper mock-up first?]]"
+    ],
+    "patterns": [
+      {
+        "label": "Идея без исполнителя",
+        "example": "I suggest testing two colours first.",
+        "explanation": "После **suggest** сразу ставим **testing**, а не **to test**. Кто будет пробовать цвета, понятно из разговора.",
+        "image": {
+          "src": "/art/mural-planning/idea.webp",
+          "alt": "Две полосы краски сравнивают на маленьком участке стены."
+        }
+      },
+      {
+        "label": "Назовите исполнителя",
+        "example": "I suggest that Maya bring the paint samples.",
+        "explanation": "После **that** есть отдельное подлежащее **Maya**. В конструкции предложения **bring** — базовая форма; вариант **that Maya should bring** тоже возможен.",
+        "image": {
+          "src": "/art/mural-planning/person.webp",
+          "alt": "Майя получает карточку задания и держит два образца краски."
+        }
+      },
+      {
+        "label": "Предложите вариант вопросом",
+        "example": "How about painting a smaller section first?",
+        "explanation": "**How about + painting?** приглашает обсудить вариант. Это вопрос, не объявление решения.",
+        "image": {
+          "src": "/art/mural-planning/option.webp",
+          "alt": "На стене выделен небольшой участок; остальные секции пока не окрашены."
+        }
+      },
+      {
+        "label": "Позовите делать вместе",
+        "example": "Let’s start with the lower corner.",
+        "explanation": "**Let’s + start** без **to** и без **-ing** включает говорящего. Здесь группа уже выбрала первый шаг.",
+        "image": {
+          "src": "/art/mural-planning/team.webp",
+          "alt": "Двое добровольцев начинают красить нижний угол вместе."
+        }
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "Две карточки: идея и кто делает",
+        "description": "Если важен сам шаг, возьмите suggest + -ing. Если нужно назвать исполнителя, выделите для него место внутри that-части."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "a mural",
+        "translation": "настенная роспись",
+        "example": "We’re planning a mural for the courtyard.",
+        "image": {
+          "src": "/art/mural-planning/mural.webp",
+          "alt": "На длинной стене нарисована птица над волнами."
+        }
+      },
+      {
+        "term": "a paint sample",
+        "translation": "образец краски",
+        "example": "Could you bring a paint sample?",
+        "image": {
+          "src": "/art/mural-planning/sample.webp",
+          "alt": "На бумажном веере видны образцы оттенков краски."
+        }
+      },
+      {
+        "term": "a test patch",
+        "translation": "пробный выкрас",
+        "example": "Let’s paint a test patch first.",
+        "image": {
+          "src": "/art/mural-planning/patch.webp",
+          "alt": "На стене выделен маленький квадрат пробного выкраса."
+        }
+      },
+      {
+        "term": "an undercoat",
+        "translation": "грунтовочный слой",
+        "example": "The undercoat needs to dry before we paint the design.",
+        "image": {
+          "src": "/art/mural-planning/undercoat.webp",
+          "alt": "На светлой стене валик наносит первый светлый слой."
+        }
+      },
+      {
+        "term": "masking tape",
+        "translation": "малярная лента",
+        "example": "We’ll use masking tape for a clean edge.",
+        "image": {
+          "src": "/art/mural-planning/tape.webp",
+          "alt": "Лента закрывает границу между двумя цветами."
+        }
+      },
+      {
+        "term": "to scale up",
+        "translation": "увеличить в масштабе",
+        "example": "Once we agree on the sketch, we can scale it up.",
+        "image": {
+          "src": "/art/mural-planning/scale.webp",
+          "alt": "Маленькая сетка эскиза переносится на более крупную сетку стены."
+        }
+      }
+    ],
+    "free": {
+      "prompt": "Предложите пробный выкрас, отдельно предложите Майе принести образцы, а затем пригласите группу начать вместе.",
+      "criteria": "Есть три разные конструкции: suggest + -ing; suggest that + имя + базовый глагол (или should + глагол); let’s + базовый глагол.",
+      "example": "I suggest testing two colours first. I suggest that Maya bring the paint samples. Let’s start with the lower corner."
+    }
   }
 }
