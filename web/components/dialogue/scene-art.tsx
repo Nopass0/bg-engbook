@@ -13,6 +13,7 @@ export function SceneArt({ variant }: { variant: Scenario["visual"] }) {
   if (variant === "observatory") return <img className={styles.art} width="360" height="160" src="/art/observatory-night/dome.webp" alt="Купол обсерватории, подсвеченная терраса и западные облака." />;
   if (variant === "library") return <img className={styles.art} width="360" height="160" src="/art/library-renewal/counter.webp" alt="На стойке библиотеки лежит раскрытый путеводитель и квитанция с точным сроком." />;
   if (variant === "playtest") return <img className={styles.art} width="360" height="160" src="/art/playtest-feedback/desk.webp" alt="Три карточки наблюдений на столе тестировщика у экрана игры." />;
+  if (variant === "studio") return <img className={styles.art} width="360" height="160" src="/art/studio-lost-property/counter.webp" alt="Две похожие синие тетради на стойке керамической мастерской." />;
   const discord = variant === "discord";
   return (
     <svg

@@ -1802,5 +1802,73 @@
         ]
       }
     ]
+  },
+  "studio-lost-property": {
+    "title": "В керамической студии: как вежливо уточнить, где искать",
+    "rule": "Внутри косвенного вопроса ставим подлежащее перед сказуемым. Если прямой вопрос требует ответа «да/нет», начинаем внутреннюю часть с if или whether.",
+    "formula": "Could you tell me + wh-word / if / whether + subject + verb?",
+    "example": "Could you tell me where the sketchbook is?",
+    "example2": "Do you know whether anyone handed it in?",
+    "negative": "I don’t know where the sketchbook is.",
+    "question": "Could you tell me when the studio closes?",
+    "term": "hand something in",
+    "translation": "сдать или передать вещь ответственному",
+    "memory": "Проверяйте не всю реплику, а её внутреннюю часть: где / ли → кто или что → что делает.",
+    "contrast": "[[Where is the sketchbook?]] — прямой вопрос. [[Could you tell me where the sketchbook is?]] — вопрос внутри вопроса. [[I wonder where the sketchbook is.]] — та же внутренняя часть в предложении без вопросительного знака.",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "Вы подошли к незнакомому сотруднику. Как вежливо спросить, где лежит блокнот?",
+        "answer": "Could you tell me where the sketchbook is?",
+        "options": [
+          "Could you tell me where is the sketchbook?",
+          "Could you tell me where the sketchbook is?",
+          "Could you tell me the sketchbook where is?"
+        ]
+      },
+      {
+        "kind": "text",
+        "prompt": "Вставьте одно слово: Do you know ___ anyone handed it in? Это вопрос «сдавал ли кто-нибудь». Используйте короткий вариант на две буквы.",
+        "answer": "if"
+      },
+      {
+        "kind": "order",
+        "prompt": "Соберите реплику: «Не подскажете, когда закрывается студия?»",
+        "answer": "Could you tell me when the studio closes?",
+        "options": [
+          "closes?",
+          "tell me",
+          "the studio",
+          "Could you",
+          "when"
+        ]
+      },
+      {
+        "kind": "match",
+        "prompt": "Определите форму каждой фразы.",
+        "answer": "Where is the shelf?|Do you know where the shelf is?|I wonder where the shelf is.",
+        "options": [
+          "I wonder where the shelf is.",
+          "Where is the shelf?",
+          "Do you know where the shelf is?"
+        ],
+        "targets": [
+          "Прямой вопрос",
+          "Вопрос с вложенной частью",
+          "Утверждение с той же вложенной частью"
+        ]
+      },
+      {
+        "kind": "choice",
+        "prompt": "Перенесите правило на вокзал: «Вы знаете, отправился ли последний поезд?»",
+        "answer": "Do you know whether the last train has left?",
+        "options": [
+          "Do you know whether has the last train left?",
+          "Do you know where the last train has left?",
+          "Do you know whether the last train has left?"
+        ]
+      }
+    ]
   }
 }
