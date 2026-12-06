@@ -2622,5 +2622,121 @@
       "criteria": "Есть вопрос с if или whether, один с where и обычным порядком слов, цвет тетради и ещё одна отличительная примета. Не обещайте прийти к неподтверждённому времени.",
       "example": "Do you know if anyone handed in a sketchbook? Could you tell me where I can pick it up? Mine is blue with a yellow elastic band."
     }
+  },
+  "community-kitchen": {
+    "heading": "Уже случилось или просто может случиться?",
+    "paragraphs": [
+      "На ужине в районном центре очередь растёт. Вы знаете, что один запасной поднос задержался; вы ещё не знаете, хватит ли мисок. Обстоятельства звучат похоже, но волонтёрам нужно различить подтверждённый факт и условный план.",
+      "[[Even though the tray is late, we are serving.]] Поднос действительно задержался. **Even though** показывает, почему результат мог быть неожиданным: многие отложили бы открытие.",
+      "[[Even if the tray is late, we’ll open on time.]] Мы ещё допускаем и своевременную доставку, и задержку. В обоих случаях начнём вовремя. **Even if** здесь не доказывает, что задержка уже случилась.",
+      "Сравните [[If the tray is late, we’ll use the smaller bowls.]] Замена нужна на случай задержки. [[We’ll serve dessert only if we have enough plates.]] Это ограничение, без тарелок десерт не подаём. Не используйте **only if**, чтобы успокоить очередь обещанием неизменного плана.",
+      "Для будущего решения: [[Even if we run short, we’ll keep serving.]] В этой условной части используйте **run**, а **will** ставьте к основному действию. Для случившегося прошлого уместно [[Even though we ran short, we kept serving.]]",
+      "Проверьте себя вне кухни: [[Even though the screen is broken, the show has started.]] Поломка известна. [[Even if the screen breaks, we’ll carry on.]] Это план на возможную поломку, а не новость. При смене **though** на **if** меняется смысл, а не только стиль."
+    ],
+    "patterns": [
+      {
+        "label": "Even though: обстоятельство известно",
+        "example": "Even though we ran short of bowls, we kept serving.",
+        "explanation": "Мисок и правда не хватило, но подачу не остановили. **Even though** вводит реальную ситуацию, которая могла бы помешать.",
+        "image": {
+          "src": "/art/community-kitchen/fact.webp",
+          "alt": "На кухонной табличке подтверждённая нехватка мисок и открытая раздача."
+        }
+      },
+      {
+        "label": "Even if: действие не зависит от условия",
+        "example": "Even if we run short of bowls, we’ll keep serving.",
+        "explanation": "Недостача ещё возможна. План одинаков в обеих ветках: подача продолжится. В условии здесь **run**, а не **will run**.",
+        "image": {
+          "src": "/art/community-kitchen/stable.webp",
+          "alt": "Две ветки от количества мисок приводят к продолжению подачи."
+        }
+      },
+      {
+        "label": "Only if: для действия нужно условие",
+        "example": "We’ll serve dessert only if we have enough plates.",
+        "explanation": "Без тарелок десерт не вынесут. **Only if** называет необходимое условие; не говорит, что наличие тарелок само по себе гарантирует десерт.",
+        "image": {
+          "src": "/art/community-kitchen/gate.webp",
+          "alt": "Достаточно тарелок — проход открыт; нет тарелок — десерт остаётся на кухне."
+        }
+      },
+      {
+        "label": "If: обычный план на конкретный случай",
+        "example": "If we run short of bowls, we’ll dish up in cups.",
+        "explanation": "Обычное **if** связывает одно действие с условием. Здесь стаканчики нужны именно при нехватке мисок. **Even if** понадобилось бы, если бы смысл был «продолжим в любом случае».",
+        "image": {
+          "src": "/art/community-kitchen/contingency.webp",
+          "alt": "От нехватки мисок стрелка ведёт к стаканчикам, другая ветка остаётся с мисками."
+        }
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "Поиграйте в две версии",
+        "description": "Если можно честно сказать «это уже известно», берите **even though**. Если у мысли две версии, но план в обеих один, берите **even if**."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "a backup batch",
+        "translation": "запасная партия",
+        "example": "We’ve got a backup batch in the kitchen.",
+        "image": {
+          "src": "/art/community-kitchen/backup.webp",
+          "alt": "Две кастрюли: первая на раздачу, вторая в запасе."
+        }
+      },
+      {
+        "term": "dish up",
+        "translation": "разложить по тарелкам",
+        "example": "Can you dish up the next four portions?",
+        "image": {
+          "src": "/art/community-kitchen/dish-up.webp",
+          "alt": "Половник перекладывает порции из кастрюли в ряд мисок."
+        }
+      },
+      {
+        "term": "set aside a portion",
+        "translation": "отложить одну порцию",
+        "example": "Let’s set aside a portion for the late volunteer.",
+        "image": {
+          "src": "/art/community-kitchen/set-aside.webp",
+          "alt": "Одна отдельная миска отодвинута на полку с биркой Reserved."
+        }
+      },
+      {
+        "term": "a serving tray",
+        "translation": "поднос для подачи",
+        "example": "Bring an empty serving tray to the counter.",
+        "image": {
+          "src": "/art/community-kitchen/tray.webp",
+          "alt": "Прямоугольный поднос с ручками и тремя мисками."
+        }
+      },
+      {
+        "term": "run short",
+        "translation": "начать испытывать нехватку",
+        "example": "We may run short of bowls.",
+        "image": {
+          "src": "/art/community-kitchen/run-short.webp",
+          "alt": "На стойке две миски вместо четырёх отмеченных мест."
+        }
+      },
+      {
+        "term": "make do with",
+        "translation": "обойтись тем, что есть",
+        "example": "We can make do with cups for now.",
+        "image": {
+          "src": "/art/community-kitchen/make-do.webp",
+          "alt": "Ряд мисок заменён стаканчиками; раздача продолжается."
+        }
+      }
+    ],
+    "free": {
+      "prompt": "Оставьте команде короткое сообщение: поднос уже задержался, но раздача идёт; мисок может не хватить, но ужин не отменится; опишите, при каком условии подадут десерт.",
+      "criteria": "Есть подтверждённый факт с even though, возможная ситуация с even if и необходимое условие с only if. Не перепутаны текущий факт и план.",
+      "example": "Even though the tray is late, we are serving. Even if we run short of bowls, we’ll keep serving. We’ll serve dessert only if we have enough plates."
+    }
   }
 }

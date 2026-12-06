@@ -1,3 +1,4 @@
+import { kitchenScenario } from "./kitchen-scenario";
 import { studioScenario } from "./studio-scenario";
 import { libraryScenario } from "./library-scenario";
 import { playtestScenario } from "./playtest-scenario";
@@ -16,6 +17,7 @@ export const scenarios = {
   "playtest-feedback": playtestScenario,
   "library-renewal": libraryScenario,
   "studio-lost-property": studioScenario,
+  "community-kitchen": kitchenScenario,
   "observatory-night": observatoryScenario,
   "night-bus": nightBusScenario,
   "shift-handover": handoverScenario,

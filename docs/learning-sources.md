@@ -102,3 +102,9 @@
 - [Cambridge English Grammar Today: indirect questions and if/whether](https://dictionary.cambridge.org/uk/grammar/british-grammar/indirect-speech-reporting-questions): порядок слов и выбор союза. В главе это вопрос, задаваемый сейчас, а не пересказ прошлой реплики, поэтому правило о сдвиге времён здесь не вводится.
 - [British Council: Questions and negatives](https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/questions-and-negatives): прямые и косвенные вопросы. Свои ситуации и примеры построены вокруг двух похожих тетрадей; опорные навыки — базовые wh-вопросы, do/does/did и согласование в Present Simple.
 - Learner can ask whether a lost object was handed in, then ask where it can be collected and distinguish their own item. Урок дополнительный, обязательный маршрут не меняется.
+
+### Волонтёрская кухня: even if и even though (B1)
+
+- [Cambridge English Grammar Today: Even though and even if](https://dictionary.cambridge.org/grammar/british-grammar/even-if-even-though): **even though** и **even if**, разные факты и возможные условия.
+- [Cambridge English Grammar Today: Although or though?](https://dictionary.cambridge.org/grammar/british-grammar/although-and-though): усиленный контраст, порядок частей. Урок не переучивает **despite** из Linking Ideas и не дублирует общий разбор условий из главы об обсерватории.
+- Опорные навыки: факт в Simple и базовое if-условие. Цель: различить факт, план, устойчивый к изменению, и необходимое условие в новом устном сообщении. Контекст кулинарного волонтёрства и все примеры авторские.

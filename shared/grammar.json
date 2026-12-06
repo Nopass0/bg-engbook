@@ -1870,5 +1870,74 @@
         ]
       }
     ]
+  },
+  "community-kitchen": {
+    "title": "Волонтёрская кухня: «даже если» или «хотя»?",
+    "rule": "Even though сообщает известное обстоятельство вопреки результату. Even if вводит возможное обстоятельство: решение не меняется даже в этом случае.",
+    "formula": "even though + known situation · even if + possible condition · only if + requirement",
+    "example": "Even though we ran short of bowls, we kept serving.",
+    "example2": "Even if we run short of bowls, we’ll keep serving.",
+    "negative": "Even if the second tray is late, we won’t cancel dinner.",
+    "question": "Would you keep serving even if the tray were late?",
+    "term": "a backup batch",
+    "translation": "запасная партия",
+    "memory": "Уже факт → even though. Худший вариант, но план тот же → even if. Без условия нельзя → only if.",
+    "contrast": "[[Even though the spare tray is late, we are serving.]] Это известно. [[Even if the spare tray is late, we will serve.]] Мы ещё ждём, но план уже приняли.",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "Кухня уже знает, что запасной поднос задержался. Волонтёры всё равно начали. Как это сказать?",
+        "answer": "Even though the spare tray was late, we started serving.",
+        "options": [
+          "Even if the spare tray was late, we started serving.",
+          "Even though the spare tray was late, we started serving.",
+          "We started serving only if the spare tray was late."
+        ]
+      },
+      {
+        "kind": "text",
+        "prompt": "Поднос ещё не приехал, но ужин в любом случае начнётся: Even ___ the tray is late, we’ll open on time. Вставьте одно слово.",
+        "answer": "if"
+      },
+      {
+        "kind": "order",
+        "prompt": "Соберите «Даже если миски закончатся, подача продолжится».",
+        "answer": "Even if we run short of bowls, we’ll keep serving.",
+        "options": [
+          "keep serving.",
+          "run short",
+          "we’ll",
+          "Even if",
+          "of bowls,",
+          "we"
+        ]
+      },
+      {
+        "kind": "match",
+        "prompt": "Сопоставьте реплику и её смысл.",
+        "answer": "Even though the tray is late, we are serving.|Even if the tray is late, we will serve.|We’ll serve dessert only if we have enough plates.",
+        "options": [
+          "Even if the tray is late, we will serve.",
+          "We’ll serve dessert only if we have enough plates.",
+          "Even though the tray is late, we are serving."
+        ],
+        "targets": [
+          "Факт + действие вопреки ему",
+          "Возможность не меняет план",
+          "Без этого условия действие невозможно"
+        ]
+      },
+      {
+        "kind": "choice",
+        "prompt": "Перенос: связь может оборваться, но музыканты всё равно репетируют очно. Как озвучить план?",
+        "answer": "Even if the connection drops, we’ll rehearse in person.",
+        "options": [
+          "Even though the connection dropped, we rehearsed in person.",
+          "Even if the connection drops, we’ll rehearse in person.",
+          "We’ll rehearse in person only if the connection drops."
+        ]
+      }
+    ]
   }
 }
