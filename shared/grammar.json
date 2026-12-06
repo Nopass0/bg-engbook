@@ -2146,5 +2146,72 @@
         ]
       }
     ]
+  },
+  "mural-planning": {
+    "title": "Роспись двора: как предложить план",
+    "rule": "Предлагайте действие через suggest + -ing; чтобы назвать исполнителя, используйте suggest that + подлежащее + базовая форма. Вопрос How about + -ing оставляет выбор открытым; Let’s + базовая форма приглашает действовать вместе.",
+    "formula": "suggest + V-ing · suggest that + subject + base verb · how about + V-ing? · let’s + base verb",
+    "example": "I suggest testing two colours first.",
+    "example2": "I suggest that Maya bring the paint samples.",
+    "negative": "I suggest not painting the whole wall today.",
+    "question": "How about painting a smaller section first?",
+    "term": "a test patch",
+    "translation": "пробный выкрас",
+    "memory": "Идея → -ing; кто делает → that + имя; общий старт → let’s + глагол.",
+    "contrast": "[[I suggest testing two colours first.]] Не уточняем, кто красит. [[I suggest that Maya bring the paint samples.]] Называем исполнителя.",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "Как предложить проверить два цвета, не назначая исполнителя?",
+        "answer": "I suggest testing two colours first.",
+        "options": [
+          "I suggest to test two colours first.",
+          "I suggest testing two colours first.",
+          "I suggest us to test two colours first."
+        ]
+      },
+      {
+        "kind": "text",
+        "prompt": "Вставьте одно слово: I suggest that Maya ___ the paint samples. Используйте базовую форму bring.",
+        "answer": "bring"
+      },
+      {
+        "kind": "order",
+        "prompt": "Соберите вопрос: «Как насчёт того, чтобы сначала покрасить меньший участок?»",
+        "answer": "How about painting a smaller section first?",
+        "options": [
+          "a smaller section",
+          "How about",
+          "first?",
+          "painting"
+        ]
+      },
+      {
+        "kind": "match",
+        "prompt": "Сопоставьте намерение и фразу.",
+        "answer": "I suggest testing two colours first.|I suggest that Maya bring the paint samples.|Let’s start with the lower corner.",
+        "targets": [
+          "Назвать идею без исполнителя",
+          "Назвать Майю исполнителем",
+          "Позвать группу начать вместе"
+        ],
+        "options": [
+          "Let’s start with the lower corner.",
+          "I suggest testing two colours first.",
+          "I suggest that Maya bring the paint samples."
+        ]
+      },
+      {
+        "kind": "choice",
+        "prompt": "План уже выбрали, теперь вы вместе зовёте к действию. Что сказать?",
+        "answer": "Let’s start with the lower corner.",
+        "options": [
+          "Let’s to start with the lower corner.",
+          "Let’s start with the lower corner.",
+          "Let’s starting with the lower corner."
+        ]
+      }
+    ]
   }
 }
