@@ -350,6 +350,16 @@ export const chapters:ChapterNode[]=[
           "order": 17
         },
         "id": "communication/film-night"
+      },
+      {
+        "meta": {
+          "title": "У принтера: если…, сделайте…",
+          "icon": "BookOpen",
+          "tag": "A2+",
+          "lesson": "print-desk",
+          "order": 18
+        },
+        "id": "communication/print-desk"
       }
     ]
   }
@@ -370,6 +380,7 @@ export const pages:Record<string,ComponentType<{id:string}>>={"basics/first-step
 "communication/observatory-night": dynamic(() => import("../chapters/communication/observatory-night")),
 "communication/photo-walk": dynamic(() => import("../chapters/communication/photo-walk")),
 "communication/playtest-feedback": dynamic(() => import("../chapters/communication/playtest-feedback")),
+"communication/print-desk": dynamic(() => import("../chapters/communication/print-desk")),
 "communication/register-and-nuance": dynamic(() => import("../chapters/communication/register-and-nuance")),
 "communication/rehearsal-habits": dynamic(() => import("../chapters/communication/rehearsal-habits")),
 "communication/repair-counter": dynamic(() => import("../chapters/communication/repair-counter")),

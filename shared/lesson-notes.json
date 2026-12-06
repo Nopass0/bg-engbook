@@ -2970,5 +2970,120 @@
       "criteria": "Первая фраза с who без запятых выбирает человека. Вторая называет фильм, отделяет справку двумя запятыми и использует which, а не that.",
       "example": "Ask the volunteer who has the seating plan. Lantern Street, which has English subtitles, starts at seven."
     }
+  },
+  "print-desk": {
+    "heading": "Сначала признак, потом один понятный шаг",
+    "paragraphs": [
+      "В библиотеке скоро начнётся встреча. У Лии памятка на четыре страницы, но посетитель видит в предпросмотре только две. Прежде чем повторять печать, попросите его проверить выбранный диапазон.",
+      "[[If the preview looks wrong, check the page range.]] Здесь **if** означает «если», а не «когда это обязательно случится». Сначала условие, после запятой инструкция. В условии **looks** в настоящем: не нужно **will look**.",
+      "[[Check the page range if the preview looks wrong.]] Можно начать с самого действия; здесь запятая не нужна. Указание строится от **check**, без **you** и без **to**.",
+      "[[If the printer stops, don’t open the tray.]] Не путайте инструкцию **don’t open** с рассказом о прошлом **didn’t open**. Для мягкой просьбы используйте [[If the tray is empty, please ask a member of staff.]]",
+      "Перед тиражом попросите распечатать одну пробную страницу. Если двусторонний режим недоступен, уточните, подойдёт ли односторонняя печать. При замятии остановитесь и обратитесь к сотруднику, не разбирайте библиотечное устройство."
+    ],
+    "patterns": [
+      {
+        "label": "Условие → шаг",
+        "example": "If the preview shows four pages, print one test page first.",
+        "explanation": "В первой части **shows** описывает, что видно. Вторая начинается с **print** без to; запятая отделяет условие.",
+        "image": {
+          "src": "/art/print-desk/gate.webp",
+          "alt": "На экране четыре страницы; стрелка ведёт к одной пробной странице."
+        }
+      },
+      {
+        "label": "Шаг → условие",
+        "example": "Check the page range if the preview looks wrong.",
+        "explanation": "Инструкция **check** идёт первой. Короткая часть с **if** уточняет, когда действовать; здесь запятая не нужна.",
+        "image": {
+          "src": "/art/print-desk/order.webp",
+          "alt": "Карточки меняются местами: инструкция первая, условие второе."
+        }
+      },
+      {
+        "label": "Вежливая инструкция",
+        "example": "If the tray is empty, please ask a member of staff.",
+        "explanation": "**Please** смягчает просьбу. После него **ask**, а не **to ask**. Местоимение you в указании обычно не нужно.",
+        "image": {
+          "src": "/art/print-desk/please.webp",
+          "alt": "Посетитель обращается к сотруднику у пустого лотка."
+        }
+      },
+      {
+        "label": "Запрет при условии",
+        "example": "If the printer stops, don’t open the tray.",
+        "explanation": "В первой части обычное **stops**; отрицательное указание образуется через **don’t open**, а не **didn’t open**.",
+        "image": {
+          "src": "/art/print-desk/stop.webp",
+          "alt": "У остановившегося принтера видно закрытый лоток и знак остановки."
+        }
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "Если → действие",
+        "description": "Прочтите часть с if и укажите наблюдаемый признак. После паузы назовите один следующий шаг."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "a print preview",
+        "translation": "предпросмотр печати",
+        "example": "The print preview shows four pages.",
+        "image": {
+          "src": "/art/print-desk/preview.webp",
+          "alt": "На дисплее видны макеты четырёх страниц."
+        }
+      },
+      {
+        "term": "a paper jam",
+        "translation": "замятие бумаги",
+        "example": "There’s a paper jam. Please ask a member of staff.",
+        "image": {
+          "src": "/art/print-desk/jam.webp",
+          "alt": "Край согнутой бумаги виден у выходного слота остановившегося принтера."
+        }
+      },
+      {
+        "term": "a paper tray",
+        "translation": "лоток для бумаги",
+        "example": "Is the paper tray empty?",
+        "image": {
+          "src": "/art/print-desk/tray.webp",
+          "alt": "Выдвинут лоток с двумя направляющими."
+        }
+      },
+      {
+        "term": "double-sided",
+        "translation": "двусторонний",
+        "example": "Is double-sided printing available?",
+        "image": {
+          "src": "/art/print-desk/duplex.webp",
+          "alt": "У листа показаны лицевая и обратная стороны."
+        }
+      },
+      {
+        "term": "a page range",
+        "translation": "диапазон страниц",
+        "example": "Set the page range to pages two to four.",
+        "image": {
+          "src": "/art/print-desk/range.webp",
+          "alt": "Ряд из пяти листов; второй, третий и четвёртый выделены."
+        }
+      },
+      {
+        "term": "a test page",
+        "translation": "пробная страница",
+        "example": "Let’s print one test page first.",
+        "image": {
+          "src": "/art/print-desk/test.webp",
+          "alt": "Из принтера выходит один лист с тестовыми полосами."
+        }
+      }
+    ],
+    "free": {
+      "prompt": "Другу нужно распечатать четыре страницы; иногда экран показывает пять. Напишите два совета: что проверить при лишней странице и чего не делать, если принтер остановится.",
+      "criteria": "Каждая фраза называет условие. Первая советует проверить диапазон, вторая содержит don’t + open. Можно начать одну фразу с действия.",
+      "example": "Check the page range if the preview shows five pages. If the printer stops, don’t open the tray."
+    }
   }
 }

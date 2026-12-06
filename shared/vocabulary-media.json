@@ -652,5 +652,47 @@
       "alt": "В программе рядом перечислены фильмы и часы показа."
     },
     "example": "Check the programme for the start time."
+  },
+  "a print preview": {
+    "image": {
+      "src": "/art/print-desk/preview.webp",
+      "alt": "На дисплее видны макеты четырёх страниц."
+    },
+    "example": "The print preview shows four pages."
+  },
+  "a paper jam": {
+    "image": {
+      "src": "/art/print-desk/jam.webp",
+      "alt": "Край согнутой бумаги виден у выходного слота остановившегося принтера."
+    },
+    "example": "There’s a paper jam. Please ask a member of staff."
+  },
+  "a paper tray": {
+    "image": {
+      "src": "/art/print-desk/tray.webp",
+      "alt": "Выдвинут лоток с двумя направляющими."
+    },
+    "example": "Is the paper tray empty?"
+  },
+  "double-sided": {
+    "image": {
+      "src": "/art/print-desk/duplex.webp",
+      "alt": "У листа показаны лицевая и обратная стороны."
+    },
+    "example": "Is double-sided printing available?"
+  },
+  "a page range": {
+    "image": {
+      "src": "/art/print-desk/range.webp",
+      "alt": "Ряд из пяти листов; второй, третий и четвёртый выделены."
+    },
+    "example": "Set the page range to pages two to four."
+  },
+  "a test page": {
+    "image": {
+      "src": "/art/print-desk/test.webp",
+      "alt": "Из принтера выходит один лист с тестовыми полосами."
+    },
+    "example": "Let’s print one test page first."
   }
 }

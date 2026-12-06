@@ -2079,5 +2079,72 @@
         ]
       }
     ]
+  },
+  "print-desk": {
+    "title": "У принтера: если…, сделайте…",
+    "rule": "Начните с if и назовите условие в настоящем времени. После запятой дайте указание: глагол без to; для запрета don’t + глагол. После please также идёт глагол без to.",
+    "formula": "if + subject + present verb, (please) + base verb / don’t + base verb",
+    "example": "If the preview shows four pages, print one test page first.",
+    "example2": "Check the page range if the preview looks wrong.",
+    "negative": "If the printer stops, don’t open the tray.",
+    "question": "What should I do if there’s a paper jam?",
+    "term": "a test page",
+    "translation": "пробная страница",
+    "memory": "Один взгляд на экран (условие), один следующий шаг (действие). Если действие стоит первым, короткая фраза с if в конце обычно не требует запятой.",
+    "contrast": "[[If the tray is empty, ask a member of staff.]] Не нужно will после if, когда просто называем условие. [[Ask a member of staff if the tray is empty.]] Порядок изменился, смысл остался.",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "Печатать нужно только когда в предпросмотре видны все четыре страницы. Какую инструкцию дать?",
+        "answer": "If the preview shows four pages, print one test page first.",
+        "options": [
+          "Print all the pages before you check the preview.",
+          "If the preview shows four pages, print one test page first.",
+          "If the preview will show four pages, print them all."
+        ]
+      },
+      {
+        "kind": "text",
+        "prompt": "Вставьте одно слово: ___ the printer stops, ask a member of staff.",
+        "answer": "If"
+      },
+      {
+        "kind": "order",
+        "prompt": "Соберите мягкую инструкцию «Если лоток пуст, пожалуйста, позовите сотрудника».",
+        "answer": "If the tray is empty, please ask a member of staff.",
+        "options": [
+          "a member of staff.",
+          "If the tray",
+          "please ask",
+          "is empty,"
+        ]
+      },
+      {
+        "kind": "match",
+        "prompt": "Соедините каждый признак с подходящим следующим шагом.",
+        "answer": "Check the page range.|Ask a member of staff.|Print single-sided.",
+        "targets": [
+          "You see the wrong pages.",
+          "There’s a paper jam.",
+          "Double-sided printing is unavailable."
+        ],
+        "options": [
+          "Print single-sided.",
+          "Ask a member of staff.",
+          "Check the page range."
+        ]
+      },
+      {
+        "kind": "choice",
+        "prompt": "Сотрудник велел не открывать лоток, если принтер остановится. Какая фраза передаёт это точно?",
+        "answer": "If the printer stops, don’t open the tray.",
+        "options": [
+          "If the printer stops, open the tray.",
+          "If the printer stops, don’t open the tray.",
+          "If the printer stops, you didn’t open the tray."
+        ]
+      }
+    ]
   }
 }
