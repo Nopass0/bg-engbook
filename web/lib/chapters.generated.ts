@@ -390,6 +390,16 @@ export const chapters:ChapterNode[]=[
           "order": 21
         },
         "id": "communication/tool-library"
+      },
+      {
+        "meta": {
+          "title": "Настольная игра: можно, нужно или нельзя?",
+          "icon": "BookOpen",
+          "tag": "B1",
+          "lesson": "lantern-trail",
+          "order": 22
+        },
+        "id": "communication/lantern-trail"
       }
     ]
   }
@@ -405,6 +415,7 @@ export const pages:Record<string,ComponentType<{id:string}>>={"basics/first-step
 "communication/discord-chat": dynamic(() => import("../chapters/communication/discord-chat")),
 "communication/film-night": dynamic(() => import("../chapters/communication/film-night")),
 "communication/hotel-late-arrival": dynamic(() => import("../chapters/communication/hotel-late-arrival")),
+"communication/lantern-trail": dynamic(() => import("../chapters/communication/lantern-trail")),
 "communication/library-renewal": dynamic(() => import("../chapters/communication/library-renewal")),
 "communication/linking-ideas": dynamic(() => import("../chapters/communication/linking-ideas")),
 "communication/mural-planning": dynamic(() => import("../chapters/communication/mural-planning")),

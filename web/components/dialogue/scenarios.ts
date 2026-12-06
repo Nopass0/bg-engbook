@@ -1,3 +1,4 @@
+import { lanternTrailScenario } from "./lantern-trail-scenario";
 import { toolLibraryScenario } from "./tool-library-scenario";
 import { ceramicsScenario } from "./ceramics-scenario";
 import { muralScenario } from "./mural-scenario";
@@ -30,6 +31,7 @@ export const scenarios = {
   "mural-planning": muralScenario,
   "ceramics-class": ceramicsScenario,
   "tool-library": toolLibraryScenario,
+  "lantern-trail": lanternTrailScenario,
   "observatory-night": observatoryScenario,
   "night-bus": nightBusScenario,
   "shift-handover": handoverScenario,

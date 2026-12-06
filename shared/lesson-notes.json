@@ -3430,5 +3430,120 @@
       "criteria": "В первой фразе you — тот, кто даёт; вторая называет вещь, место возврата и крайний срок by six. Можно использовать lend me a drill или lend a drill to me.",
       "example": "Could you lend me a drill, please? I’ll return it to the desk by six."
     }
+  },
+  "lantern-trail": {
+    "heading": "Что игрок должен сделать, а что ему оставляют на выбор?",
+    "paragraphs": [
+      "На вечере настольных игр Лина объясняет правила вымышленной Lantern Trail. Игроки ведут фишки к лагерю, тратят жетоны ради подсказок и стараются прибыть до конца раунда. В начале каждого хода берут одну карту. Переправляться можно только по мосту.",
+      "[[You have to draw one card at the start of your turn.]] Это требование правил. [[You can take the forest path.]] Это разрешение. Игрок не обязан идти лесом, если открыта другая легальная тропа.",
+      "[[You mustn’t cross the river without a bridge.]] Слово **mustn’t** запрещает само действие. Ошибка с другим смыслом: [[You don’t have to cross the river.]] Эта фраза делает переправу необязательной и не объясняет, где запрещено переходить.",
+      "[[You don’t have to spend a lantern token on this square.]] Тратить жетон ради подсказки можно; можно и оставить его. Та же разница вне игры: [[You mustn’t enter the staff room.]] Вход запрещён. [[You don’t have to attend the extra session.]] Дополнительное занятие можно пропустить.",
+      "Произношение: в **mustn’t** отрицание короткое, но меняет правило на противоположное. На шумном игровом вечере лучше переспросить: [[Do you mean we can’t do it, or we can choose?]]"
+    ],
+    "patterns": [
+      {
+        "label": "Разрешение",
+        "example": "You can take the forest path.",
+        "explanation": "**can + глагол**: лесом идти разрешено, но это не единственный маршрут. Здесь **can** не о физическом умении.",
+        "image": {
+          "src": "/art/lantern-trail/can.webp",
+          "alt": "На развилке лесная тропа отмечена открытой калиткой."
+        }
+      },
+      {
+        "label": "Обязанность",
+        "example": "You have to draw one card at the start of your turn.",
+        "explanation": "**have to + глагол**: правила требуют брать одну карту в начале хода. С **she** будет **has to draw**.",
+        "image": {
+          "src": "/art/lantern-trail/need.webp",
+          "alt": "Рука тянет верхнюю карту; рядом единственная стрелка, ведущая к первому шагу хода."
+        }
+      },
+      {
+        "label": "Запрет",
+        "example": "You mustn’t cross the river without a bridge.",
+        "explanation": "**mustn’t + глагол**: без моста переход нарушает правила. После **mustn’t** не ставьте **to**.",
+        "image": {
+          "src": "/art/lantern-trail/ban.webp",
+          "alt": "На реке разрыв между берегами; красный знак перекрывает путь фишке."
+        }
+      },
+      {
+        "label": "Необязательно",
+        "example": "You don’t have to spend a lantern token on this square.",
+        "explanation": "**don’t have to + глагол**: жетон тратить не требуется. Это не запрет: на этой клетке можно потратить жетон, чтобы открыть подсказку.",
+        "image": {
+          "src": "/art/lantern-trail/optional.webp",
+          "alt": "На одной клетке маршрут раздваивается: сохранить жетон или открыть подсказку."
+        }
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "a game piece",
+        "translation": "игровая фишка",
+        "example": "Move your game piece one square.",
+        "image": {
+          "src": "/art/lantern-trail/piece.webp",
+          "alt": "Бирюзовая фишка стоит на одном квадрате, соседний квадрат свободен."
+        }
+      },
+      {
+        "term": "a lantern token",
+        "translation": "жетон фонаря",
+        "example": "Keep one lantern token for the last round.",
+        "image": {
+          "src": "/art/lantern-trail/token.webp",
+          "alt": "Круглый янтарный жетон с фонарём рядом с игровым полем."
+        }
+      },
+      {
+        "term": "a draw pile",
+        "translation": "колода для добора",
+        "example": "Take the top card from the draw pile.",
+        "image": {
+          "src": "/art/lantern-trail/pile.webp",
+          "alt": "Стопка карт лежит рубашкой вверх; верхняя карта чуть выдвинута."
+        }
+      },
+      {
+        "term": "a shortcut",
+        "translation": "короткий путь",
+        "example": "The bridge gives us a shortcut to camp.",
+        "image": {
+          "src": "/art/lantern-trail/shortcut.webp",
+          "alt": "Короткая линия через мост и более длинная тропа ведут в один лагерь."
+        }
+      },
+      {
+        "term": "to skip a turn",
+        "translation": "пропустить ход",
+        "example": "You don’t have to skip a turn if you take the forest path.",
+        "image": {
+          "src": "/art/lantern-trail/skip.webp",
+          "alt": "Очередь из трёх фишек; пунктир переносит ход мимо средней."
+        }
+      },
+      {
+        "term": "a tie-breaker",
+        "translation": "правило для определения победителя при ничьей",
+        "example": "Use the tie-breaker if both teams finish at the same time.",
+        "image": {
+          "src": "/art/lantern-trail/tie.webp",
+          "alt": "Две команды у финиша; карточка правила выделяет запасные жетоны."
+        }
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "Стоп или развилка?",
+        "description": "**mustn’t** закрывает путь, **don’t have to** оставляет два варианта. Спросите себя: могу ли я сделать это и не нарушить правило?"
+      }
+    ],
+    "free": {
+      "prompt": "Объясните новичку три правила другой игры: обязательную подготовку, запрещённый ход и необязательную подсказку. Назовите конкретные действия, а не повторяйте правила Lantern Trail.",
+      "criteria": "Есть три разных смысла. Have to ставится перед обязательным шагом, mustn’t запрещает действие, don’t have to позволяет обойтись без подсказки. После mustn’t нет to.",
+      "example": "You have to choose a colour before you begin. You mustn’t move another player’s piece. You don’t have to look at the clue."
+    }
   }
 }
