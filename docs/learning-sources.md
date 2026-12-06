@@ -70,3 +70,9 @@
 - [Cambridge English Grammar Today: Say or tell?](https://dictionary.cambridge.org/us/grammar/british-grammar/say-and-tell) — различие адресата у **say** и **tell** в пересказе. Устойчивые сочетания вроде **tell the truth** не подпадают под изучаемую модель.
 - [British Council LearnEnglish: Reported speech: statements](https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/reported-speech-statements) — **that** можно опустить, сдвиг времени зависит от того, продолжает ли утверждение быть актуальным.
 - Этикетка, журнал, записка и история компаса вымышлены. Урок не дублирует академическое хеджирование C1: цель здесь — короткий устный пересказ с указанием источника и адресата. Черновик аудиогида сравнивается с образцом локально, без D3 и XP.
+
+### Репетиция группы: к чему ещё привыкаешь (B1, дополнительная глава)
+
+- [British Council LearnEnglish: Different uses of used to](https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2-grammar/different-uses-of-used-to) — прошлые привычки, знакомая практика и процесс привыкания в трёх разных конструкциях.
+- [Cambridge English Grammar Today: Used to](https://dictionary.cambridge.org/grammar/british-grammar/used-to) — значение прошлой привычки, написание **use to** после **did/didn’t** в учебном письме и смысловое отличие **be used to**.
+- Ранее в Past Simple встречался отдельный термин **used to**. Здесь самостоятельная цель: различить три модели и использовать их в репликах группы. Студия, диалоги, визуалы и темпы вымышлены; упражнение на свободный текст сверяется локально, без D3.

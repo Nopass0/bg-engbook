@@ -2042,5 +2042,121 @@
       "criteria": "Назван внешний источник для 1924 года. Said относится к сообщению либо после told указан адресат. Версия о пилоте не представлена как факт.",
       "example": "According to the gallery label, the compass arrived in 1924. Maya told us that the donor was unknown. A note says that it might have belonged to a pilot."
     }
+  },
+  "rehearsal-habits": {
+    "heading": "Три формы на одной репетиции",
+    "paragraphs": [
+      "Завтра у группы маленький концерт. На старых репетициях вы играли без метронома. Теперь с кликом всё хорошо, но вступать после ровно четырёх ударов пока непривычно. К концу урока вы сможете объяснить разницу и предложить группе конкретный способ начать песню вместе.",
+      "Сначала опишите **прежнюю привычку**: [[I used to rehearse without a click.]] Это не разовая репетиция. Если хотите рассказать о вчерашнем единственном прогоне, естественнее сказать [[We rehearsed without a click yesterday.]]",
+      "Дальше скажите, что **сейчас знакомо**: [[I’m used to playing to a click now.]] Утверждение «мне привычно» не означает, что метроном был у вас всегда. Сравните с ошибкой **I used to playing**: здесь смешались формы. Возвращаем либо **used to play** для прошлого, либо **am used to playing** для знакомой практики.",
+      "Наконец, обозначьте, что **ещё осваиваете**: [[I’m getting used to starting after four clicks.]] Предложите конкретный шаг, который не требует обещать идеальный прогон: [[Could we try the intro at eighty-four beats per minute?]] Здесь темп вымышленной репетиции, а не музыкальная норма.",
+      "Отрицание зависит от смысла: [[I didn’t use to follow a click.]] раньше вы так не играли; [[I’m not used to following a click.]] сейчас вам ещё непривычно. В общем разговоре варианты правописания после **did** встречаются, но в нашем тесте и в учебном письме используем **use to**.",
+      "Перенесите приём в новую обстановку: вы раньше ходили пешком, уже привыкли к поездкам на автобусе, но ещё привыкаете к раннему отправлению. Проговорите три предложения. Если все три звучат как «раньше», проверьте, есть ли **be** или **get**."
+    ],
+    "patterns": [
+      {
+        "label": "Раньше, но теперь нет: used to + начальная форма",
+        "example": "I used to rehearse without a click.",
+        "explanation": "Здесь **used to rehearse** называет прошлую привычку, которая изменилась. Перед **used to** нет **am**. Вместо **rehearse** можно поставить глагол состояния: [[I used to be nervous before rehearsals.]]",
+        "image": {
+          "src": "/art/rehearsal-habits/past.webp",
+          "alt": "Репетиция без клика в прошлом; справа новый способ работы с метрономом."
+        }
+      },
+      {
+        "label": "Уже привычно: be used to + существительное / -ing",
+        "example": "I’m used to playing to a click now.",
+        "explanation": "**Am used to** значит «мне привычно», а не «раньше делал». После **to** ставим действие на **-ing** или существительное: [[I’m used to the click.]]",
+        "image": {
+          "src": "/art/rehearsal-habits/familiar.webp",
+          "alt": "Ровная полоса ударов совпадает с метрономом: музыкант уже освоил клик."
+        }
+      },
+      {
+        "label": "Ещё привыкаю: get used to + существительное / -ing",
+        "example": "I’m getting used to starting after four clicks.",
+        "explanation": "Здесь **getting used to** показывает переход. **Get** можно поставить и в прошедшее: [[I got used to the new tempo.]] Тогда привыкание уже произошло. Не говорим **getting used to start** в этой модели.",
+        "image": {
+          "src": "/art/rehearsal-habits/adjust.webp",
+          "alt": "Четыре удара отсчёта, после которых музыкант начинает вступать всё увереннее."
+        }
+      },
+      {
+        "label": "Отрицание и вопрос о прошлом: didn’t / did + use to",
+        "example": "Did you use to rehearse alone? I didn’t use to play to a click.",
+        "explanation": "В учебном письме после **did / didn’t** пишем **use to** без **-d**. А [[I’m not used to this count-in.]] означает, что отсчёт пока непривычен, а не что в прошлом его не было.",
+        "image": {
+          "src": "/art/rehearsal-habits/did.webp",
+          "alt": "Карточка DID забирает отметку прошлого, у USE не остаётся буквы D."
+        }
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "Прошлое, знакомо, осваиваю",
+        "description": "**Used to play**: раньше играл. **Am used to playing**: уже привык. **Am getting used to playing**: ещё привыкаю."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "rehearse",
+        "translation": "репетировать",
+        "example": "We rehearse the chorus before the show.",
+        "image": {
+          "src": "/art/rehearsal-habits/rehearse.webp",
+          "alt": "Два музыканта в студии повторяют отмеченный припев."
+        }
+      },
+      {
+        "term": "play to a click",
+        "translation": "играть под клик метронома",
+        "example": "Let’s play to a click for the first verse.",
+        "image": {
+          "src": "/art/rehearsal-habits/click.webp",
+          "alt": "Ноты совпадают с равномерными вспышками метронома."
+        }
+      },
+      {
+        "term": "count-in",
+        "translation": "предварительный отсчёт перед вступлением",
+        "example": "Give us a four-beat count-in, please.",
+        "image": {
+          "src": "/art/rehearsal-habits/count.webp",
+          "alt": "Четыре отметки идут до первой ноты, а не поверх неё."
+        }
+      },
+      {
+        "term": "rush the beat",
+        "translation": "торопить долю, играть чуть раньше неё",
+        "example": "I tend to rush the beat in the chorus.",
+        "image": {
+          "src": "/art/rehearsal-habits/rush.webp",
+          "alt": "Вступления на гитаре систематически стоят чуть левее ударов метронома."
+        }
+      },
+      {
+        "term": "slow it down",
+        "translation": "снизить темп",
+        "example": "Could we slow it down for the first run?",
+        "image": {
+          "src": "/art/rehearsal-habits/slow.webp",
+          "alt": "Регулятор метронома сменил скорость с 108 до 84 ударов в минуту."
+        }
+      },
+      {
+        "term": "run-through",
+        "translation": "прогон от начала до конца",
+        "example": "Let’s do one full run-through before we stop.",
+        "image": {
+          "src": "/art/rehearsal-habits/run.webp",
+          "alt": "Полоса песни от вступления через куплет и припев до финала."
+        }
+      }
+    ],
+    "free": {
+      "prompt": "Запишите три строки новой группе: как раньше репетировали, к чему уже привыкли сейчас и что ещё осваиваете. Добавьте один конкретный вариант прогона.",
+      "criteria": "Прошлая привычка отделена от уже знакомого и от процесса привыкания. После be/get used to есть существительное либо -ing; предложен понятный следующий шаг.",
+      "example": "I used to rehearse without a click. I’m used to playing to a click now. I’m getting used to starting after four clicks. Could we try the intro at eighty-four beats per minute?"
+    }
   }
 }

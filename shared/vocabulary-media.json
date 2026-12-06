@@ -316,5 +316,47 @@
       "alt": "Компас под стеклом на выставке; рядом закрытая коробка из запасника."
     },
     "example": "The compass is on display in the west gallery."
+  },
+  "rehearse": {
+    "image": {
+      "src": "/art/rehearsal-habits/rehearse.webp",
+      "alt": "Два музыканта в студии повторяют отмеченный припев."
+    },
+    "example": "We rehearse the chorus before the show."
+  },
+  "play to a click": {
+    "image": {
+      "src": "/art/rehearsal-habits/click.webp",
+      "alt": "Ноты совпадают с равномерными вспышками метронома."
+    },
+    "example": "Let’s play to a click for the first verse."
+  },
+  "count-in": {
+    "image": {
+      "src": "/art/rehearsal-habits/count.webp",
+      "alt": "Четыре отметки идут до первой ноты, а не поверх неё."
+    },
+    "example": "Give us a four-beat count-in, please."
+  },
+  "rush the beat": {
+    "image": {
+      "src": "/art/rehearsal-habits/rush.webp",
+      "alt": "Вступления на гитаре систематически стоят чуть левее ударов метронома."
+    },
+    "example": "I tend to rush the beat in the chorus."
+  },
+  "slow it down": {
+    "image": {
+      "src": "/art/rehearsal-habits/slow.webp",
+      "alt": "Регулятор метронома сменил скорость с 108 до 84 ударов в минуту."
+    },
+    "example": "Could we slow it down for the first run?"
+  },
+  "run-through": {
+    "image": {
+      "src": "/art/rehearsal-habits/run.webp",
+      "alt": "Полоса песни от вступления через куплет и припев до финала."
+    },
+    "example": "Let’s do one full run-through before we stop."
   }
 }
