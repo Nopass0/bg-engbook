@@ -34,3 +34,8 @@
 - [Cambridge Grammar Today: conditionals](https://dictionary.cambridge.org/grammar/british-grammar/first-conditional) — настоящее время в условии о вероятном будущем и допустимый вопрос с модальным глаголом в главной части. Тест проверяет этот конкретный шаблон, не все случаи употребления `will` после `if`.
 - [Cambridge Grammar Today: could](https://dictionary.cambridge.org/grammar/british-grammar/could) — `could` для вежливой просьбы, а не только для прошедшего времени.
 - [British Council LearnEnglish: an email to book a hotel](https://learnenglish.britishcouncil.org/free-resources/writing/a1/email-book-hotel) — базовая лексика брони и заселения. Глава тренирует другой навык: изменение времени приезда по телефону. Диалог, отель, номер брони и все примеры оригинальные и вымышленные.
+
+### Посылка пришла повреждённой (B1, дополнительная глава)
+
+- [British Council LearnEnglish: Passives](https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/passives) — пассив меняет фокус сообщения, для прошлого используется `was/were + past participle`.
+- [Cambridge Dictionary: replacement](https://dictionary.cambridge.org/dictionary/english/replacement), [refund](https://dictionary.cambridge.org/dictionary/english/refund) — замена товара и возврат денег различаются. Рассказ, подтверждение заказа, примеры, визуалы и варианты диалога авторские. Условия вымышленного магазина не объясняют правила возврата реальных магазинов.

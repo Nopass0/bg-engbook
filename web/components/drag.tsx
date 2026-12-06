@@ -1,5 +1,5 @@
 "use client";
-import { useRef, useState, type PointerEvent } from "react";
+import { useRef, useState, type MouseEvent, type PointerEvent } from "react";
 import { createPortal } from "react-dom";
 
 type DragItem = { id: number; label: string; x: number; y: number };
@@ -67,12 +67,12 @@ export function useDragGesture(
     onPointerCancel(event: PointerEvent<HTMLButtonElement>) {
       end(event, false);
     },
-    onClick() {
-      if (suppressClick.current) {
-        suppressClick.current = false;
-        return;
-      }
-      onTap();
+    onClick(event: MouseEvent<HTMLButtonElement>) {
+      // A completed drag can remove the source before its pointer click
+      // arrives. Never let that pending suppression swallow keyboard input.
+      const suppressPointerClick = suppressClick.current && event.detail > 0;
+      suppressClick.current = false;
+      if (!suppressPointerClick) onTap();
     },
   });
   return { root, bind, drag, zone };

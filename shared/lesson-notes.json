@@ -1,4 +1,115 @@
 {
+  "damaged-parcel": {
+    "heading": "Как сообщить о проблеме без обвинений",
+    "paragraphs": [
+      "Вы заказали кружку в подарок. Коробку доставили утром: угол смят, на кружке видна трещина. После главы вы сможете назвать заказ, описать то, что увидели, выбрать между заменой и возвратом денег и уточнить, что делать с товаром. Опора: Past Simple и базовые вежливые вопросы с **could**.",
+      "Начните с данных, которые помогут найти отправление: [[My order number is PK204. The parcel arrived this morning.]] **Order number** — номер заказа; он не обязательно совпадает с **tracking number**, номером отслеживания. Все номера и магазин в этой главе вымышлены.",
+      "Чтобы не строить догадки, опишите доставку: [[The parcel arrived damaged.]] Здесь **arrived** уже глагол; **damaged** описывает состояние. В [[The box was crushed in transit.]] подлежащее получает действие, и нужна форма **was + crushed**. Для нескольких коробок используйте **were**: [[The two boxes were crushed.]] Если не видели момент повреждения, лучше сказать [[The box was already crushed when it arrived.]]",
+      "Не путайте **cracked** с **broken into pieces**: кружка может быть целой по форме, но с трещиной. Сообщите наблюдение: [[When I opened the box, I saw a crack in the mug.]] В слове **crack** уже содержится конкретный характер повреждения.",
+      "Теперь назовите именно то, чего хотите. [[I’d like a replacement, please.]] Новый товар, а не деньги. [[Could I get a refund instead?]] Деньги обратно, а не второй товар. Слово **instead** полезно, когда вам предложили один вариант, а вы хотите другой.",
+      "В конце подтвердите следующий шаг: [[Do I need to return the damaged mug? If so, could you email me a return label?]] Правила магазинов различаются: не обещайте, что возврат бесплатный или обязательный. Пока магазин не ответит, не следует подразумевать, что решение согласовано."
+    ],
+    "patterns": [
+      {
+        "label": "Состояние при доставке",
+        "example": "The parcel arrived damaged.",
+        "explanation": "**Damaged** описывает состояние в момент приезда посылки. Подлежащее **the parcel** само прибыло, поэтому не **was arrived**.",
+        "image": {
+          "src": "/art/damaged-parcel/arrival-state.webp",
+          "alt": "На временной оси над моментом доставки показана повреждённая коробка."
+        }
+      },
+      {
+        "label": "Кто сделал? Можно не уточнять",
+        "example": "The box was crushed in transit.",
+        "explanation": "Если важно то, что произошло с коробкой, а не кто её повредил: **was + crushed**. Для нескольких коробок: **were crushed**. Не делайте вывод о виновнике без доказательств.",
+        "image": {
+          "src": "/art/damaged-parcel/past-passive.webp",
+          "alt": "Два блока was и crushed выделены, исполнитель действия не указан."
+        }
+      },
+      {
+        "label": "Вежливо назвать решение",
+        "example": "I’d like a replacement, please.",
+        "explanation": "После **I’d like** можно назвать предмет: **a replacement**. **Could you send me a replacement?** тоже подходит, когда важнее попросить действие.",
+        "image": {
+          "src": "/art/damaged-parcel/request.webp",
+          "alt": "Стрелка от повреждённой кружки ведёт к просьбе прислать целую."
+        }
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "Arrived сам, was crushed над ним",
+        "description": "Когда предмет прибыл, используйте **arrived**. Когда описываете действие над предметом, берите **was/were + причастие**."
+      },
+      {
+        "title": "Замена — предмет, возврат денег — сумма",
+        "description": "**Replacement** приносит другой товар, **refund** возвращает оплату. **Return label** относится к обратной отправке."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "parcel",
+        "translation": "посылка",
+        "example": "The parcel arrived this morning.",
+        "image": {
+          "src": "/art/damaged-parcel/parcel.webp",
+          "alt": "Посылка с почтовой наклейкой стоит на коврике у двери."
+        }
+      },
+      {
+        "term": "cracked",
+        "translation": "треснувший",
+        "example": "The mug was cracked.",
+        "image": {
+          "src": "/art/damaged-parcel/cracked.webp",
+          "alt": "От края кружки идёт трещина, но кружка ещё не развалилась."
+        }
+      },
+      {
+        "term": "order number",
+        "translation": "номер заказа",
+        "example": "My order number is PK204.",
+        "image": {
+          "src": "/art/damaged-parcel/order-number.webp",
+          "alt": "В письме магазина отмечен вымышленный номер заказа PK204."
+        }
+      },
+      {
+        "term": "replacement",
+        "translation": "товар взамен",
+        "example": "I’d like a replacement, please.",
+        "image": {
+          "src": "/art/damaged-parcel/replacement.webp",
+          "alt": "Повреждённую кружку меняют на целую, деньги не возвращают."
+        }
+      },
+      {
+        "term": "refund",
+        "translation": "возврат денег",
+        "example": "Could I get a refund?",
+        "image": {
+          "src": "/art/damaged-parcel/refund.webp",
+          "alt": "Сумма покупки возвращается на платёжную карту."
+        }
+      },
+      {
+        "term": "return label",
+        "translation": "этикетка для обратной отправки",
+        "example": "Could you email me a return label?",
+        "image": {
+          "src": "/art/damaged-parcel/return-label.webp",
+          "alt": "На коробку наклеивают новую этикетку для отправки обратно."
+        }
+      }
+    ],
+    "free": {
+      "prompt": "Напишите 2–4 строки в чат вымышленного магазина: заказ PK204, кружка пришла с трещиной, вы хотите замену и хотите знать, нужно ли возвращать повреждённый товар.",
+      "criteria": "1. Указан вымышленный номер заказа. 2. Есть наблюдаемое повреждение, а не догадка о виновнике. 3. Запрошена замена, не деньги. 4. Есть вопрос о возврате товара. Сравните смысл, а не точное совпадение слов.",
+      "example": "Hello. My order number is PK204. The mug arrived cracked. Could you send me a replacement? Do I need to return the damaged mug?"
+    }
+  },
   "present-simple": {
     "heading": "Когда форма описывает привычку",
     "paragraphs": [
