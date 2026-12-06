@@ -1704,5 +1704,116 @@
       }
     ],
     "free": null
+  },
+  "shift-handover": {
+    "heading": "Передайте смену без абстрактного “всё почти готово”",
+    "paragraphs": [
+      "18:00 в небольшом магазине техники. Вы уходите, Алекс принимает смену. Остатки пересчитаны, но терминал всё ещё не работает. К концу урока вы сможете отдельно назвать готовое, честно обозначить ожидаемый ответ и передать оставшуюся задачу конкретному человеку. Опора: **have/has + past participle**, вопросы с **could**.",
+      "Начните с того, что следующей смене не нужно повторять: [[I’ve already finished the stock count.]] Здесь **already** сообщает о результате к текущему моменту. Если нужно время завершения, используйте отдельную реплику в Past Simple: [[I finished it at five thirty.]] Не добавляйте **at five thirty** внутрь предложения с Present Perfect.",
+      "Разведите два разных результата: [[I’ve logged an issue with the card reader.]] — запись есть; [[Support hasn’t fixed the card reader yet.]] — терминал пока не починен. **Logged** не означает **fixed**, а **open ticket** не означает, что запрос потерян.",
+      "Ожидаемый ответ можно проверить: [[Have they replied yet?]] Нейтрально сообщить: [[They haven’t replied yet.]] Если обещали ответ к пяти, но уже шесть: [[They still haven’t replied.]] Слово **still** подчёркивает задержку; не нужно говорить **still yet** в этой модели.",
+      "Замкните передачу: [[Could you follow up on ticket 18 before seven?]] Если Алекс отвечает [[Yes, I’ll take over.]], вы знаете следующего ответственного. Если он занят, договоритесь об ином человеке или оставьте заявку явно неназначенной. Не говорите [[Alex has taken over.]], пока он не согласился.",
+      "В репликах рабочей смены держите три поля, как в журнале: **готово → ожидаем → ответственный и срок**. В американском разговорном английском с **already** и **yet** встречается Past Simple; в упражнениях тренируем показанную модель Present Perfect, а не объявляем другие варианты ошибкой во всех ситуациях."
+    ],
+    "patterns": [
+      {
+        "label": "Готово раньше контрольного момента",
+        "example": "I’ve already finished the stock count.",
+        "explanation": "**Already** в этой модели стоит между **have/has** и причастием. Сюда записываем только подтверждённое завершение.",
+        "image": {
+          "src": "/art/shift-handover/already.webp",
+          "alt": "Галочка готовой задачи стоит на временной оси левее начала новой смены."
+        }
+      },
+      {
+        "label": "Ещё ждём: нейтрально или с акцентом на задержке",
+        "example": "They haven’t replied yet. They still haven’t replied.",
+        "explanation": "**Yet** в конце реплики: ответа пока нет. **Still** перед **haven’t** подчёркивает, что ожидание затянулось. В вопросе [[Have they replied yet?]] проверяем статус, а не сообщаем его.",
+        "image": {
+          "src": "/art/shift-handover/yet-still.webp",
+          "alt": "Пустой слот ответа показан у текущего времени, рядом отмечен уже прошедший срок."
+        }
+      },
+      {
+        "label": "Назначьте следующее действие",
+        "example": "Could you follow up on ticket 18 before seven?",
+        "explanation": "Назовите действие, номер заявки и срок. Это просьба, а не передача ответственности до ответа. Подтверждение: [[Yes, I’ll take over and call support.]]",
+        "image": {
+          "src": "/art/shift-handover/owner.webp",
+          "alt": "Карточка заявки 18 переходит Алексу; рядом отмечен срок до семи."
+        }
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "Already до, yet у текущей черты, still после ожидания",
+        "description": "**Already** — готово. **Yet** проверяет или отмечает отсутствие результата к этой минуте. **Still** подчёркивает, что ждём дольше, чем рассчитывали."
+      },
+      {
+        "title": "Записали не значит решили",
+        "description": "**Logged** описывает запись. **Fixed** описывает результат. **Take over** называет принятие ответственности."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "shift handover",
+        "translation": "передача смены",
+        "example": "Let’s do the shift handover before I go.",
+        "image": {
+          "src": "/art/shift-handover/handover.webp",
+          "alt": "Двое сотрудников передают друг другу журнал смены возле стойки."
+        }
+      },
+      {
+        "term": "stock count",
+        "translation": "пересчёт остатков",
+        "example": "I’ve already finished the stock count.",
+        "image": {
+          "src": "/art/shift-handover/stock.webp",
+          "alt": "На полке четыре устройства, каждое отмечено в листе пересчёта."
+        }
+      },
+      {
+        "term": "log an issue",
+        "translation": "зарегистрировать проблему",
+        "example": "I’ve logged an issue with the card reader.",
+        "image": {
+          "src": "/art/shift-handover/log.webp",
+          "alt": "Запись о неисправном терминале вносится в журнал."
+        }
+      },
+      {
+        "term": "open ticket",
+        "translation": "незакрытая заявка",
+        "example": "There’s one open ticket for the card reader.",
+        "image": {
+          "src": "/art/shift-handover/ticket.webp",
+          "alt": "На заявке о терминале стоит статус OPEN, не DONE."
+        }
+      },
+      {
+        "term": "take over",
+        "translation": "взять задачу на себя",
+        "example": "Can you take over the ticket at six?",
+        "image": {
+          "src": "/art/shift-handover/takeover.webp",
+          "alt": "Карточка задачи со сроком передаётся сотруднику следующей смены."
+        }
+      },
+      {
+        "term": "follow up on",
+        "translation": "вернуться к вопросу и уточнить статус",
+        "example": "Please follow up on ticket 18 before seven.",
+        "image": {
+          "src": "/art/shift-handover/followup.webp",
+          "alt": "Сотрудник сверяет номер заявки и напоминает о ней по телефону."
+        }
+      }
+    ],
+    "free": {
+      "prompt": "Напишите три строки коллеге: пересчёт готов, ответ по заявке 18 ещё не получен, попросите взять её и связаться с поддержкой до 19:00.",
+      "criteria": "Раздельно названы готовое и открытое. Есть идентификатор, следующий шаг и срок. Просьба не выдаётся за подтверждённое согласие. Сравните смысл, не копируйте текст дословно.",
+      "example": "I’ve already finished the stock count. Support hasn’t replied about ticket 18 yet. Could you take it over and call support before seven?"
+    }
   }
 }

@@ -190,5 +190,47 @@
       "alt": "Посетитель забирает ноутбук: от стойки к выходу."
     },
     "example": "Can I pick it up on Thursday?"
+  },
+  "shift handover": {
+    "image": {
+      "src": "/art/shift-handover/handover.webp",
+      "alt": "Двое сотрудников передают друг другу журнал смены возле стойки."
+    },
+    "example": "Let’s do the shift handover before I go."
+  },
+  "stock count": {
+    "image": {
+      "src": "/art/shift-handover/stock.webp",
+      "alt": "На полке четыре устройства, каждое отмечено в листе пересчёта."
+    },
+    "example": "I’ve already finished the stock count."
+  },
+  "log an issue": {
+    "image": {
+      "src": "/art/shift-handover/log.webp",
+      "alt": "Запись о неисправном терминале вносится в журнал."
+    },
+    "example": "I’ve logged an issue with the card reader."
+  },
+  "open ticket": {
+    "image": {
+      "src": "/art/shift-handover/ticket.webp",
+      "alt": "На заявке о терминале стоит статус OPEN, не DONE."
+    },
+    "example": "There’s one open ticket for the card reader."
+  },
+  "take over": {
+    "image": {
+      "src": "/art/shift-handover/takeover.webp",
+      "alt": "Карточка задачи со сроком передаётся сотруднику следующей смены."
+    },
+    "example": "Can you take over the ticket at six?"
+  },
+  "follow up on": {
+    "image": {
+      "src": "/art/shift-handover/followup.webp",
+      "alt": "Сотрудник сверяет номер заявки и напоминает о ней по телефону."
+    },
+    "example": "Please follow up on ticket 18 before seven."
   }
 }

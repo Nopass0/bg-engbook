@@ -1,4 +1,5 @@
 import { nightBusScenario } from "./night-bus-scenario";
+import { handoverScenario } from "./handover-scenario";
 import { parcelScenario } from "./parcel-scenario";
 import type { Scenario } from "./model";
 import { hotelScenario } from "./hotel-scenario";
@@ -6,6 +7,7 @@ import { repairScenario } from "./repair-scenario";
 
 export const scenarios = {
   "night-bus": nightBusScenario,
+  "shift-handover": handoverScenario,
   "hotel-after-midnight": hotelScenario,
   "laptop-repair-intake": repairScenario,
   "discord-raid": {

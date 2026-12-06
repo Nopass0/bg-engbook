@@ -6,6 +6,7 @@ export function SceneArt({ variant }: { variant: Scenario["visual"] }) {
   if (variant === "parcel") return <img className={styles.art} width="360" height="160" src="/art/damaged-parcel/parcel.webp" alt="Почтовая коробка у входной двери." />;
   if (variant === "repair") return <img className={styles.art} width="360" height="160" src="/art/repair-counter/counter.webp" alt="Ноутбук, зарядка и бланк диагностики на стойке мастерской." />;
   if (variant === "transit") return <img className={styles.art} width="360" height="160" src="/art/night-bus/station.webp" alt="Ночной автобус подъезжает к остановке с двумя посадочными площадками." />;
+  if (variant === "handover") return <img className={styles.art} width="360" height="160" src="/art/shift-handover/handover.webp" alt="Двое сотрудников у стойки передают журнал смены." />;
   const discord = variant === "discord";
   return (
     <svg

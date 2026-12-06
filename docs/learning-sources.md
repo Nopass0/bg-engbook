@@ -51,3 +51,9 @@
 - [British Council LearnEnglish: Present simple](https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/present-simple) — повторяющиеся наблюдения и `doesn't +` начальная форма.
 - [Cambridge English Grammar Today: Conjunctions: time](https://dictionary.cambridge.org/us/grammar/british-grammar/conjunctions-time) — порядок событий и present simple в придаточном времени о будущем. Все ситуации, реплики и упражнения оригинальные.
 - [British Council LearnEnglish: Past simple](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/past-simple) — законченные попытки в прошлом и указатели вроде yesterday.
+
+### Передача смены: готово, в ожидании, кто дальше (B1)
+
+- [British Council: Present perfect with just, yet, still and already](https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/present-perfect-just-yet-still-already): положение наречий и отличие нейтрального ожидания от задержки.
+- [Cambridge English Grammar Today: Already](https://dictionary.cambridge.org/grammar/british-grammar/already): ранний результат; вариант с Past Simple в американском употреблении.
+- Авторская ситуация: передача смены в магазине техники, три разных подтверждения ответственности, вымышленные имена и номер заявки. Нет D3: итоговое сообщение сверяется по открытому образцу локально.
