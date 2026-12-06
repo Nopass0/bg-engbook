@@ -2390,5 +2390,121 @@
       "criteria": "В наблюдении есть видимый эффект и контекст. Цель отделена от результата и не обещает, что проблема уже решена. Следующий тест описан конкретно.",
       "example": "The level names were so small that two testers skipped them. We increased the font size so that players could read the names from the sofa. Let’s ask the same two testers to pick a level again."
     }
+  },
+  "library-renewal": {
+    "heading": "Точка для действия, полоса для состояния",
+    "paragraphs": [
+      "На стойке вы держите путеводитель. На старой квитанции пятница, а глава нужна на выходных. Перед просьбой продлить срок выясните, зарезервирован ли сам экземпляр. В учебной библиотеке действуют вымышленные правила: в реальной лучше сверить квитанцию.",
+      "Сравните [[Return it by Friday.]] и [[You can keep it until Friday.]] Первое говорит, когда выполнить действие **return**; второе, долго ли можно продолжать **keep**. Возврат в среду удовлетворяет дедлайну **by Friday**. Не говорите **return it until Friday** в смысле «не позже пятницы».",
+      "Если дата в сообщении одна, **on Friday** обозначает конкретный день, а **by Friday** допускает более раннее выполнение. [[The book is due back on Friday.]] Важен конкретный час? Спросите [[Is that by six on Friday, or by the end of the day?]] Не считайте полночь автоматически.",
+      "[[Can I keep it for another week?]] спрашивает о длительности. [[Can I keep it until next Tuesday?]] называет конечную дату. После ответа проговорите новую дату, чтобы не перепутать неделю после сегодняшнего дня и неделю после старого срока.",
+      "В отрицании [[I won’t return it until Friday.]] сама сдача произойдёт не раньше пятницы. Это не просьба разрешить сдать «не позже пятницы». Для срока скажите [[I’ll return it by Friday.]]",
+      "Перенос: в мастерской [[You can use the bench until five.]] описывает доступ; [[Send the photo by five.]] ставит срок отправки. Можно закончить раньше в обоих случаях, но вопрос у собеседника разный."
+    ],
+    "patterns": [
+      {
+        "label": "By: крайний срок одного действия",
+        "example": "Return it by Friday.",
+        "explanation": "Пятница является границей; книгу можно сдать раньше. **By** здесь отвечает «не позже когда?». Если библиотека закрывается в шесть, уточните конкретное время.",
+        "image": {
+          "src": "/art/library-renewal/by.webp",
+          "alt": "Три возможные отметки возврата до или на границе Friday."
+        }
+      },
+      {
+        "label": "Until: как долго сохраняется право или состояние",
+        "example": "You can keep it until Friday.",
+        "explanation": "Книгу разрешено держать до указанной границы. **Until** показывает продолжающееся состояние. Сравните **return by** и **keep until**.",
+        "image": {
+          "src": "/art/library-renewal/until.webp",
+          "alt": "Полоса хранения тянется непрерывно до Friday."
+        }
+      },
+      {
+        "label": "For: длительность, без конечной даты",
+        "example": "You can borrow it for two weeks.",
+        "explanation": "Известна длина периода, но для календарной даты нужен день начала. Не путайте **two weeks** с Friday.",
+        "image": {
+          "src": "/art/library-renewal/duration.webp",
+          "alt": "Две равные полосы WEEK 1 и WEEK 2 без даты возврата."
+        }
+      },
+      {
+        "label": "Due on: в какой день указан срок",
+        "example": "The book is due on Friday.",
+        "explanation": "**Due on Friday** сообщает день на квитанции. **Return it by Friday** даёт инструкцию соблюсти этот срок. Можно сказать **due back on Friday**.",
+        "image": {
+          "src": "/art/library-renewal/due.webp",
+          "alt": "Карточка выдачи с датой Friday и отметкой DUE."
+        }
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "Точка, полоса, длина",
+        "description": "**By** — крайняя точка для действия. **Until** — полоса до границы. **For** — длина полосы, даже если даты не названы."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "renew a loan",
+        "translation": "продлить срок выдачи",
+        "example": "Could I renew this loan for another week?",
+        "image": {
+          "src": "/art/library-renewal/renew.webp",
+          "alt": "Квитанция со старым и новым сроком."
+        }
+      },
+      {
+        "term": "place a hold",
+        "translation": "забронировать экземпляр",
+        "example": "Can I place a hold on this book?",
+        "image": {
+          "src": "/art/library-renewal/hold.webp",
+          "alt": "Читатель записан в очередь на занятый экземпляр."
+        }
+      },
+      {
+        "term": "return slot",
+        "translation": "щель или окно для возврата книг",
+        "example": "Is the return slot open after six?",
+        "image": {
+          "src": "/art/library-renewal/slot.webp",
+          "alt": "Книга опускается в наружный возвратный ящик."
+        }
+      },
+      {
+        "term": "overdue",
+        "translation": "с просроченным сроком возврата",
+        "example": "My book is one day overdue.",
+        "image": {
+          "src": "/art/library-renewal/overdue.webp",
+          "alt": "Текущий день отмечен после красной границы срока."
+        }
+      },
+      {
+        "term": "loan period",
+        "translation": "срок выдачи",
+        "example": "The usual loan period is two weeks.",
+        "image": {
+          "src": "/art/library-renewal/loan.webp",
+          "alt": "Двухнедельная полоска на читательской карточке."
+        }
+      },
+      {
+        "term": "reference copy",
+        "translation": "экземпляр для работы только на месте",
+        "example": "Is there a reference copy I can use here?",
+        "image": {
+          "src": "/art/library-renewal/reference.webp",
+          "alt": "Книга раскрыта на столе читального зала и не уходит в сумку."
+        }
+      }
+    ],
+    "free": {
+      "prompt": "Напишите библиотекарю три короткие строки: вам нужна книга до вторника, спросите о продлении на неделю и назовите крайний срок возврата по новому ответу (вторник, 18:00).",
+      "criteria": "Есть until для хранения, for для длительности и by для сдачи. Из текста понятно, что вторник, 18:00 — подтверждение дедлайна, а не предположение.",
+      "example": "I need to keep the guide until Tuesday. Could I renew the loan for another week? Thanks. I’ll bring it back by six on Tuesday."
+    }
   }
 }

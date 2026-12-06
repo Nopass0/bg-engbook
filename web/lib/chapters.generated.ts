@@ -300,6 +300,16 @@ export const chapters:ChapterNode[]=[
           "order": 12
         },
         "id": "communication/playtest-feedback"
+      },
+      {
+        "meta": {
+          "title": "В библиотеке: продлить книгу и не пропустить срок",
+          "icon": "BookOpen",
+          "tag": "A2",
+          "lesson": "library-renewal",
+          "order": 13
+        },
+        "id": "communication/library-renewal"
       }
     ]
   }
@@ -312,6 +322,7 @@ export const pages:Record<string,ComponentType<{id:string}>>={"basics/first-step
 "communication/damaged-parcel": dynamic(() => import("../chapters/communication/damaged-parcel")),
 "communication/discord-chat": dynamic(() => import("../chapters/communication/discord-chat")),
 "communication/hotel-late-arrival": dynamic(() => import("../chapters/communication/hotel-late-arrival")),
+"communication/library-renewal": dynamic(() => import("../chapters/communication/library-renewal")),
 "communication/linking-ideas": dynamic(() => import("../chapters/communication/linking-ideas")),
 "communication/museum-source-check": dynamic(() => import("../chapters/communication/museum-source-check")),
 "communication/observatory-night": dynamic(() => import("../chapters/communication/observatory-night")),

@@ -1734,5 +1734,73 @@
         ]
       }
     ]
+  },
+  "library-renewal": {
+    "title": "В библиотеке: продлить книгу и не пропустить срок",
+    "rule": "By указывает крайний срок действия; until показывает, до какого момента длится состояние; for называет длительность.",
+    "formula": "return by + deadline · keep until + endpoint · borrow for + duration",
+    "example": "Return it by Friday.",
+    "example2": "You can keep it until Friday.",
+    "negative": "I won’t return it until Friday.",
+    "question": "Could I renew the loan for another week?",
+    "term": "renew a loan",
+    "translation": "продлить срок выдачи",
+    "memory": "Действие до точки → by; состояние до границы → until; длина периода → for.",
+    "contrast": "[[Return it by Friday.]] — не позже пятницы. [[Keep it until Friday.]] — держите до пятницы. [[Borrow it for two weeks.]] — две недели без названной даты.",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "Можно вернуть сегодня, но не позже пятницы. Как звучит инструкция?",
+        "answer": "Return it by Friday.",
+        "options": [
+          "You can keep it until Friday.",
+          "Return it by Friday.",
+          "Return it on Friday, not earlier."
+        ]
+      },
+      {
+        "kind": "text",
+        "prompt": "Вставьте предлог: May I borrow it ___ two weeks? Нужна длительность.",
+        "answer": "for"
+      },
+      {
+        "kind": "order",
+        "prompt": "Соберите реплику: «Книгу можно оставить у себя до пятницы».",
+        "answer": "You can keep it until Friday.",
+        "options": [
+          "Friday.",
+          "keep",
+          "until",
+          "You can",
+          "it"
+        ]
+      },
+      {
+        "kind": "match",
+        "prompt": "Сопоставьте высказывание с тем, что оно сообщает.",
+        "answer": "Return it by Friday.|You can keep it until Friday.|You can borrow it for two weeks.",
+        "options": [
+          "You can borrow it for two weeks.",
+          "Return it by Friday.",
+          "You can keep it until Friday."
+        ],
+        "targets": [
+          "Крайний срок возврата",
+          "До какого момента можно держать книгу",
+          "На какой период выдают"
+        ]
+      },
+      {
+        "kind": "choice",
+        "prompt": "В новом контексте фотографию можно отправить сейчас или завтра до 12:00. Что сказать?",
+        "answer": "Please send the photo by noon tomorrow.",
+        "options": [
+          "Please send the photo until noon tomorrow.",
+          "Please keep the photo for noon tomorrow.",
+          "Please send the photo by noon tomorrow."
+        ]
+      }
+    ]
   }
 }
