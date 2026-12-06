@@ -380,6 +380,16 @@ export const chapters:ChapterNode[]=[
           "order": 20
         },
         "id": "communication/ceramics-class"
+      },
+      {
+        "meta": {
+          "title": "В библиотеке инструментов: borrow, lend и return",
+          "icon": "BookOpen",
+          "tag": "A2+",
+          "lesson": "tool-library",
+          "order": 21
+        },
+        "id": "communication/tool-library"
       }
     ]
   }
@@ -408,6 +418,7 @@ export const pages:Record<string,ComponentType<{id:string}>>={"basics/first-step
 "communication/repair-counter": dynamic(() => import("../chapters/communication/repair-counter")),
 "communication/shift-handover": dynamic(() => import("../chapters/communication/shift-handover")),
 "communication/studio-lost-property": dynamic(() => import("../chapters/communication/studio-lost-property")),
+"communication/tool-library": dynamic(() => import("../chapters/communication/tool-library")),
 "grammar/future-continuous": dynamic(() => import("../chapters/grammar/future-continuous")),
 "grammar/future-perfect-continuous": dynamic(() => import("../chapters/grammar/future-perfect-continuous")),
 "grammar/future-perfect": dynamic(() => import("../chapters/grammar/future-perfect")),

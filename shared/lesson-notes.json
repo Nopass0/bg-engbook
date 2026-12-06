@@ -3315,5 +3315,120 @@
       "criteria": "Первое предложение с needn’t have и V3 (brought); второе с didn’t need to + bring и явным уточнением but … anyway.",
       "example": "I needn’t have brought a trimming tool. I didn’t need to bring an apron, but I brought one anyway."
     }
+  },
+  "tool-library": {
+    "heading": "Кто берёт, кто даёт и куда вернуть?",
+    "paragraphs": [
+      "У соседей есть прокат инструментов: человек записывает имя, берёт инструмент на время и возвращает его в согласованное место. Сегодня нужна ручная дрель, а стойка закрывается в шесть.",
+      "[[Can I borrow a hand drill from the tool library?]] Слово **borrow** выбирает тот, кто берёт. Если говорите о волонтёре, который выдаёт то же самое, переключите перспективу: [[The volunteer can lend me a drill.]] Направление передачи не поменялось: поменялось подлежащее.",
+      "Типичная ошибка: **Can you borrow me a drill?** Для просьбы выдать свою дрель говорите [[Could you lend me a drill?]] Вопрос [[Could you borrow a drill for me?]] значит другое: попросите собеседника самому взять дрель у кого-то ещё для вас.",
+      "[[Could you lend the drill to my neighbour?]] **To** показывает получателя; **from** указывает источник в [[My neighbour can borrow the drill from the library.]] Не ставьте оба предлога в одну и ту же роль.",
+      "[[I’ll return the drill to the desk by six.]] **By six** устанавливает крайний срок. Если стойка не работает в нужное время, спросите, можно ли пользоваться инструментом на месте или взять позже. Не обещайте срок, который не сможете выдержать."
+    ],
+    "patterns": [
+      {
+        "label": "Я беру",
+        "example": "Can I borrow a hand drill from the tool library?",
+        "explanation": "**borrow + вещь + from + источник**: подлежащее берёт. Вопрос **Can I…?** просит разрешение, а не описывает полученный инструмент.",
+        "image": {
+          "src": "/art/tool-library/take.webp",
+          "alt": "Дрель движется от стойки к посетителю, чья сторона выделена."
+        }
+      },
+      {
+        "label": "Ты даёшь",
+        "example": "Could you lend me a hand drill, please?",
+        "explanation": "**lend + кому + что**: подлежащее даёт. **Could you…?** просит собеседника сделать действие; **me** — получатель, а не владелец.",
+        "image": {
+          "src": "/art/tool-library/give.webp",
+          "alt": "Волонтёр передаёт посетителю дрель; выделена сторона волонтёра."
+        }
+      },
+      {
+        "label": "Уточняю получателя",
+        "example": "We can lend the drill to your neighbour.",
+        "explanation": "**lend + что + to + кому**: сначала вещь, после **to** — получатель. В [[Could you lend me a drill?]] **to** перед **me** не нужно.",
+        "image": {
+          "src": "/art/tool-library/recipient.webp",
+          "alt": "Карточка сначала указывает на дрель, затем стрелкой на соседку."
+        }
+      },
+      {
+        "label": "Я возвращаю",
+        "example": "I’ll return the drill to the desk by six.",
+        "explanation": "**return + вещь + to + место или человек**: вещь идёт обратно. **By six** означает не позже шести, а не ровно в шесть.",
+        "image": {
+          "src": "/art/tool-library/deadline.webp",
+          "alt": "Дрель возвращается к стойке; на часах выделен крайний срок шесть."
+        }
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "Одна стрелка, два взгляда",
+        "description": "Вещь движется от того, кто lends, к тому, кто borrows. Для return стрелка разворачивается."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "a tool library",
+        "translation": "библиотека проката инструментов",
+        "example": "The tool library opens at four.",
+        "image": {
+          "src": "/art/tool-library/library.webp",
+          "alt": "За стойкой проката на полках инструменты с бирками."
+        }
+      },
+      {
+        "term": "a hand drill",
+        "translation": "ручная дрель",
+        "example": "Is that hand drill available today?",
+        "image": {
+          "src": "/art/tool-library/drill.webp",
+          "alt": "Ручная дрель с патроном и рукояткой лежит на верстаке."
+        }
+      },
+      {
+        "term": "a drill bit",
+        "translation": "сверло",
+        "example": "This drill bit is for wood.",
+        "image": {
+          "src": "/art/tool-library/bit.webp",
+          "alt": "Металлическое сверло с винтовыми канавками рядом с доской."
+        }
+      },
+      {
+        "term": "a toolbox",
+        "translation": "ящик для инструментов",
+        "example": "Please put the bits back in the toolbox.",
+        "image": {
+          "src": "/art/tool-library/box.webp",
+          "alt": "Открытый инструментальный ящик с отделениями."
+        }
+      },
+      {
+        "term": "a sign-out sheet",
+        "translation": "лист учёта выдачи",
+        "example": "Write the return time on the sign-out sheet.",
+        "image": {
+          "src": "/art/tool-library/sheet.webp",
+          "alt": "Лист выдачи с колонками предмет, имя и время возврата."
+        }
+      },
+      {
+        "term": "the return desk",
+        "translation": "стойка возврата",
+        "example": "The return desk closes at six.",
+        "image": {
+          "src": "/art/tool-library/desk.webp",
+          "alt": "Дрель и бирка лежат на стойке возврата у часов."
+        }
+      }
+    ],
+    "free": {
+      "prompt": "Попросите дрель у волонтёра, используя lend. Затем подтвердите, что вернёте её на стойку не позже шести.",
+      "criteria": "В первой фразе you — тот, кто даёт; вторая называет вещь, место возврата и крайний срок by six. Можно использовать lend me a drill или lend a drill to me.",
+      "example": "Could you lend me a drill, please? I’ll return it to the desk by six."
+    }
   }
 }

@@ -17,6 +17,7 @@ export function SceneArt({ variant }: { variant: Scenario["visual"] }) {
   if (variant === "kitchen") return <img className={styles.art} width="360" height="160" src="/art/community-kitchen/counter.webp" alt="Миски и запасные стаканчики на стойке волонтёрской кухни." />;
   if (variant === "photo") return <img className={styles.art} width="360" height="160" src="/art/photo-walk/overlook.webp" alt="Точка съёмки у воды и длинный путь к мосту." />;
   if (variant === "film") return <img className={styles.art} width="360" height="160" src="/art/film-night/lobby.webp" alt="Две афиши у кассы небольшого кинотеатра." />;
+  if (variant === "tools") return <img className={styles.art} width="360" height="160" src="/art/tool-library/cover.webp" alt="Стойка выдачи и полки библиотеки инструментов." />;
   if (variant === "ceramics") return <img className={styles.art} width="360" height="160" src="/art/ceramics-class/cover.webp" alt="Фартук, гончарный круг и горшки на стеллаже." />;
   if (variant === "mural") return <img className={styles.art} width="360" height="160" src="/art/mural-planning/cover.webp" alt="Эскиз птицы и образцы краски у кирпичной стены." />;
   if (variant === "print") return <img className={styles.art} width="360" height="160" src="/art/print-desk/desk.webp" alt="Рядом с экраном предпросмотра стоит библиотечный принтер." />;

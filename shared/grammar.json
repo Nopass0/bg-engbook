@@ -2281,5 +2281,73 @@
         ]
       }
     ]
+  },
+  "tool-library": {
+    "title": "В библиотеке инструментов: borrow, lend и return",
+    "rule": "С подлежащим, которое берёт вещь на время, употребляйте borrow; с тем, кто даёт, употребляйте lend. Return возвращает вещь обратно. From вводит источник, to — получателя или место возврата.",
+    "formula": "borrow something from someone · lend someone something / lend something to someone · return something to the desk",
+    "example": "Can I borrow a hand drill from the tool library?",
+    "example2": "Could you lend me a hand drill, please?",
+    "negative": "We can’t lend out the cordless drill today.",
+    "question": "Can I return it to the desk by six?",
+    "term": "a tool library",
+    "translation": "библиотека проката инструментов",
+    "memory": "Назовите действующее лицо: берущий uses borrow, дающий uses lend. Для обратного пути — return.",
+    "contrast": "[[I’ll borrow the drill from Ava.]] Беру я. [[Ava will lend me the drill.]] Даёт Эйва. В обоих случаях дрель движется от Эйвы ко мне.",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "Вы хотите взять дрель у проката. Какая просьба смотрит с вашей стороны?",
+        "answer": "Can I borrow a hand drill from the tool library?",
+        "options": [
+          "Could I lend you a hand drill?",
+          "Can I borrow a hand drill from the tool library?",
+          "Can you return my hand drill?"
+        ]
+      },
+      {
+        "kind": "text",
+        "prompt": "Дополните предлогом: I borrowed the drill ___ Ava.",
+        "answer": "from"
+      },
+      {
+        "kind": "order",
+        "prompt": "Соберите обещание вернуть дрель на стойку не позже шести.",
+        "answer": "I’ll return the drill to the desk by six.",
+        "options": [
+          "by six.",
+          "the drill",
+          "I’ll return",
+          "the desk",
+          "to"
+        ]
+      },
+      {
+        "kind": "match",
+        "prompt": "Сопоставьте реплику с её задачей.",
+        "answer": "I can borrow a drill from Ava.|I can lend Ava a drill.|I’ll return the drill to the desk.",
+        "options": [
+          "I’ll return the drill to the desk.",
+          "I can lend Ava a drill.",
+          "I can borrow a drill from Ava."
+        ],
+        "targets": [
+          "Я получаю дрель от Эйвы",
+          "Я даю дрель Эйве",
+          "Я везу дрель обратно на стойку"
+        ]
+      },
+      {
+        "kind": "choice",
+        "prompt": "Эйва не владелица. Попросите её взять дрель у кого-то ещё для вас.",
+        "answer": "Could you borrow a drill for me?",
+        "options": [
+          "Could you lend me your drill?",
+          "Could you borrow a drill for me?",
+          "Could I lend a drill to you?"
+        ]
+      }
+    ]
   }
 }

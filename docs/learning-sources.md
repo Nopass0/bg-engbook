@@ -140,3 +140,9 @@
 - [Cambridge English Grammar Today, Need](https://dictionary.cambridge.org/grammar/british-grammar/need): противопоставление `needn’t have + V3` и `didn’t need to + глагол`; не считаем отсутствие необходимости запретом.
 - [British Council, Suggestions and obligations](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/suggestions-obligations): отдельные формы для настоящего и прошедшего. В уроке контекст `so…` / `but … anyway` явно задаёт факт прошлого действия.
 - Сопоставление смыслов, выбор, третья форма, перестановка и открытая самопроверка без начисления XP.
+
+## В библиотеке инструментов: borrow, lend и return (A2+)
+
+- [Cambridge English Grammar Today: lend and borrow](https://dictionary.cambridge.org/us/grammar/british-grammar/word-choice-lend-and-borrow) для направления передачи, получателя после `to` и источника после `from`.
+- [British Council: Permission](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/permission) и [Requests, offers and invitations](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/requests-offers-invitations) для различия между просьбой о разрешении и просьбой к собеседнику.
+- Опора: простое настоящее, базовый вопрос с `can`, предлоги `to/from`. Результат: ученик просит выдать инструмент, не путая роли, и вслух подтверждает место и крайний срок возврата. Сюжет и задания авторские; обязательный маршрут не меняется.
