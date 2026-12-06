@@ -274,5 +274,47 @@
       "alt": "Время в календаре и в сообщении совпадает: четверг, 15:30."
     },
     "example": "Could you confirm the time, please?"
+  },
+  "gallery label": {
+    "image": {
+      "src": "/art/museum-source-check/label.webp",
+      "alt": "Табличка с годом 1924 рядом с витриной и пустой строкой владельца."
+    },
+    "example": "The gallery label gives the year, not the owner."
+  },
+  "donor": {
+    "image": {
+      "src": "/art/museum-source-check/donor.webp",
+      "alt": "Из рук дарителя коробка переходит сотруднику музея."
+    },
+    "example": "The donor left no name in the register."
+  },
+  "register": {
+    "image": {
+      "src": "/art/museum-source-check/register.webp",
+      "alt": "Разворот журнала учёта: номер предмета, год поступления и пустое поле дарителя."
+    },
+    "example": "The register lists the date of arrival."
+  },
+  "belong to": {
+    "image": {
+      "src": "/art/museum-source-check/belong.webp",
+      "alt": "Стрелка связывает компас и предполагаемого владельца, а не сотрудника музея."
+    },
+    "example": "The compass might have belonged to a pilot."
+  },
+  "unconfirmed": {
+    "image": {
+      "src": "/art/museum-source-check/unconfirmed.webp",
+      "alt": "Карточка с версией помещена отдельно от документов, подтверждающих год."
+    },
+    "example": "The story is still unconfirmed."
+  },
+  "on display": {
+    "image": {
+      "src": "/art/museum-source-check/display.webp",
+      "alt": "Компас под стеклом на выставке; рядом закрытая коробка из запасника."
+    },
+    "example": "The compass is on display in the west gallery."
   }
 }

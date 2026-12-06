@@ -1460,5 +1460,73 @@
         ]
       }
     ]
+  },
+  "museum-source-check": {
+    "title": "Музей: как пересказать историю и не выдать догадку за факт",
+    "rule": "В аудиогиде отделите написанное на этикетке от пересказа разговора. Если источник даёт лишь версию, не превращайте её в факт.",
+    "formula": "according to + source; said (that) + clause; told + person + (that) + clause",
+    "example": "According to the gallery label, the compass arrived in 1924.",
+    "example2": "Maya told us that the donor was unknown.",
+    "negative": "We don’t know who the donor was.",
+    "question": "Did Maya tell you who the donor was?",
+    "term": "gallery label",
+    "translation": "музейная этикетка",
+    "memory": "Этикетка → год. Мая → статус дарителя. Записка → версия.",
+    "contrast": "[[Maya said that the donor was unknown.]] — содержание. [[Maya told us that the donor was unknown.]] — содержание и адресат. [[It might have belonged to a pilot.]] — версия.",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "Этикетка указывает только год поступления. Как передать её содержание?",
+        "answer": "According to the gallery label, the compass arrived in 1924.",
+        "options": [
+          "I think the compass was made in 1924.",
+          "According to the gallery label, the compass arrived in 1924.",
+          "The gallery label proves that it belonged to a pilot."
+        ]
+      },
+      {
+        "kind": "text",
+        "prompt": "Вставьте одно слово: Maya ___ us that the donor was unknown.",
+        "answer": "told"
+      },
+      {
+        "kind": "order",
+        "prompt": "Соберите пересказ без адресата.",
+        "answer": "Maya said that the donor was unknown.",
+        "options": [
+          "the donor",
+          "Maya",
+          "was unknown.",
+          "said",
+          "that"
+        ]
+      },
+      {
+        "kind": "match",
+        "prompt": "Сопоставьте фразу и её роль.",
+        "answer": "According to the gallery label, the compass arrived in 1924.|Maya told us that the donor was unknown.|It might have belonged to a pilot.",
+        "options": [
+          "It might have belonged to a pilot.",
+          "According to the gallery label, the compass arrived in 1924.",
+          "Maya told us that the donor was unknown."
+        ],
+        "targets": [
+          "Год из внешнего источника",
+          "Пересказ с названным адресатом",
+          "Предположение о прошлом"
+        ]
+      },
+      {
+        "kind": "choice",
+        "prompt": "Та же задача с другими данными: о владельце печатной машинки есть только предположение. Что сказать в аудиогиде?",
+        "answer": "It might have belonged to a journalist.",
+        "options": [
+          "It definitely belonged to a journalist.",
+          "It might have belonged to a journalist.",
+          "The label proves it belonged to a journalist."
+        ]
+      }
+    ]
   }
 }

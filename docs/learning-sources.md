@@ -63,3 +63,10 @@
 - [Cambridge Dictionary: appointment](https://dictionary.cambridge.org/dictionary/english/appointment) и [reschedule](https://dictionary.cambridge.org/dictionary/english/reschedule): отличие записи на определённое время от её переноса.
 - [Cambridge English Grammar Today: Could](https://dictionary.cambridge.org/grammar/british-grammar/could): вежливая просьба с базовой формой глагола; [At, on and in (time)](https://dictionary.cambridge.org/grammar/british-grammar/at-on-and-in-time): выбор предлога для дня и времени.
 - [British Council LearnEnglish: Talking about the future](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/talking-about-future): настоящее длительное для будущей договорённости. Реплики, упражнения и схема записи авторские; это урок английского, а не руководство по реальным медицинским услугам.
+
+### Музей: как пересказать историю и не выдать догадку за факт (B1, дополнительная глава)
+
+- [Cambridge English Grammar Today: According to](https://dictionary.cambridge.org/grammar/british-grammar/according) — указываем внешний источник, не вводим таким способом собственное мнение.
+- [Cambridge English Grammar Today: Say or tell?](https://dictionary.cambridge.org/us/grammar/british-grammar/say-and-tell) — различие адресата у **say** и **tell** в пересказе. Устойчивые сочетания вроде **tell the truth** не подпадают под изучаемую модель.
+- [British Council LearnEnglish: Reported speech: statements](https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/reported-speech-statements) — **that** можно опустить, сдвиг времени зависит от того, продолжает ли утверждение быть актуальным.
+- Этикетка, журнал, записка и история компаса вымышлены. Урок не дублирует академическое хеджирование C1: цель здесь — короткий устный пересказ с указанием источника и адресата. Черновик аудиогида сравнивается с образцом локально, без D3 и XP.

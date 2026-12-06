@@ -1926,5 +1926,121 @@
       "criteria": "Раздельно названы готовое и открытое. Есть идентификатор, следующий шаг и срок. Просьба не выдаётся за подтверждённое согласие. Сравните смысл, не копируйте текст дословно.",
       "example": "I’ve already finished the stock count. Support hasn’t replied about ticket 18 yet. Could you take it over and call support before seven?"
     }
+  },
+  "museum-source-check": {
+    "heading": "Что сказано, кто сказал и что мы знаем сами",
+    "paragraphs": [
+      "Вы записываете минутный аудиогид о старом компасе. Этикетка сообщает, что он поступил в музей в 1924 году. Сотрудница Мая рассказала вашей группе: имя дарителя неизвестно. В записке карандашом есть версия о пилоте. К концу урока вы сможете точно пересказать все три фрагмента, не приписав музею лишнего.",
+      "**Сначала дайте опору.** [[According to the gallery label, the compass arrived in 1924.]] Этикетка говорит о поступлении, не об изготовлении. [[I think it belonged to a pilot.]] — уже ваше мнение, а не сообщение из этикетки. В этих двух репликах говорящий опирается на разные вещи.",
+      "**Содержание без адресата.** [[Maya said that the donor was unknown.]] Ошибка: **said us that**. Если адресат всё же важен, в нашей сцене естественно [[Maya told us that the donor was unknown.]] Ошибка: **told to us that**. В нейтральной речи также возможна конструкция **said to us**.",
+      "**Не путайте время речи и статус факта.** В записи о состоявшемся разговоре [[Maya said that the donor was unknown.]] передаёт прошлое высказывание. Если вы только что уточнили, что имя до сих пор неизвестно, можно сказать [[Maya said that the donor is still unknown.]] Не меняйте время механически и не добавляйте **still**, если не знаете текущий статус.",
+      "**Версию не повышаем до факта.** [[The note says that the compass might have belonged to a pilot.]] Сохраняем и источник, и **might have**. Не добавляем **definitely**, даже если версия хорошо звучит в аудиогиде.",
+      "**Перенесите приём:** на экскурсии в библиотеке карточка даёт год поступления книги, а волонтёр лишь предполагает прежнего владельца. Произнесите две фразы: сначала год с источником, затем версию о владельце. Не меняйте роль источника местами."
+    ],
+    "patterns": [
+      {
+        "label": "Назовите источник: according to + источник",
+        "example": "According to the gallery label, the compass arrived in 1924.",
+        "explanation": "После **according to** назовите внешний источник: этикетку, документ или человека. Не начинайте этим собственное мнение: [[I think it belonged to a pilot.]]",
+        "image": {
+          "src": "/art/museum-source-check/according.webp",
+          "alt": "Стрелка от музейной этикетки ведёт к утверждению про 1924 год."
+        }
+      },
+      {
+        "label": "Перескажите сообщение: said (that)",
+        "example": "Maya said that the donor was unknown.",
+        "explanation": "После **said** поставьте содержание сообщения. **That** обычно можно опустить; в этой модели мы его оставляем, чтобы было видно начало сообщения. Если называете адресата с **say**, нужно **to**.",
+        "image": {
+          "src": "/art/museum-source-check/said.webp",
+          "alt": "Облачко Маи ведёт прямо к пересказу; адресата между ними нет."
+        }
+      },
+      {
+        "label": "Назовите адресата: told + человек",
+        "example": "Maya told us that the donor was unknown.",
+        "explanation": "В таком пересказе после **told** поставьте адресата без **to**: **us**, **me**, **the visitors**. Не переносите это правило на устойчивые выражения вроде **tell the truth**.",
+        "image": {
+          "src": "/art/museum-source-check/told.webp",
+          "alt": "Сообщение от Маи проходит через группу посетителей, прежде чем появляется в пересказе."
+        }
+      },
+      {
+        "label": "Отделите версию от того, что подтверждено: might have + причастие",
+        "example": "It might have belonged to a pilot.",
+        "explanation": "**Might have belonged** здесь означает возможное прошлое. Это версия о владельце, а не подтверждение. Не заменяйте её на [[It belonged to a pilot.]]",
+        "image": {
+          "src": "/art/museum-source-check/might.webp",
+          "alt": "На карточке владельца силуэт пилота показан пунктиром и со знаком вопроса."
+        }
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "Источник → сообщение → уверенность",
+        "description": "Назовите **чей** это голос, перескажите **что** он сказал и только потом покажите, **насколько** опора надёжна."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "gallery label",
+        "translation": "музейная этикетка",
+        "example": "The gallery label gives the year, not the owner.",
+        "image": {
+          "src": "/art/museum-source-check/label.webp",
+          "alt": "Табличка с годом 1924 рядом с витриной и пустой строкой владельца."
+        }
+      },
+      {
+        "term": "donor",
+        "translation": "даритель",
+        "example": "The donor left no name in the register.",
+        "image": {
+          "src": "/art/museum-source-check/donor.webp",
+          "alt": "Из рук дарителя коробка переходит сотруднику музея."
+        }
+      },
+      {
+        "term": "register",
+        "translation": "журнал учёта",
+        "example": "The register lists the date of arrival.",
+        "image": {
+          "src": "/art/museum-source-check/register.webp",
+          "alt": "Разворот журнала учёта: номер предмета, год поступления и пустое поле дарителя."
+        }
+      },
+      {
+        "term": "belong to",
+        "translation": "принадлежать кому-либо",
+        "example": "The compass might have belonged to a pilot.",
+        "image": {
+          "src": "/art/museum-source-check/belong.webp",
+          "alt": "Стрелка связывает компас и предполагаемого владельца, а не сотрудника музея."
+        }
+      },
+      {
+        "term": "unconfirmed",
+        "translation": "неподтверждённый",
+        "example": "The story is still unconfirmed.",
+        "image": {
+          "src": "/art/museum-source-check/unconfirmed.webp",
+          "alt": "Карточка с версией помещена отдельно от документов, подтверждающих год."
+        }
+      },
+      {
+        "term": "on display",
+        "translation": "выставлен на обозрение",
+        "example": "The compass is on display in the west gallery.",
+        "image": {
+          "src": "/art/museum-source-check/display.webp",
+          "alt": "Компас под стеклом на выставке; рядом закрытая коробка из запасника."
+        }
+      }
+    ],
+    "free": {
+      "prompt": "Запишите текст из двух–трёх предложений для аудиогида. Назовите год поступления со ссылкой на этикетку, перескажите слова Маи и оставьте версию о пилоте неподтверждённой.",
+      "criteria": "Назван внешний источник для 1924 года. Said относится к сообщению либо после told указан адресат. Версия о пилоте не представлена как факт.",
+      "example": "According to the gallery label, the compass arrived in 1924. Maya told us that the donor was unknown. A note says that it might have belonged to a pilot."
+    }
   }
 }

@@ -8,6 +8,7 @@ export function SceneArt({ variant }: { variant: Scenario["visual"] }) {
   if (variant === "transit") return <img className={styles.art} width="360" height="160" src="/art/night-bus/station.webp" alt="Ночной автобус подъезжает к остановке с двумя посадочными площадками." />;
   if (variant === "handover") return <img className={styles.art} width="360" height="160" src="/art/shift-handover/handover.webp" alt="Двое сотрудников у стойки передают журнал смены." />;
   if (variant === "clinic") return <img className={styles.art} width="360" height="160" src="/art/clinic-appointment/reception.webp" alt="У стойки регистратуры сотрудник сверяет календарь приёмов." />;
+  if (variant === "museum") return <img className={styles.art} width="360" height="160" src="/art/museum-source-check/studio.webp" alt="Микрофон и редакторская карточка рядом с музейной витриной компаса." />;
   const discord = variant === "discord";
   return (
     <svg
