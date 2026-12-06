@@ -15,6 +15,7 @@ export function SceneArt({ variant }: { variant: Scenario["visual"] }) {
   if (variant === "playtest") return <img className={styles.art} width="360" height="160" src="/art/playtest-feedback/desk.webp" alt="Три карточки наблюдений на столе тестировщика у экрана игры." />;
   if (variant === "studio") return <img className={styles.art} width="360" height="160" src="/art/studio-lost-property/counter.webp" alt="Две похожие синие тетради на стойке керамической мастерской." />;
   if (variant === "kitchen") return <img className={styles.art} width="360" height="160" src="/art/community-kitchen/counter.webp" alt="Миски и запасные стаканчики на стойке волонтёрской кухни." />;
+  if (variant === "photo") return <img className={styles.art} width="360" height="160" src="/art/photo-walk/overlook.webp" alt="Точка съёмки у воды и длинный путь к мосту." />;
   const discord = variant === "discord";
   return (
     <svg

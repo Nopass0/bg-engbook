@@ -568,5 +568,47 @@
       "alt": "Ряд мисок заменён стаканчиками; раздача продолжается."
     },
     "example": "We can make do with cups for now."
+  },
+  "a spare battery": {
+    "image": {
+      "src": "/art/photo-walk/battery.webp",
+      "alt": "Запасная батарея лежит в отдельном кармане."
+    },
+    "example": "I’ve got a spare battery in my bag."
+  },
+  "a tripod": {
+    "image": {
+      "src": "/art/photo-walk/tripod.webp",
+      "alt": "Камера стоит на трёх опорах у воды."
+    },
+    "example": "Bring a tripod for the river shot."
+  },
+  "daylight": {
+    "image": {
+      "src": "/art/photo-walk/daylight.webp",
+      "alt": "Солнце почти за горизонтом, но берег ещё освещён."
+    },
+    "example": "We can take one more shot in daylight."
+  },
+  "a group shot": {
+    "image": {
+      "src": "/art/photo-walk/group.webp",
+      "alt": "Участники выстроились в ряд перед камерой."
+    },
+    "example": "Let’s take a group shot before we leave."
+  },
+  "a detour": {
+    "image": {
+      "src": "/art/photo-walk/detour.webp",
+      "alt": "На карте непрямой путь огибает закрытый участок."
+    },
+    "example": "The riverside path is closed, so we’ll take a detour."
+  },
+  "pack up": {
+    "image": {
+      "src": "/art/photo-walk/pack.webp",
+      "alt": "Штатив сложен, батарея возвращается в сумку."
+    },
+    "example": "Let’s pack up before it gets dark."
   }
 }
