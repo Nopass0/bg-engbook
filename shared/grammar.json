@@ -954,5 +954,73 @@
         ]
       }
     ]
+  },
+  "repair-counter": {
+    "title": "Ноутбук не включается: разговор в мастерской",
+    "rule": "Опишите симптом сейчас, отдельной репликой сообщите о прошлой попытке и явно задайте порядок согласования.",
+    "formula": "It doesn’t + base verb • I + past simple • before you + present simple",
+    "example": "It doesn’t turn on.",
+    "example2": "I tried another charger, but nothing changed.",
+    "negative": "It doesn’t turn on.",
+    "question": "Can I get a repair estimate first?",
+    "term": "repair estimate",
+    "translation": "предварительная оценка стоимости ремонта",
+    "memory": "Сейчас → пробовал → согласую.",
+    "contrast": "[[It doesn’t turn on.]] Это симптом сейчас. [[I tried another charger.]] Это завершённая попытка. [[Please call me before you start.]] Это порядок будущих действий.",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "Мастер просит точно описать симптом. Что полезнее, если индикатор горит?",
+        "answer": "The charging light is on, but the screen stays black.",
+        "options": [
+          "Everything is broken.",
+          "The charging light is on, but the screen stays black.",
+          "I know the battery is dead."
+        ]
+      },
+      {
+        "kind": "text",
+        "prompt": "Вставьте глагол: It doesn’t ___ on.",
+        "answer": "turn"
+      },
+      {
+        "kind": "order",
+        "prompt": "Соберите фразу: «Я попробовал другую зарядку».",
+        "answer": "I tried a different charger.",
+        "options": [
+          "charger.",
+          "a",
+          "different",
+          "I",
+          "tried"
+        ]
+      },
+      {
+        "kind": "match",
+        "prompt": "Подберите реплику для каждого шага.",
+        "answer": "It doesn’t turn on.|I tried a different charger.|Please call me before you start.",
+        "options": [
+          "Please call me before you start.",
+          "It doesn’t turn on.",
+          "I tried a different charger."
+        ],
+        "targets": [
+          "Нынешний симптом",
+          "Прошлая попытка",
+          "Согласование ремонта"
+        ]
+      },
+      {
+        "kind": "choice",
+        "prompt": "Как сказать «позвоните до начала ремонта»?",
+        "answer": "Please call me before you start the repair.",
+        "options": [
+          "Please call me after you start the repair.",
+          "Please call me before you will start the repair.",
+          "Please call me before you start the repair."
+        ]
+      }
+    ]
   }
 }

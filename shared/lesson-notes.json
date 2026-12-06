@@ -1481,5 +1481,112 @@
       "prompt": "Поезд задержался. У вас бронь HN42 на эту ночь, и вы будете у отеля примерно в 00:20. Напишите 2–4 короткие реплики администратору: назовите бронь, время и спросите, как заселиться после полуночи.",
       "criteria": "Упомянута вымышленная бронь HN42, время около 00:20 (twelve twenty a.m., twenty past midnight, 00:20 или эквивалент). Есть естественный вежливый вопрос о позднем заселении/входе; условный вопрос допустим, но не обязателен. Учитывайте смысл, не требуйте дословного совпадения. Не начисляйте баллы за этот свободный ответ."
     }
+  },
+  "repair-counter": {
+    "heading": "Симптом → что проверили → на что согласны",
+    "paragraphs": [
+      "Ноутбук нужен к четвергу. Он перестал включаться в понедельник, и вы идёте в мастерскую. К концу главы вы сможете за минуту описать воспроизводимый симптом, назвать то, что уже попробовали, и договориться об оценке стоимости до ремонта. Опора: present simple для текущего поведения, past simple для законченной попытки.",
+      "Начните с того, что можно наблюдать: [[My laptop doesn’t turn on. The charging light comes on, but the screen stays black.]] **The screen stays black** точнее, чем **nothing works**. Горящий индикатор и чёрный экран не доказывают, что сломана батарея. Если не знаете причину, можно так и сказать: [[I don’t know what’s causing it.]]",
+      "Поставьте две реплики рядом. [[It worked on Sunday.]] Это законченное событие в прошлом. [[It doesn’t turn on now.]] Это текущий симптом, который можно повторить. С **doesn’t** берите **turn**, не **turns**. Если говорите, что сами выключили устройство, нужен объект: [[I turned it off last night.]] В **It turned off** действие произошло с самим устройством.",
+      "Когда мастер спросит про попытки, назовите действие и результат: [[I tried a different charger yesterday, but nothing changed.]] Это полезнее, чем **I tried everything**. Глагол **tried** сообщает о прошлой попытке, а **nothing changed** объясняет, почему пришли в мастерскую. Не выдавайте то, чего не делали, за выполненную проверку.",
+      "Наконец разделите диагностику и разрешение на ремонт: [[Can I get a repair estimate first?]] **Estimate** — приблизительная оценка, не обязательно окончательная цена. [[Please call me before you start the repair.]] В этом придаточном времени **start**, не **will start**. Если срок критичен, спросите [[Can I pick it up by Thursday?]] **By Thursday** — не позднее четверга, **on Thursday** — именно в четверг.",
+      "После звонка повторите границы согласия: [[Just to confirm: diagnosis only today. Please call me with the estimate.]] Вы не обещаете согласиться на предложенный ремонт. Сценарий учебный: реальный номер, пароль и данные устройства для него не нужны."
+    ],
+    "patterns": [
+      {
+        "label": "Симптом сейчас: doesn’t + глагол",
+        "example": "It doesn’t turn on.",
+        "explanation": "Для **it** используйте **doesn’t turn**, не **doesn’t turns**: окончание уже учтено в **does**.",
+        "image": {
+          "src": "/art/repair-counter/present-symptom.webp",
+          "alt": "Карточка сопоставляет doesn’t turn и ошибочное doesn’t turns."
+        }
+      },
+      {
+        "label": "Попытка и результат: past simple",
+        "example": "I tried a different charger, but nothing changed.",
+        "explanation": "Обе части сообщают о завершённой попытке: **tried** и **changed**. **But** подчёркивает, что ожидаемого результата не было.",
+        "image": {
+          "src": "/art/repair-counter/past-attempt.webp",
+          "alt": "На схеме отмечена одна попытка в прошлом: сменили зарядку, экран не изменился."
+        }
+      },
+      {
+        "label": "Условие согласия: before + подлежащее + глагол",
+        "example": "Please call me before you start the repair.",
+        "explanation": "В придаточном времени о будущем здесь **before you start**, а не **before you will start**. Фраза задаёт порядок, а не согласие на ремонт.",
+        "image": {
+          "src": "/art/repair-counter/before-approval.webp",
+          "alt": "Временная линия ставит звонок перед началом ремонта."
+        }
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "Наблюдение, а не догадка",
+        "description": "[[The light is on, but the screen stays black.]] Можно увидеть оба факта. Диагноз оставьте мастеру."
+      },
+      {
+        "title": "Сначала цена, потом согласие",
+        "description": "[[Please call me before you start.]] Слово **before** ставит действия в нужном порядке."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "charger",
+        "translation": "зарядное устройство",
+        "example": "I brought the charger with me.",
+        "image": {
+          "src": "/art/repair-counter/charger.webp",
+          "alt": "Блок питания и его кабель лежат рядом с ноутбуком."
+        }
+      },
+      {
+        "term": "power button",
+        "translation": "кнопка включения",
+        "example": "The screen stays black when I press the power button.",
+        "image": {
+          "src": "/art/repair-counter/power-button.webp",
+          "alt": "Палец нажимает кнопку включения, а экран остаётся чёрным."
+        }
+      },
+      {
+        "term": "turn on",
+        "translation": "включаться, включать",
+        "example": "My laptop doesn’t turn on.",
+        "image": {
+          "src": "/art/repair-counter/turn-on.webp",
+          "alt": "У одного ноутбука экран светится, у другого нет."
+        }
+      },
+      {
+        "term": "charging light",
+        "translation": "индикатор зарядки",
+        "example": "The charging light is on, but the screen stays black.",
+        "image": {
+          "src": "/art/repair-counter/charging-light.webp",
+          "alt": "Оранжевый индикатор горит на корпусе рядом с разъёмом."
+        }
+      },
+      {
+        "term": "repair estimate",
+        "translation": "предварительная оценка стоимости ремонта",
+        "example": "Can I get a repair estimate first?",
+        "image": {
+          "src": "/art/repair-counter/estimate.webp",
+          "alt": "На смете указана предварительная, а не окончательная сумма."
+        }
+      },
+      {
+        "term": "pick it up",
+        "translation": "забрать его",
+        "example": "Can I pick it up on Thursday?",
+        "image": {
+          "src": "/art/repair-counter/pick-up.webp",
+          "alt": "Посетитель забирает ноутбук: от стойки к выходу."
+        }
+      }
+    ],
+    "free": null
   }
 }

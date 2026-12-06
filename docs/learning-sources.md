@@ -39,3 +39,9 @@
 
 - [British Council LearnEnglish: Passives](https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/passives) — пассив меняет фокус сообщения, для прошлого используется `was/were + past participle`.
 - [Cambridge Dictionary: replacement](https://dictionary.cambridge.org/dictionary/english/replacement), [refund](https://dictionary.cambridge.org/dictionary/english/refund) — замена товара и возврат денег различаются. Рассказ, подтверждение заказа, примеры, визуалы и варианты диалога авторские. Условия вымышленного магазина не объясняют правила возврата реальных магазинов.
+
+### Мастерская: ноутбук не включается (A2–B1, дополнительная глава)
+
+- [British Council LearnEnglish: Present simple](https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/present-simple) — повторяющиеся наблюдения и `doesn't +` начальная форма.
+- [Cambridge English Grammar Today: Conjunctions: time](https://dictionary.cambridge.org/us/grammar/british-grammar/conjunctions-time) — порядок событий и present simple в придаточном времени о будущем. Все ситуации, реплики и упражнения оригинальные.
+- [British Council LearnEnglish: Past simple](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/past-simple) — законченные попытки в прошлом и указатели вроде yesterday.

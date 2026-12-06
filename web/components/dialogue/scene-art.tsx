@@ -4,6 +4,7 @@ import styles from "./practice.module.scss";
 export function SceneArt({ variant }: { variant: Scenario["visual"] }) {
   if (variant === "hotel") return <img className={styles.art} width="360" height="160" src="/art/hotel-late-arrival/front-desk.webp" alt="Администратор отеля у стойки регистрации поздно вечером." />;
   if (variant === "parcel") return <img className={styles.art} width="360" height="160" src="/art/damaged-parcel/parcel.webp" alt="Почтовая коробка у входной двери." />;
+  if (variant === "repair") return <img className={styles.art} width="360" height="160" src="/art/repair-counter/counter.webp" alt="Ноутбук, зарядка и бланк диагностики на стойке мастерской." />;
   const discord = variant === "discord";
   return (
     <svg
