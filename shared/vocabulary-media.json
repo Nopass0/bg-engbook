@@ -442,5 +442,47 @@
       "alt": "Три карточки наблюдений рядом с игровым экраном."
     },
     "example": "We ran a short playtest with three volunteers."
+  },
+  "renew a loan": {
+    "image": {
+      "src": "/art/library-renewal/renew.webp",
+      "alt": "Квитанция со старым и новым сроком."
+    },
+    "example": "Could I renew this loan for another week?"
+  },
+  "place a hold": {
+    "image": {
+      "src": "/art/library-renewal/hold.webp",
+      "alt": "Читатель записан в очередь на занятый экземпляр."
+    },
+    "example": "Can I place a hold on this book?"
+  },
+  "return slot": {
+    "image": {
+      "src": "/art/library-renewal/slot.webp",
+      "alt": "Книга опускается в наружный возвратный ящик."
+    },
+    "example": "Is the return slot open after six?"
+  },
+  "overdue": {
+    "image": {
+      "src": "/art/library-renewal/overdue.webp",
+      "alt": "Текущий день отмечен после красной границы срока."
+    },
+    "example": "My book is one day overdue."
+  },
+  "loan period": {
+    "image": {
+      "src": "/art/library-renewal/loan.webp",
+      "alt": "Двухнедельная полоска на читательской карточке."
+    },
+    "example": "The usual loan period is two weeks."
+  },
+  "reference copy": {
+    "image": {
+      "src": "/art/library-renewal/reference.webp",
+      "alt": "Книга раскрыта на столе читального зала и не уходит в сумку."
+    },
+    "example": "Is there a reference copy I can use here?"
   }
 }

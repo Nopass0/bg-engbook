@@ -89,3 +89,10 @@
 - [Cambridge English Grammar Today: So that or in order that?](https://dictionary.cambridge.org/grammar/british-grammar/so-that-or-in-order-that) и [Conjunctions: purpose](https://dictionary.cambridge.org/grammar/british-grammar/purpose): придаточное цели, модальные глаголы и менее частое значение следствия.
 - [Cambridge English Grammar Today: So](https://dictionary.cambridge.org/grammar/british-grammar/so): усилитель признака и конструкции результата. Материал, числа в отчётах, иллюстрации и сюжет тестирования авторские.
 - Бесплатная дополнительная практика опирается на Present/Past Simple и модальные глаголы. Порог и порядок основного маршрута не меняются.
+
+### В библиотеке: продлить книгу и не пропустить срок (A2, дополнительная глава)
+
+- [Cambridge English Grammar Today: Before, by, till, until](https://dictionary.cambridge.org/grammar/british-grammar/by-until) — граница срока действия и состояние до определённого момента. Отрицание с until оставляет более раннее действие невозможным.
+- [British Council LearnEnglish: How long](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/how-long) — **for** измеряет длительность, но не задаёт конечную дату.
+- [British Council LearnEnglish: When (time and dates)](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/when-time-dates) — **on** с днями и **at** с часами. В отличие от упоминания until в главе про отель, здесь изучается контраст срока сдачи, периода хранения и длительности.
+- Иллюстрации, задания и правила вымышленной библиотеки авторские. Глава не меняет обязательный маршрут, свободный ответ сверяется по открытому образцу без начисления XP.
