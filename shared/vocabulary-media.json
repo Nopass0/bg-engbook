@@ -820,5 +820,47 @@
       "alt": "Дрель и бирка лежат на стойке возврата у часов."
     },
     "example": "The return desk closes at six."
+  },
+  "a game piece": {
+    "image": {
+      "src": "/art/lantern-trail/piece.webp",
+      "alt": "Бирюзовая фишка стоит на одном квадрате, соседний квадрат свободен."
+    },
+    "example": "Move your game piece one square."
+  },
+  "a lantern token": {
+    "image": {
+      "src": "/art/lantern-trail/token.webp",
+      "alt": "Круглый янтарный жетон с фонарём рядом с игровым полем."
+    },
+    "example": "Keep one lantern token for the last round."
+  },
+  "a draw pile": {
+    "image": {
+      "src": "/art/lantern-trail/pile.webp",
+      "alt": "Стопка карт лежит рубашкой вверх; верхняя карта чуть выдвинута."
+    },
+    "example": "Take the top card from the draw pile."
+  },
+  "a shortcut": {
+    "image": {
+      "src": "/art/lantern-trail/shortcut.webp",
+      "alt": "Короткая линия через мост и более длинная тропа ведут в один лагерь."
+    },
+    "example": "The bridge gives us a shortcut to camp."
+  },
+  "to skip a turn": {
+    "image": {
+      "src": "/art/lantern-trail/skip.webp",
+      "alt": "Очередь из трёх фишек; пунктир переносит ход мимо средней."
+    },
+    "example": "You don’t have to skip a turn if you take the forest path."
+  },
+  "a tie-breaker": {
+    "image": {
+      "src": "/art/lantern-trail/tie.webp",
+      "alt": "Две команды у финиша; карточка правила выделяет запасные жетоны."
+    },
+    "example": "Use the tie-breaker if both teams finish at the same time."
   }
 }

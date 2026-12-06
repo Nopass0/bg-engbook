@@ -21,6 +21,7 @@ export function SceneArt({ variant }: { variant: Scenario["visual"] }) {
   if (variant === "ceramics") return <img className={styles.art} width="360" height="160" src="/art/ceramics-class/cover.webp" alt="Фартук, гончарный круг и горшки на стеллаже." />;
   if (variant === "mural") return <img className={styles.art} width="360" height="160" src="/art/mural-planning/cover.webp" alt="Эскиз птицы и образцы краски у кирпичной стены." />;
   if (variant === "print") return <img className={styles.art} width="360" height="160" src="/art/print-desk/desk.webp" alt="Рядом с экраном предпросмотра стоит библиотечный принтер." />;
+  if (variant === "lantern") return <img className={styles.art} width="360" height="160" src="/art/lantern-trail/table.webp" alt="Фишки и карточки на столе рядом с картой реки." />;
   const discord = variant === "discord";
   return (
     <svg

@@ -146,3 +146,8 @@
 - [Cambridge English Grammar Today: lend and borrow](https://dictionary.cambridge.org/us/grammar/british-grammar/word-choice-lend-and-borrow) для направления передачи, получателя после `to` и источника после `from`.
 - [British Council: Permission](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/permission) и [Requests, offers and invitations](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/requests-offers-invitations) для различия между просьбой о разрешении и просьбой к собеседнику.
 - Опора: простое настоящее, базовый вопрос с `can`, предлоги `to/from`. Результат: ученик просит выдать инструмент, не путая роли, и вслух подтверждает место и крайний срок возврата. Сюжет и задания авторские; обязательный маршрут не меняется.
+
+### Настольная игра: можно, нужно или нельзя? (B1)
+
+- [British Council LearnEnglish: Modals, permission and obligation](https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation) для различия разрешения, обязательства, запрета и отсутствия обязательства. В этой ситуации `can` означает разрешение, а не умение.
+- Опора: порядок слов в простом предложении и базовый глагол после `can`. Результат: ученик объясняет правила игры и отличает `mustn’t` от `don’t have to` в новой ситуации. Lantern Trail, карта, реплики, упражнения и иллюстрации авторские. Глава бесплатная и необязательная; черновик проверяется локально.

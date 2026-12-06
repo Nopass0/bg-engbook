@@ -2349,5 +2349,73 @@
         ]
       }
     ]
+  },
+  "lantern-trail": {
+    "title": "Настольная игра: можно, нужно или нельзя?",
+    "rule": "Can даёт разрешение, have to выражает обязанность, mustn’t запрещает действие. Don’t have to означает отсутствие обязанности, а не запрет.",
+    "formula": "can / mustn’t + глагол · have to / don’t have to + глагол",
+    "example": "You mustn’t cross the river without a bridge.",
+    "example2": "You don’t have to spend a lantern token on this square.",
+    "negative": "You mustn’t move two pieces at once.",
+    "question": "Do I have to spend a lantern token?",
+    "term": "a game piece",
+    "translation": "игровая фишка",
+    "memory": "Запрет закрывает путь. Отсутствие обязанности оставляет выбор.",
+    "contrast": "[[You mustn’t cross the river without a bridge.]] Без моста нельзя. [[You don’t have to spend a lantern token on this square.]] Жетон можно оставить или потратить ради подсказки.",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "Новичок хочет пересечь реку в любом месте. Назовите именно запрет перехода без моста.",
+        "answer": "You mustn’t cross the river without a bridge.",
+        "options": [
+          "You don’t have to cross the river.",
+          "You can cross the river without a bridge.",
+          "You mustn’t cross the river without a bridge."
+        ]
+      },
+      {
+        "kind": "text",
+        "prompt": "Заполните двумя словами: правила требуют взять карту. You ___ draw one card.",
+        "answer": "have to"
+      },
+      {
+        "kind": "order",
+        "prompt": "Соберите фразу: вы не обязаны тратить жетон на этой клетке.",
+        "answer": "You don’t have to spend a lantern token on this square.",
+        "options": [
+          "a lantern token",
+          "on this square.",
+          "You",
+          "spend",
+          "don’t have to"
+        ]
+      },
+      {
+        "kind": "match",
+        "prompt": "Сопоставьте три реплики с их смыслом.",
+        "answer": "You can take the forest path.|You mustn’t cross the river without a bridge.|You don’t have to spend a lantern token on this square.",
+        "options": [
+          "You don’t have to spend a lantern token on this square.",
+          "You mustn’t cross the river without a bridge.",
+          "You can take the forest path."
+        ],
+        "targets": [
+          "Лесная тропа разрешена",
+          "Без моста переход запрещён",
+          "Жетон можно не тратить"
+        ]
+      },
+      {
+        "kind": "choice",
+        "prompt": "В другой игре подсказкой можно пользоваться, но можно и обойтись без неё. Что говорит ведущий?",
+        "answer": "You don’t have to read the clue.",
+        "options": [
+          "You have to read the clue.",
+          "You mustn’t read the clue.",
+          "You don’t have to read the clue."
+        ]
+      }
+    ]
   }
 }
