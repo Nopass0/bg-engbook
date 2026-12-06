@@ -3545,5 +3545,120 @@
       "criteria": "Есть три разных смысла. Have to ставится перед обязательным шагом, mustn’t запрещает действие, don’t have to позволяет обойтись без подсказки. После mustn’t нет to.",
       "example": "You have to choose a colour before you begin. You mustn’t move another player’s piece. You don’t have to look at the clue."
     }
+  },
+  "wardrobe-fitting": {
+    "heading": "На ком действие и кто его организовал?",
+    "paragraphs": [
+      "Вечером спектакль. Куртка велика в талии, а молния заедает. Вы не садитесь за швейную машину: договариваетесь с ателье, что можно сделать к примерке и есть ли запасной костюм.",
+      "[[I had the jacket taken in.]] Подлежащее **I** организует, куртка получает действие. [[I took the jacket in.]] Обычно значит, что я сам её ушил. [[I took the jacket to the shop.]] Здесь **took … to** совсем другое: отнёс вещь куда-то.",
+      "[[Can we get the zip replaced today?]] В разговоре так спрашивают, получится ли заменить молнию сегодня. Для сообщения о процессе: [[We’re having the sleeves shortened.]] Время задаёт **we’re having**, а не форма **shortened**.",
+      "Типичная ошибка: **I had the jacket take in.** Куртка не сама ушивает себя. С вещью говорите [[I had the jacket taken in.]] Если называете человека, который выполнит поручение, используйте базовый глагол без **to**: [[I’ll have Maya check the spare jacket.]]",
+      "Уточняйте результат и срок раздельно: [[Can we have it ready by six?]] Это вопрос, а не подтверждение заказа. Выражение **have something done** бывает и для неприятных событий без намерения, но здесь разбираем только заказ или поручение."
+    ],
+    "patterns": [
+      {
+        "label": "Поручил работу",
+        "example": "I had the jacket taken in.",
+        "explanation": "**had + вещь + третья форма**. Куртку ушил кто-то другой, а **I** договорился об этом. **Taken in** значит «ушить», здесь форма от take in.",
+        "image": {
+          "src": "/art/wardrobe-fitting/arranged.webp",
+          "alt": "Актёр приносит куртку, а портной убирает лишнюю ткань по бокам."
+        }
+      },
+      {
+        "label": "Спрашиваю, успеем ли",
+        "example": "Can we get the zip replaced today?",
+        "explanation": "В разговоре **get + вещь + третья форма** удобно, когда важен результат. Вопрос о возможности не гарантирует, что молнию уже заменили.",
+        "image": {
+          "src": "/art/wardrobe-fitting/result.webp",
+          "alt": "На куртке новая молния, рядом часы и вопрос о сроке."
+        }
+      },
+      {
+        "label": "Работу уже делают",
+        "example": "We’re having the sleeves shortened.",
+        "explanation": "Время меняет **have**: **are having** показывает, что работа идёт. **Shortened** остаётся третьей формой.",
+        "image": {
+          "src": "/art/wardrobe-fitting/progress.webp",
+          "alt": "Рукава размечены, один подшивают; костюм ещё на столе."
+        }
+      },
+      {
+        "label": "Называю исполнителя",
+        "example": "I’ll have Maya check the spare jacket.",
+        "explanation": "**have + человек + глагол без to**: Мая сама осмотрит запасную куртку. Сравните с **have + вещь + V3**, где мы называем то, над чем работают.",
+        "image": {
+          "src": "/art/wardrobe-fitting/agent.webp",
+          "alt": "Мая осматривает запасную куртку, стрелка от задачи ведёт к ней."
+        }
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "a costume fitting",
+        "translation": "примерка костюма",
+        "example": "Our costume fitting starts at four.",
+        "image": {
+          "src": "/art/wardrobe-fitting/fitting.webp",
+          "alt": "На манекене сценический жакет, рядом сантиметровая лента."
+        }
+      },
+      {
+        "term": "a hem",
+        "translation": "подгибка, подол",
+        "example": "The hem is too close to the floor.",
+        "image": {
+          "src": "/art/wardrobe-fitting/hem.webp",
+          "alt": "Виден подогнутый край ткани с рядом стежков."
+        }
+      },
+      {
+        "term": "a lining",
+        "translation": "подкладка",
+        "example": "The lining is torn near the pocket.",
+        "image": {
+          "src": "/art/wardrobe-fitting/lining.webp",
+          "alt": "Полы куртки раскрыты, видна контрастная внутренняя ткань."
+        }
+      },
+      {
+        "term": "a zip pull",
+        "translation": "язычок бегунка молнии",
+        "example": "The zip pull broke during rehearsal.",
+        "image": {
+          "src": "/art/wardrobe-fitting/pull.webp",
+          "alt": "На бегунке молнии выделен маленький язычок."
+        }
+      },
+      {
+        "term": "to take in",
+        "translation": "ушивать по ширине",
+        "example": "Can you take in the jacket at the waist?",
+        "image": {
+          "src": "/art/wardrobe-fitting/intake.webp",
+          "alt": "Булавки стягивают ткань по двум бокам талии."
+        }
+      },
+      {
+        "term": "a seam allowance",
+        "translation": "припуск на шов",
+        "example": "Leave a small seam allowance here.",
+        "image": {
+          "src": "/art/wardrobe-fitting/allowance.webp",
+          "alt": "Между линией строчки и срезом виден припуск."
+        }
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "Вещь или исполнитель?",
+        "description": "Вещь получает действие: had it fixed. Человек действует сам: had Maya fix it. Сначала определите, кого или что поставили после have."
+      }
+    ],
+    "free": {
+      "prompt": "Попросите отремонтировать чехол к пятнице. Затем скажите, что поручите коллеге проверить запасной.",
+      "criteria": "Названа вещь и действие в третьей форме в первой фразе; человек и базовый глагол без to во второй. Срок сформулирован как условие или вопрос, а не как уже подтверждённый факт.",
+      "example": "Can we have the case repaired by Friday? I’ll have Maya check the spare one."
+    }
   }
 }

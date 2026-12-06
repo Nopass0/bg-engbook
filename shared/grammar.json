@@ -2417,5 +2417,71 @@
         ]
       }
     ]
+  },
+  "wardrobe-fitting": {
+    "title": "В театральном ателье: have something done",
+    "rule": "Чтобы сказать, что вы организовали работу над вещью, используйте have/get + вещь + третья форма. Для поручения названному исполнителю: have + человек + глагол без to.",
+    "formula": "have/get + object + V3 · have + person + base verb",
+    "example": "I had the jacket taken in.",
+    "example2": "Can we get the zip replaced today?",
+    "negative": "We didn’t have the lining replaced.",
+    "question": "Can we have the sleeves shortened by six?",
+    "term": "a costume fitting",
+    "translation": "примерка костюма",
+    "memory": "Объект получает действие, исполнитель его делает.",
+    "contrast": "[[I took the jacket in.]] Ушил я. [[I had the jacket taken in.]] Я организовал работу. [[I’ll have Maya check the spare jacket.]] Мая выполнит поручение.",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "Куртку ушил портной по вашей просьбе. Как сказать об этом?",
+        "answer": "I had the jacket taken in.",
+        "options": [
+          "I took the jacket in.",
+          "I had the jacket taken in.",
+          "I had the jacket take in."
+        ]
+      },
+      {
+        "kind": "text",
+        "prompt": "Вставьте одну форму глагола replace: We had the zip ___.",
+        "answer": "replaced"
+      },
+      {
+        "kind": "order",
+        "prompt": "Соберите фразу: прямо сейчас нам укорачивают рукава.",
+        "answer": "We’re having the sleeves shortened.",
+        "options": [
+          "the sleeves",
+          "shortened.",
+          "We’re having"
+        ]
+      },
+      {
+        "kind": "match",
+        "prompt": "Сопоставьте реплику со смыслом.",
+        "answer": "Can we get the zip replaced today?|I had the jacket taken in.|I’ll have Maya check the spare jacket.",
+        "options": [
+          "I’ll have Maya check the spare jacket.",
+          "I had the jacket taken in.",
+          "Can we get the zip replaced today?"
+        ],
+        "targets": [
+          "Спрашиваю, заменят ли молнию сегодня",
+          "Я организовал ушивку куртки",
+          "Названный человек проверит запасную куртку"
+        ]
+      },
+      {
+        "kind": "choice",
+        "prompt": "Новый пример: поручите Оливеру измерить подол. Не делайте подол исполнителем.",
+        "answer": "I’ll have Oliver measure the hem.",
+        "options": [
+          "I’ll have Oliver to measure the hem.",
+          "I’ll have Oliver measure the hem.",
+          "I’ll have the hem measure Oliver."
+        ]
+      }
+    ]
   }
 }

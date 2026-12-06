@@ -862,5 +862,47 @@
       "alt": "Две команды у финиша; карточка правила выделяет запасные жетоны."
     },
     "example": "Use the tie-breaker if both teams finish at the same time."
+  },
+  "a costume fitting": {
+    "image": {
+      "src": "/art/wardrobe-fitting/fitting.webp",
+      "alt": "На манекене сценический жакет, рядом сантиметровая лента."
+    },
+    "example": "Our costume fitting starts at four."
+  },
+  "a hem": {
+    "image": {
+      "src": "/art/wardrobe-fitting/hem.webp",
+      "alt": "Виден подогнутый край ткани с рядом стежков."
+    },
+    "example": "The hem is too close to the floor."
+  },
+  "a lining": {
+    "image": {
+      "src": "/art/wardrobe-fitting/lining.webp",
+      "alt": "Полы куртки раскрыты, видна контрастная внутренняя ткань."
+    },
+    "example": "The lining is torn near the pocket."
+  },
+  "a zip pull": {
+    "image": {
+      "src": "/art/wardrobe-fitting/pull.webp",
+      "alt": "На бегунке молнии выделен маленький язычок."
+    },
+    "example": "The zip pull broke during rehearsal."
+  },
+  "to take in": {
+    "image": {
+      "src": "/art/wardrobe-fitting/intake.webp",
+      "alt": "Булавки стягивают ткань по двум бокам талии."
+    },
+    "example": "Can you take in the jacket at the waist?"
+  },
+  "a seam allowance": {
+    "image": {
+      "src": "/art/wardrobe-fitting/allowance.webp",
+      "alt": "Между линией строчки и срезом виден припуск."
+    },
+    "example": "Leave a small seam allowance here."
   }
 }
