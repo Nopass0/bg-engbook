@@ -610,5 +610,47 @@
       "alt": "Штатив сложен, батарея возвращается в сумку."
     },
     "example": "Let’s pack up before it gets dark."
+  },
+  "a screening": {
+    "image": {
+      "src": "/art/film-night/screening.webp",
+      "alt": "В афише один сеанс выделен временем 19:00."
+    },
+    "example": "The evening screening starts at seven."
+  },
+  "a short film": {
+    "image": {
+      "src": "/art/film-night/short.webp",
+      "alt": "Короткий отрезок киноплёнки лежит рядом с длинным."
+    },
+    "example": "We’ll show a short film before the feature."
+  },
+  "subtitled": {
+    "image": {
+      "src": "/art/film-night/subtitled.webp",
+      "alt": "Под кадром фильма видны две строки субтитров."
+    },
+    "example": "The film is subtitled in English."
+  },
+  "a seat reservation": {
+    "image": {
+      "src": "/art/film-night/seat.webp",
+      "alt": "На плане зала выделено забронированное кресло C4."
+    },
+    "example": "Do you have a seat reservation for row C?"
+  },
+  "a venue": {
+    "image": {
+      "src": "/art/film-night/venue.webp",
+      "alt": "Афиша указывает на здание, где состоится показ."
+    },
+    "example": "The old hall is our venue tonight."
+  },
+  "a programme": {
+    "image": {
+      "src": "/art/film-night/programme.webp",
+      "alt": "В программе рядом перечислены фильмы и часы показа."
+    },
+    "example": "Check the programme for the start time."
   }
 }

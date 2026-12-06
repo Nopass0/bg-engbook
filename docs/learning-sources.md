@@ -113,3 +113,9 @@
 
 - [Cambridge English Grammar Today: Little, a little, few, a few](https://dictionary.cambridge.org/us/grammar/british-grammar/little-a-little-few-a-few) — исчисляемость, небольшой запас и оценка нехватки; без артикля эти формы могут звучать формальнее.
 - Учебная цель — выбрать форму и оценку для одной и той же ситуации, опираясь на знакомое множественное число. Фотопрогулка, примеры, визуалы и реплики авторские. Дополнительная практика не меняет обязательный маршрут; черновик сообщения сверяется локально.
+
+### Киновечер: относительные придаточные (B1–B2, дополнительная глава)
+
+- [Cambridge English Grammar Today: Relative clauses: defining and non-defining](https://dictionary.cambridge.org/grammar/british-grammar/relative-clauses-defining-and-non-defining) — что определяет предмет, что даёт дополнительную справку и когда нужны запятые.
+- [British Council LearnEnglish: Defining relative clauses](https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/relative-clauses-defining-relative-clauses) — относительное местоимение в роли подлежащего и объекта; опускается только объект в определяющей части.
+- Опора: базовый порядок слов и простое настоящее время. Реплики, афиши и фильм Lantern Street в главе вымышлены. Цель — выбрать нужный сеанс и передать детали без двусмысленности. Не меняет обязательный маршрут; открытое задание сверяется локально.

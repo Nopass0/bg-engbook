@@ -340,6 +340,16 @@ export const chapters:ChapterNode[]=[
           "order": 16
         },
         "id": "communication/photo-walk"
+      },
+      {
+        "meta": {
+          "title": "Киновечер: кого выбрать, а о ком уточнить?",
+          "icon": "BookOpen",
+          "tag": "B1–B2",
+          "lesson": "film-night",
+          "order": 17
+        },
+        "id": "communication/film-night"
       }
     ]
   }
@@ -352,6 +362,7 @@ export const pages:Record<string,ComponentType<{id:string}>>={"basics/first-step
 "communication/community-kitchen": dynamic(() => import("../chapters/communication/community-kitchen")),
 "communication/damaged-parcel": dynamic(() => import("../chapters/communication/damaged-parcel")),
 "communication/discord-chat": dynamic(() => import("../chapters/communication/discord-chat")),
+"communication/film-night": dynamic(() => import("../chapters/communication/film-night")),
 "communication/hotel-late-arrival": dynamic(() => import("../chapters/communication/hotel-late-arrival")),
 "communication/library-renewal": dynamic(() => import("../chapters/communication/library-renewal")),
 "communication/linking-ideas": dynamic(() => import("../chapters/communication/linking-ideas")),

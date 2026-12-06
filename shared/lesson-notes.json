@@ -2854,5 +2854,121 @@
       "criteria": "После a few стоит исчисляемое слово во множественном числе. Little относится к дневному свету; вторая реплика не обещает длинную прогулку.",
       "example": "We still have a few spare batteries, but we have little daylight left. Let’s take the group shot here."
     }
+  },
+  "film-night": {
+    "heading": "Запятые показывают, уже ли известен выбор",
+    "paragraphs": [
+      "В районном кинозале остались два сеанса. Для компании нужен показ с английскими субтитрами. На стойке два волонтёра, а план мест есть только у одного. Отдельно у организатора уже в руках бронь на Lantern Street.",
+      "[[Choose the film that has English subtitles.]] Уточнение отвечает «какой из фильмов?». Если его убрать, инструкция перестанет выделять нужный сеанс. Запятых нет. **That** или **which** здесь подлежащее к **has**. Форма [[Choose the film has English subtitles.]] ошибочна.",
+      "[[The film we booked starts at seven.]] В части **we booked** действие выполняет **we**, а объектом служит **the film**. Полная форма [[The film that we booked starts at seven.]] тоже работает. Не добавляйте второй объект **it** после booked.",
+      "[[Lantern Street, which has English subtitles, starts at seven.]] У фильма уже есть имя, поэтому субтитры сообщаются как справка. Середину можно убрать целиком, но нельзя убрать только **which** или заменить на **that**. В письменной фразе нужны две запятые; при чтении обычно слышны паузы.",
+      "[[Ask the volunteer who has the seating plan.]] Для людей чаще используйте **who**. Здесь это подлежащее к **has**, и опустить его нельзя. В определяющих частях **that** с человеком тоже встречается; в дополнительной части после запятых — нет.",
+      "Проверьте перенос: [[The volunteers who have badges can collect the keys.]] Получат ключи только те, у кого есть бейджи. [[Our volunteers, who all have badges, can collect the keys.]] Описана известная группа, и бейдж есть у всех. Запятая может менять не тон, а круг людей."
+    ],
+    "patterns": [
+      {
+        "label": "Без запятых: выбираем фильм",
+        "example": "Choose the film that has English subtitles.",
+        "explanation": "Среди нескольких фильмов нас интересует тот, у которого есть субтитры. **That** подлежащее к **has**: его нельзя удалить. **Which** здесь тоже грамматически возможно.",
+        "image": {
+          "src": "/art/film-night/select.webp",
+          "alt": "Из двух афиш выделена та, где есть английские субтитры."
+        }
+      },
+      {
+        "label": "Без местоимения: объект",
+        "example": "The film we booked starts at seven.",
+        "explanation": "Мы уже забронировали фильм. В части **we booked** есть подлежащее **we**; отсутствующий объект это фильм. Можно сказать **the film that we booked** или убрать **that**.",
+        "image": {
+          "src": "/art/film-night/omit.webp",
+          "alt": "В исходной фразе карточка that относится к фильму, после удаления we и booked остаются."
+        }
+      },
+      {
+        "label": "С запятыми: добавляем справку",
+        "example": "Lantern Street, which has English subtitles, starts at seven.",
+        "explanation": "Название уже определяет фильм. **Which has English subtitles** сообщает дополнительный факт. Нужны обе запятые, а **which** нельзя заменить на **that** или убрать.",
+        "image": {
+          "src": "/art/film-night/extra.webp",
+          "alt": "Известное название фильма остаётся на месте, между двумя запятыми выделено примечание."
+        }
+      },
+      {
+        "label": "Who: человек, который действует",
+        "example": "Ask the volunteer who has the seating plan.",
+        "explanation": "**Who** обозначает волонтёра и служит подлежащим к **has**. Убрать его нельзя; иначе получится неверное **the volunteer has the seating plan** внутри просьбы.",
+        "image": {
+          "src": "/art/film-night/person.webp",
+          "alt": "Из двух волонтёров выделен тот, кто держит план мест."
+        }
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "Сначала найдите объект разговора",
+        "description": "Кого выбрать? Не ставьте запятые. Уже известно о ком речь? Отделите справку. Затем спросите: местоимение выполняет действие или является объектом?"
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "a screening",
+        "translation": "кинопоказ",
+        "example": "The evening screening starts at seven.",
+        "image": {
+          "src": "/art/film-night/screening.webp",
+          "alt": "В афише один сеанс выделен временем 19:00."
+        }
+      },
+      {
+        "term": "a short film",
+        "translation": "короткометражный фильм",
+        "example": "We’ll show a short film before the feature.",
+        "image": {
+          "src": "/art/film-night/short.webp",
+          "alt": "Короткий отрезок киноплёнки лежит рядом с длинным."
+        }
+      },
+      {
+        "term": "subtitled",
+        "translation": "с субтитрами",
+        "example": "The film is subtitled in English.",
+        "image": {
+          "src": "/art/film-night/subtitled.webp",
+          "alt": "Под кадром фильма видны две строки субтитров."
+        }
+      },
+      {
+        "term": "a seat reservation",
+        "translation": "бронь места",
+        "example": "Do you have a seat reservation for row C?",
+        "image": {
+          "src": "/art/film-night/seat.webp",
+          "alt": "На плане зала выделено забронированное кресло C4."
+        }
+      },
+      {
+        "term": "a venue",
+        "translation": "площадка, место проведения",
+        "example": "The old hall is our venue tonight.",
+        "image": {
+          "src": "/art/film-night/venue.webp",
+          "alt": "Афиша указывает на здание, где состоится показ."
+        }
+      },
+      {
+        "term": "a programme",
+        "translation": "программа мероприятий",
+        "example": "Check the programme for the start time.",
+        "image": {
+          "src": "/art/film-night/programme.webp",
+          "alt": "В программе рядом перечислены фильмы и часы показа."
+        }
+      }
+    ],
+    "free": {
+      "prompt": "Скажите гостю, к какому волонтёру подойти, а потом добавьте справку о названном фильме.",
+      "criteria": "Первая фраза с who без запятых выбирает человека. Вторая называет фильм, отделяет справку двумя запятыми и использует which, а не that.",
+      "example": "Ask the volunteer who has the seating plan. Lantern Street, which has English subtitles, starts at seven."
+    }
   }
 }
