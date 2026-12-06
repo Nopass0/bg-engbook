@@ -778,5 +778,47 @@
       "alt": "Между направляющими под скалкой лежит ровный пласт глины."
     },
     "example": "Roll the clay into a flat slab."
+  },
+  "a tool library": {
+    "image": {
+      "src": "/art/tool-library/library.webp",
+      "alt": "За стойкой проката на полках инструменты с бирками."
+    },
+    "example": "The tool library opens at four."
+  },
+  "a hand drill": {
+    "image": {
+      "src": "/art/tool-library/drill.webp",
+      "alt": "Ручная дрель с патроном и рукояткой лежит на верстаке."
+    },
+    "example": "Is that hand drill available today?"
+  },
+  "a drill bit": {
+    "image": {
+      "src": "/art/tool-library/bit.webp",
+      "alt": "Металлическое сверло с винтовыми канавками рядом с доской."
+    },
+    "example": "This drill bit is for wood."
+  },
+  "a toolbox": {
+    "image": {
+      "src": "/art/tool-library/box.webp",
+      "alt": "Открытый инструментальный ящик с отделениями."
+    },
+    "example": "Please put the bits back in the toolbox."
+  },
+  "a sign-out sheet": {
+    "image": {
+      "src": "/art/tool-library/sheet.webp",
+      "alt": "Лист выдачи с колонками предмет, имя и время возврата."
+    },
+    "example": "Write the return time on the sign-out sheet."
+  },
+  "the return desk": {
+    "image": {
+      "src": "/art/tool-library/desk.webp",
+      "alt": "Дрель и бирка лежат на стойке возврата у часов."
+    },
+    "example": "The return desk closes at six."
   }
 }
