@@ -1,8 +1,10 @@
+import { handoverScenario } from "./handover-scenario";
 import { parcelScenario } from "./parcel-scenario";
 import type { Scenario } from "./model";
 import { hotelScenario } from "./hotel-scenario";
 
 export const scenarios = {
+  "shift-handover": handoverScenario,
   "hotel-after-midnight": hotelScenario,
   "discord-raid": {
     id: "discord-raid",

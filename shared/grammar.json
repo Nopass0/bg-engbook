@@ -1,4 +1,71 @@
 {
+  "shift-handover": {
+    "title": "Передача смены: готово, в ожидании, кто дальше",
+    "rule": "В начале передачи отделите подтверждённый результат от ожидаемого. Назовите следующего ответственного и срок.",
+    "formula": "have/has + already + past participle; haven’t/hasn’t + past participle + yet",
+    "example": "I’ve already finished the stock count.",
+    "example2": "Their reply is overdue: they still haven’t replied.",
+    "negative": "They haven’t replied yet.",
+    "question": "Have they replied yet?",
+    "term": "shift handover",
+    "translation": "передача смены",
+    "memory": "Пересчёт готов → заявка открыта → Алекс подтверждает следующий шаг.",
+    "contrast": "[[I’ve already logged the issue.]] Запись уже создана. [[They haven’t fixed it yet.]] Проблема ещё не решена. [[They still haven’t replied.]] Ответ ожидали раньше.",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "Пересчёт точно завершён. Передайте этот статус коллеге.",
+        "answer": "I’ve already finished the stock count.",
+        "options": [
+          "I’ve already finished the stock count.",
+          "I haven’t finished the stock count yet.",
+          "I’ve already finish the stock count."
+        ]
+      },
+      {
+        "kind": "text",
+        "prompt": "Ответ ожидали к пяти, уже шесть. Вставьте одно слово перед haven’t: They ___ haven’t replied.",
+        "answer": "still"
+      },
+      {
+        "kind": "order",
+        "prompt": "Соберите нейтральный вопрос о статусе ответа.",
+        "answer": "Have they replied yet?",
+        "options": [
+          "yet?",
+          "replied",
+          "Have",
+          "they"
+        ]
+      },
+      {
+        "kind": "match",
+        "prompt": "Соотнесите реплику и статус.",
+        "answer": "I’ve already logged the issue.|They haven’t fixed it yet.|I’ll take over the ticket.",
+        "options": [
+          "I’ll take over the ticket.",
+          "I’ve already logged the issue.",
+          "They haven’t fixed it yet."
+        ],
+        "targets": [
+          "Запись уже сделана",
+          "Решения пока нет",
+          "Я беру задачу"
+        ]
+      },
+      {
+        "kind": "choice",
+        "prompt": "Алекс должен связаться с поддержкой до семи, но пока не подтвердил. Что стоит написать?",
+        "answer": "Could you follow up on ticket 18 before seven?",
+        "options": [
+          "Alex has already closed ticket 18.",
+          "Could you follow up on ticket 18 before seven?",
+          "Support has fixed the card reader."
+        ]
+      }
+    ]
+  },
   "damaged-parcel": {
     "title": "Посылка пришла повреждённой",
     "rule": "Опишите состояние товара, назовите нужное решение и уточните следующий шаг.",

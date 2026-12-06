@@ -39,3 +39,9 @@
 
 - [British Council LearnEnglish: Passives](https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/passives) — пассив меняет фокус сообщения, для прошлого используется `was/were + past participle`.
 - [Cambridge Dictionary: replacement](https://dictionary.cambridge.org/dictionary/english/replacement), [refund](https://dictionary.cambridge.org/dictionary/english/refund) — замена товара и возврат денег различаются. Рассказ, подтверждение заказа, примеры, визуалы и варианты диалога авторские. Условия вымышленного магазина не объясняют правила возврата реальных магазинов.
+
+### Передача смены: готово, в ожидании, кто дальше (B1)
+
+- [British Council: Present perfect with just, yet, still and already](https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/present-perfect-just-yet-still-already): положение наречий и отличие нейтрального ожидания от задержки.
+- [Cambridge English Grammar Today: Already](https://dictionary.cambridge.org/grammar/british-grammar/already): ранний результат; вариант с Past Simple в американском употреблении.
+- Авторская ситуация: передача смены в магазине техники, три разных подтверждения ответственности, вымышленные имена и номер заявки. Нет D3: итоговое сообщение сверяется по открытому образцу локально.
