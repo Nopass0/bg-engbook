@@ -1528,5 +1528,74 @@
         ]
       }
     ]
+  },
+  "rehearsal-habits": {
+    "title": "Репетиция группы: что было привычкой и к чему ещё привыкаешь",
+    "rule": "Разведите три смысла: привычка в прошлом, знакомая практика сейчас и ещё не завершившееся привыкание.",
+    "formula": "used to + verb; be/get used to + noun or verb-ing",
+    "example": "I used to rehearse without a click.",
+    "example2": "I’m used to playing to a click now.",
+    "negative": "I didn’t use to follow a click.",
+    "question": "Did you use to rehearse alone?",
+    "term": "rehearse",
+    "translation": "репетировать",
+    "memory": "Играл раньше → привычно сейчас → ещё осваиваю.",
+    "contrast": "[[I used to rehearse without a click.]] — прошлое. [[I’m used to playing to a click now.]] — уже привычно. [[I’m getting used to starting after four clicks.]] — процесс привыкания.",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "Раньше группа репетировала без клика. Как назвать прошлую привычку?",
+        "answer": "I used to rehearse without a click.",
+        "options": [
+          "I’m used to playing to a click now.",
+          "I used to rehearse without a click.",
+          "I used to rehearsing without a click."
+        ]
+      },
+      {
+        "kind": "text",
+        "prompt": "В учебном письме заполните одно слово: Did you ___ to rehearse alone?",
+        "answer": "use"
+      },
+      {
+        "kind": "order",
+        "prompt": "Соберите фразу «Мне уже привычно играть под клик».",
+        "answer": "I’m used to playing to a click now.",
+        "options": [
+          "a click",
+          "playing",
+          "I’m",
+          "now.",
+          "used to",
+          "to"
+        ]
+      },
+      {
+        "kind": "match",
+        "prompt": "Соотнесите реплику и её смысл.",
+        "answer": "I used to rehearse without a click.|I’m used to playing to a click now.|I’m getting used to starting after four clicks.",
+        "options": [
+          "I’m getting used to starting after four clicks.",
+          "I used to rehearse without a click.",
+          "I’m used to playing to a click now."
+        ],
+        "targets": [
+          "Прежняя привычка",
+          "Уже знакомая практика",
+          "Пока привыкаю"
+        ]
+      },
+      {
+        "kind": "choice",
+        "prompt": "Новая ситуация: вы освоили автобус, но ещё привыкаете к раннему отправлению. Что сказать?",
+        "answer": "I’m getting used to leaving early.",
+        "options": [
+          "I used to leave early.",
+          "I’m getting used to leaving early.",
+          "I’m getting used to leave early."
+        ]
+      }
+    ]
   }
 }
