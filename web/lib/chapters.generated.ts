@@ -320,6 +320,16 @@ export const chapters:ChapterNode[]=[
           "order": 14
         },
         "id": "communication/studio-lost-property"
+      },
+      {
+        "meta": {
+          "title": "Волонтёрская кухня: «даже если» или «хотя»?",
+          "icon": "BookOpen",
+          "tag": "B1",
+          "lesson": "community-kitchen",
+          "order": 15
+        },
+        "id": "communication/community-kitchen"
       }
     ]
   }
@@ -329,6 +339,7 @@ export const pages:Record<string,ComponentType<{id:string}>>={"basics/first-step
 "basics/survival-questions": dynamic(() => import("../chapters/basics/survival-questions")),
 "communication/academic-hedging": dynamic(() => import("../chapters/communication/academic-hedging")),
 "communication/clinic-appointment": dynamic(() => import("../chapters/communication/clinic-appointment")),
+"communication/community-kitchen": dynamic(() => import("../chapters/communication/community-kitchen")),
 "communication/damaged-parcel": dynamic(() => import("../chapters/communication/damaged-parcel")),
 "communication/discord-chat": dynamic(() => import("../chapters/communication/discord-chat")),
 "communication/hotel-late-arrival": dynamic(() => import("../chapters/communication/hotel-late-arrival")),

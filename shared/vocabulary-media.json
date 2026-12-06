@@ -526,5 +526,47 @@
       "alt": "Раскрытая тетрадь с эскизами чашек и жёлтой резинкой."
     },
     "example": "My sketchbook has a yellow elastic band."
+  },
+  "a backup batch": {
+    "image": {
+      "src": "/art/community-kitchen/backup.webp",
+      "alt": "Две кастрюли: первая на раздачу, вторая в запасе."
+    },
+    "example": "We’ve got a backup batch in the kitchen."
+  },
+  "dish up": {
+    "image": {
+      "src": "/art/community-kitchen/dish-up.webp",
+      "alt": "Половник перекладывает порции из кастрюли в ряд мисок."
+    },
+    "example": "Can you dish up the next four portions?"
+  },
+  "set aside a portion": {
+    "image": {
+      "src": "/art/community-kitchen/set-aside.webp",
+      "alt": "Одна отдельная миска отодвинута на полку с биркой Reserved."
+    },
+    "example": "Let’s set aside a portion for the late volunteer."
+  },
+  "a serving tray": {
+    "image": {
+      "src": "/art/community-kitchen/tray.webp",
+      "alt": "Прямоугольный поднос с ручками и тремя мисками."
+    },
+    "example": "Bring an empty serving tray to the counter."
+  },
+  "run short": {
+    "image": {
+      "src": "/art/community-kitchen/run-short.webp",
+      "alt": "На стойке две миски вместо четырёх отмеченных мест."
+    },
+    "example": "We may run short of bowls."
+  },
+  "make do with": {
+    "image": {
+      "src": "/art/community-kitchen/make-do.webp",
+      "alt": "Ряд мисок заменён стаканчиками; раздача продолжается."
+    },
+    "example": "We can make do with cups for now."
   }
 }
