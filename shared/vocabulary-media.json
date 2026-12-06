@@ -400,5 +400,47 @@
       "alt": "На схеме подтверждён именно путь к запланированной лекции."
     },
     "example": "The talk can go ahead indoors."
+  },
+  "closed captions": {
+    "image": {
+      "src": "/art/playtest-feedback/captions.webp",
+      "alt": "Под строкой речи стоит подпись [ALARM], поясняющая звук."
+    },
+    "example": "Turn on closed captions to read sound cues as well as speech."
+  },
+  "remap the controls": {
+    "image": {
+      "src": "/art/playtest-feedback/remap.webp",
+      "alt": "Действие Jump перенесено с клавиши Space на клавишу J."
+    },
+    "example": "Let players remap the controls before the test begins."
+  },
+  "colour cue": {
+    "image": {
+      "src": "/art/playtest-feedback/cue.webp",
+      "alt": "Две цветовые метки дополнены разными формами: треугольником и кругом."
+    },
+    "example": "Don’t rely on a colour cue alone."
+  },
+  "hold to confirm": {
+    "image": {
+      "src": "/art/playtest-feedback/hold.webp",
+      "alt": "Шкала заполняется только пока кнопка удерживается."
+    },
+    "example": "Some players find hold to confirm slower than a single press."
+  },
+  "toggle": {
+    "image": {
+      "src": "/art/playtest-feedback/toggle.webp",
+      "alt": "Переключатель подписан Captions и показан в положениях OFF и ON."
+    },
+    "example": "Use the toggle to turn captions on or off."
+  },
+  "playtest": {
+    "image": {
+      "src": "/art/playtest-feedback/round.webp",
+      "alt": "Три карточки наблюдений рядом с игровым экраном."
+    },
+    "example": "We ran a short playtest with three volunteers."
   }
 }

@@ -2274,5 +2274,121 @@
       "criteria": "Есть отдельное исключение с unless, условие с as long as и действие до возможного события с in case. Из текста понятно, что делать уже сейчас; в придаточных этого задания нет лишнего will.",
       "example": "We’ll meet in the park unless the wind gets stronger. We can use the shelter as long as it’s free. Bring a jacket in case it gets cold."
     }
+  },
+  "playtest-feedback": {
+    "heading": "Что мы хотели изменить и что увидели",
+    "paragraphs": [
+      "В кооперативной игре трое добровольцев проверяют экран выхода. Двое не замечают предупреждение при включённой музыке. Ваша задача: назвать наблюдение без догадок, предложить небольшую правку и не выдавать намерение за уже проверенный эффект.",
+      "В сообщении команде дайте наблюдение первым: [[The alarm was so quiet that two testers missed it.]] Здесь **so quiet that** связывает степень признака и то, что произошло в этом прогоне. Если пока неизвестно, мешала ли именно громкость, безопаснее записать отдельно: [[Two testers missed the alarm.]]",
+      "Дальше сформулируйте цель: [[We added captions so that players could follow the alarm.]] Кто добавил подписи? Команда. Кто должен заметить сигнал? Игроки. Отдельное **players** снимает двусмысленность. В живой речи **that** иногда опускают, но в учебном отчёте его полезно оставить.",
+      "Для краткой цели можно выбрать **to + глагол**: [[We moved the prompt to make it easier to read.]] Если цель предотвращает нежелательное событие, скажите [[We lowered the music so that the warning wouldn’t get buried.]] Не пишите **so that to make**: либо **to make**, либо придаточное с собственным подлежащим.",
+      "Изолируйте одну переменную: если одновременно сделать предупреждение громче, ярче и длиннее, будет трудно объяснить, какая правка помогла. Сначала попросите трёх добровольцев повторить один маршрут, затем запишите наблюдение отдельно от предложения.",
+      "В памятке нет жёсткого правила «so that всегда цель»: оно может вводить и следствие. В этой главе намерение ясно из контекста, а учебный контраст для уже наблюдавшегося эффекта построен на форме **so quiet that**."
+    ],
+    "patterns": [
+      {
+        "label": "To + глагол: коротко назвать цель",
+        "example": "We moved the prompt to make it easier to read.",
+        "explanation": "Обычно так добавляют короткую цель к действию: [[We ran a second test to check the prompt.]] Кто проверял? Те же we. Не путайте это с обещанием результата.",
+        "image": {
+          "src": "/art/playtest-feedback/purpose.webp",
+          "alt": "Стрелка идёт от передвинутой подсказки к намеченной цели: более читаемому тексту."
+        }
+      },
+      {
+        "label": "So that + кто + действие: для кого делаем правку",
+        "example": "We added captions so that players could follow the alarm.",
+        "explanation": "Действуем **we**, заметить сигнал должны **players**. Поэтому после **so that** идёт своё подлежащее. [[We added captions to follow the alarm.]] скорее звучит так, будто следить за сигналом нужно нам.",
+        "image": {
+          "src": "/art/playtest-feedback/audience.webp",
+          "alt": "Слева команда добавляет подписи; справа другой субъект, игрок, замечает сигнал."
+        }
+      },
+      {
+        "label": "So + признак + that: степень и результат",
+        "example": "The alarm was so quiet that two testers missed it.",
+        "explanation": "**So quiet** описывает степень, а после **that** идёт следствие: двое действительно не заметили сигнал в этом прогоне. Это не утверждение обо всех игроках.",
+        "image": {
+          "src": "/art/playtest-feedback/result.webp",
+          "alt": "Тихая звуковая волна ведёт к двум отмеченным пропускам из трёх тестов."
+        }
+      },
+      {
+        "label": "So that … wouldn’t: предотвратить возможную проблему",
+        "example": "We lowered the music so that the warning wouldn’t get buried.",
+        "explanation": "Это цель в прошедшем контексте. **Wouldn’t get buried** значит, что сигнал не должен был потеряться на фоне музыки. Формулировка не доказывает, что после правки его уже услышали.",
+        "image": {
+          "src": "/art/playtest-feedback/prevent.webp",
+          "alt": "Музыкальная полоса убавлена, звуковая метка сигнала остаётся отдельной."
+        }
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "Наблюдение ≠ цель",
+        "description": "Цель: **to / so that**. Степень + наблюдавшееся следствие: **so … that**. До повторного прогона не выдавайте цель за результат."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "closed captions",
+        "translation": "субтитры с обозначениями звуков",
+        "example": "Turn on closed captions to read sound cues as well as speech.",
+        "image": {
+          "src": "/art/playtest-feedback/captions.webp",
+          "alt": "Под строкой речи стоит подпись [ALARM], поясняющая звук."
+        }
+      },
+      {
+        "term": "remap the controls",
+        "translation": "переназначить управление",
+        "example": "Let players remap the controls before the test begins.",
+        "image": {
+          "src": "/art/playtest-feedback/remap.webp",
+          "alt": "Действие Jump перенесено с клавиши Space на клавишу J."
+        }
+      },
+      {
+        "term": "colour cue",
+        "translation": "цветовая подсказка (американское написание: color cue)",
+        "example": "Don’t rely on a colour cue alone.",
+        "image": {
+          "src": "/art/playtest-feedback/cue.webp",
+          "alt": "Две цветовые метки дополнены разными формами: треугольником и кругом."
+        }
+      },
+      {
+        "term": "hold to confirm",
+        "translation": "удерживать кнопку для подтверждения",
+        "example": "Some players find hold to confirm slower than a single press.",
+        "image": {
+          "src": "/art/playtest-feedback/hold.webp",
+          "alt": "Шкала заполняется только пока кнопка удерживается."
+        }
+      },
+      {
+        "term": "toggle",
+        "translation": "переключатель; переключить",
+        "example": "Use the toggle to turn captions on or off.",
+        "image": {
+          "src": "/art/playtest-feedback/toggle.webp",
+          "alt": "Переключатель подписан Captions и показан в положениях OFF и ON."
+        }
+      },
+      {
+        "term": "playtest",
+        "translation": "плейтест; тестировать игру с игроками",
+        "example": "We ran a short playtest with three volunteers.",
+        "image": {
+          "src": "/art/playtest-feedback/round.webp",
+          "alt": "Три карточки наблюдений рядом с игровым экраном."
+        }
+      }
+    ],
+    "free": {
+      "prompt": "Напишите коллеге три строки про экран выбора уровня: один наблюдавшийся результат, одна цель правки и что именно проверить ещё раз.",
+      "criteria": "В наблюдении есть видимый эффект и контекст. Цель отделена от результата и не обещает, что проблема уже решена. Следующий тест описан конкретно.",
+      "example": "The level names were so small that two testers skipped them. We increased the font size so that players could read the names from the sofa. Let’s ask the same two testers to pick a level again."
+    }
   }
 }
