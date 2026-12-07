@@ -420,6 +420,16 @@ export const chapters:ChapterNode[]=[
           "order": 24
         },
         "id": "communication/event-radio"
+      },
+      {
+        "meta": {
+          "title": "Монитор с рук: would rather и would prefer",
+          "icon": "BookOpen",
+          "tag": "B2",
+          "lesson": "monitor-swap",
+          "order": 25
+        },
+        "id": "communication/monitor-swap"
       }
     ]
   }
@@ -439,6 +449,7 @@ export const pages:Record<string,ComponentType<{id:string}>>={"basics/first-step
 "communication/lantern-trail": dynamic(() => import("../chapters/communication/lantern-trail")),
 "communication/library-renewal": dynamic(() => import("../chapters/communication/library-renewal")),
 "communication/linking-ideas": dynamic(() => import("../chapters/communication/linking-ideas")),
+"communication/monitor-swap": dynamic(() => import("../chapters/communication/monitor-swap")),
 "communication/mural-planning": dynamic(() => import("../chapters/communication/mural-planning")),
 "communication/museum-source-check": dynamic(() => import("../chapters/communication/museum-source-check")),
 "communication/observatory-night": dynamic(() => import("../chapters/communication/observatory-night")),

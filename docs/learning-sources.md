@@ -168,3 +168,13 @@
 Различие say/tell и адресат сверены с
 [Cambridge Grammar: Say or tell?](https://dictionary.cambridge.org/grammar/british-grammar/say-and-tell).
 Урок факультативный, не меняет обязательный маршрут.
+
+### Монитор с рук: would rather и would prefer (B2)
+
+Результат: выразить практическое предпочтение, различить своего и другого
+исполнителя и аккуратно попросить о проверке, не обещая покупку.
+Опора: местоимения, базовая и прошедшая формы. Сюжет, задания и примеры авторские.
+Формы, отрицание и смена подлежащего сверены с
+[Cambridge Grammar: Would rather](https://dictionary.cambridge.org/grammar/british-grammar/would-rather)
+и [Cambridge Grammar: Prefer](https://dictionary.cambridge.org/grammar/british-grammar/prefer).
+Урок факультативный; обязательные этапы не переставляются.
