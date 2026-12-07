@@ -2550,5 +2550,71 @@
         ]
       }
     ]
+  },
+  "monitor-swap": {
+    "title": "Монитор с рук: would rather и would prefer",
+    "rule": "Сначала решите, кто действует. У одного исполнителя после rather базовый глагол без to, у другого исполнителя своё подлежащее и прошедшая форма для предпочтения на сейчас или потом. После prefer с одним исполнителем используется to.",
+    "formula": "would rather + verb · would rather + person + past simple · would prefer + to-infinitive",
+    "example": "I’d rather test it in person.",
+    "example2": "I’d rather you sent me a video first.",
+    "negative": "I’d rather you didn’t pack it yet.",
+    "question": "Would you rather test it today or collect it tomorrow?",
+    "term": "a dead pixel",
+    "translation": "битый пиксель",
+    "memory": "Сменился исполнитель? После rather назовите его и используйте прошедшую форму.",
+    "contrast": "[[I’d rather test it.]] Проверю я. [[I’d rather you tested it.]] Хочу, чтобы проверили вы.",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "Вы хотите сами проверить экран на месте. Выберите фразу с rather.",
+        "answer": "I’d rather test it in person.",
+        "options": [
+          "I’d rather to test it in person.",
+          "I’d rather test it in person.",
+          "I’d rather you tested it in person."
+        ]
+      },
+      {
+        "kind": "text",
+        "prompt": "Попросите продавца сначала прислать видео. Вставьте прошедшую форму send: I’d rather you ___ me a video first.",
+        "answer": "sent"
+      },
+      {
+        "kind": "order",
+        "prompt": "Соберите фразу «Я бы предпочёл забрать его завтра» с prefer.",
+        "answer": "I’d prefer to collect it tomorrow.",
+        "options": [
+          "it tomorrow.",
+          "I’d prefer",
+          "to collect"
+        ]
+      },
+      {
+        "kind": "match",
+        "prompt": "Сопоставьте реплики с намерением.",
+        "answer": "I’d rather you sent me a video first.|I’d rather you didn’t pack it yet.|I’d rather test it in person.",
+        "options": [
+          "I’d rather test it in person.",
+          "I’d rather you didn’t pack it yet.",
+          "I’d rather you sent me a video first."
+        ],
+        "targets": [
+          "Пусть продавец сначала пришлёт видео",
+          "Пусть продавец пока не упаковывает",
+          "Хочу сам проверить лично"
+        ]
+      },
+      {
+        "kind": "choice",
+        "prompt": "Новый пример: вы сами не хотите обещать покупку до проверки.",
+        "answer": "I’d rather not commit before the test.",
+        "options": [
+          "I’d rather not commit before the test.",
+          "I’d rather not to commit before the test.",
+          "I’d rather you didn’t commit before the test."
+        ]
+      }
+    ]
   }
 }

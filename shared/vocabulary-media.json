@@ -946,5 +946,47 @@
       "alt": "Волонтёр поднимает раскрытую ладонь, коллега видит её через площадку."
     },
     "example": "Use a hand signal if you can’t hear me."
+  },
+  "a dead pixel": {
+    "example": "Is that a dead pixel or just a speck of dust?",
+    "image": {
+      "src": "/art/monitor-swap/pixel.webp",
+      "alt": "В увеличенном фрагменте экрана одна точка остаётся тёмной."
+    }
+  },
+  "a power brick": {
+    "example": "Does the monitor come with its power brick?",
+    "image": {
+      "src": "/art/monitor-swap/power.webp",
+      "alt": "Внешний блок питания на проводе между розеткой и монитором."
+    }
+  },
+  "an adjustable stand": {
+    "example": "An adjustable stand lets me raise the screen.",
+    "image": {
+      "src": "/art/monitor-swap/stand.webp",
+      "alt": "Стрелки показывают изменение высоты экрана на подставке."
+    }
+  },
+  "an input port": {
+    "example": "Which input port did you use for the test?",
+    "image": {
+      "src": "/art/monitor-swap/port.webp",
+      "alt": "На задней панели выделен входной разъём для сигнала."
+    }
+  },
+  "a test pattern": {
+    "example": "Could you put up a solid grey test pattern?",
+    "image": {
+      "src": "/art/monitor-swap/pattern.webp",
+      "alt": "На экране чередуются однотонные и шахматные тестовые поля."
+    }
+  },
+  "to pick it up": {
+    "example": "I can pick it up after work.",
+    "image": {
+      "src": "/art/monitor-swap/pickup.webp",
+      "alt": "Покупатель забирает упакованный монитор со стойки."
+    }
   }
 }

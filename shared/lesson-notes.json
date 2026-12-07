@@ -3775,5 +3775,120 @@
       "criteria": "Первую просьбу передайте через asked me to, вторую инструкцию через told me not to. Не подменяйте действие сообщением о том, что вход уже закрыт.",
       "example": "Noor asked me to check the wristbands. She told me not to open the side entrance."
     }
+  },
+  "monitor-swap": {
+    "heading": "Кто будет проверять экран?",
+    "paragraphs": [
+      "На встрече продавец может включить монитор сейчас, а доставку предлагает завтра. Вы хотите сверить экран на однотонном фоне и понять, входит ли в комплект блок питания.",
+      "[[I’d rather test it in person.]] Говорящий сам будет проверять. После **rather** идёт **test**, без **to**. Если выбираете между двумя своими действиями, можно уточнить: [[I’d rather test it than buy it unseen.]]",
+      "[[I’d rather you sent me a video first.]] Автор предпочтения — я, исполнитель — продавец. **Sent** в этой конструкции не делает событие прошлым: ролик пока только просят.",
+      "Отрицание меняет место вместе с исполнителем: [[I’d rather not pay before a test.]] Платить буду я. [[I’d rather you didn’t pack it yet.]] Упаковываете вы.",
+      "С **prefer** проще показать контраст на одинаковом намерении: [[I’d prefer to collect it tomorrow.]] Не копируйте **to** из **prefer** в **rather**. И не принимайте выраженное предпочтение за подтверждённую покупку: отдельно договоритесь о проверке и встрече."
+    ],
+    "patterns": [
+      {
+        "label": "Моё действие",
+        "example": "I’d rather test it in person.",
+        "explanation": "**Would rather + базовый глагол**: предпочитаю сам проверить монитор. Перед **test** нет **to**.",
+        "image": {
+          "src": "/art/monitor-swap/self.webp",
+          "alt": "Покупатель выбирает личную проверку, не доставку."
+        }
+      },
+      {
+        "label": "Действие собеседника",
+        "example": "I’d rather you sent me a video first.",
+        "explanation": "**Would rather + другой исполнитель + прошедшая форма**: **you sent**, хотя речь о ролике, который ещё только хотят получить.",
+        "image": {
+          "src": "/art/monitor-swap/other.webp",
+          "alt": "От продавца к покупателю идёт видео ещё не выполненной проверки."
+        }
+      },
+      {
+        "label": "Отрицание",
+        "example": "I’d rather you didn’t pack it yet.",
+        "explanation": "Если действует другой человек, **didn’t** стоит во второй части. Если говорящий сам не хочет что-то делать: [[I’d rather not pay before the test.]]",
+        "image": {
+          "src": "/art/monitor-swap/negative.webp",
+          "alt": "По просьбе покупателя монитор остаётся на столе, коробку пока не закрывают."
+        }
+      },
+      {
+        "label": "Вариант с prefer",
+        "example": "I’d prefer to collect it tomorrow.",
+        "explanation": "После **would prefer** с действием того же говорящего используем **to + глагол**. Сравните: [[I’d rather collect it tomorrow.]] Намерение одинаковое, конструкция разная.",
+        "image": {
+          "src": "/art/monitor-swap/prefer.webp",
+          "alt": "Два варианта выражения ведут к одному и тому же завтрашнему получению."
+        }
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "a dead pixel",
+        "translation": "битый пиксель",
+        "example": "Is that a dead pixel or just a speck of dust?",
+        "image": {
+          "src": "/art/monitor-swap/pixel.webp",
+          "alt": "В увеличенном фрагменте экрана одна точка остаётся тёмной."
+        }
+      },
+      {
+        "term": "a power brick",
+        "translation": "внешний блок питания",
+        "example": "Does the monitor come with its power brick?",
+        "image": {
+          "src": "/art/monitor-swap/power.webp",
+          "alt": "Внешний блок питания на проводе между розеткой и монитором."
+        }
+      },
+      {
+        "term": "an adjustable stand",
+        "translation": "регулируемая подставка",
+        "example": "An adjustable stand lets me raise the screen.",
+        "image": {
+          "src": "/art/monitor-swap/stand.webp",
+          "alt": "Стрелки показывают изменение высоты экрана на подставке."
+        }
+      },
+      {
+        "term": "an input port",
+        "translation": "входной разъём",
+        "example": "Which input port did you use for the test?",
+        "image": {
+          "src": "/art/monitor-swap/port.webp",
+          "alt": "На задней панели выделен входной разъём для сигнала."
+        }
+      },
+      {
+        "term": "a test pattern",
+        "translation": "тестовое изображение",
+        "example": "Could you put up a solid grey test pattern?",
+        "image": {
+          "src": "/art/monitor-swap/pattern.webp",
+          "alt": "На экране чередуются однотонные и шахматные тестовые поля."
+        }
+      },
+      {
+        "term": "to pick it up",
+        "translation": "забрать покупку лично",
+        "example": "I can pick it up after work.",
+        "image": {
+          "src": "/art/monitor-swap/pickup.webp",
+          "alt": "Покупатель забирает упакованный монитор со стойки."
+        }
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "Сначала исполнитель",
+        "description": "Я действую: rather test. Вы действуете: rather you tested. С prefer в первом случае: prefer to test."
+      }
+    ],
+    "free": {
+      "prompt": "Попросите продавца сначала показать однотонное тестовое изображение. Затем скажите, что сами предпочитаете не решать до проверки.",
+      "criteria": "В первой фразе назовите продавца через you и поставьте прошедшую форму после would rather. Во второй используйте not + базовый глагол. Не обещайте купить монитор.",
+      "example": "I’d rather you showed me a solid test pattern first. I’d rather not decide before the test."
+    }
   }
 }
