@@ -1030,5 +1030,47 @@
       "alt": "Посетитель уходит с той же сумкой обратно к дому, не оставляя её у ворот."
     },
     "example": "I’ll take it back home if it isn’t accepted here."
+  },
+  "a record sleeve": {
+    "image": {
+      "src": "/art/record-fair/sleeve.webp",
+      "alt": "Полукруг пластинки выходит из квадратного конверта с загнутым углом."
+    },
+    "example": "The record sleeve has a small crease."
+  },
+  "a listening station": {
+    "image": {
+      "src": "/art/record-fair/station.webp",
+      "alt": "Отдельный стол с проигрывателем и парой наушников предназначен для прослушивания."
+    },
+    "example": "Is there a free listening station?"
+  },
+  "a turntable": {
+    "image": {
+      "src": "/art/record-fair/turntable.webp",
+      "alt": "Круглый диск и тонарм выделены на корпусе проигрывателя."
+    },
+    "example": "Could we try it on that turntable?"
+  },
+  "a pressing": {
+    "image": {
+      "src": "/art/record-fair/pressing.webp",
+      "alt": "Два диска одного альбома отмечены как разные издания."
+    },
+    "example": "This pressing sounds different from the one I heard yesterday."
+  },
+  "a hairline scratch": {
+    "image": {
+      "src": "/art/record-fair/scratch.webp",
+      "alt": "В увеличенном круге на краю диска видна тонкая линия поперёк дорожек."
+    },
+    "example": "I can see a hairline scratch near the edge."
+  },
+  "to skip a track": {
+    "image": {
+      "src": "/art/record-fair/skip.webp",
+      "alt": "Маркер перескакивает со второй композиции на третью."
+    },
+    "example": "Let’s skip a track and start with the next one."
   }
 }

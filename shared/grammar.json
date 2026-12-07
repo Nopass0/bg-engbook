@@ -2683,5 +2683,71 @@
         ]
       }
     ]
+  },
+  "record-fair": {
+    "title": "На ярмарке пластинок: So do I и Neither can I",
+    "rule": "Согласие с утверждением: so + вспомогательный глагол + подлежащее. Согласие с отрицанием: neither + утвердительный вспомогательный глагол + подлежащее. Используйте вспомогательный глагол исходной реплики или do/did для простых форм.",
+    "formula": "so + do / am / did / can + I · neither + do / am / did / can + I",
+    "example": "So do I.",
+    "example2": "Neither can I.",
+    "negative": "I can’t stay after six.",
+    "question": "Shall we listen to one track each?",
+    "term": "a record sleeve",
+    "translation": "конверт пластинки",
+    "memory": "Сначала знак, потом вспомогательный глагол, потом I: So did I. Neither can I.",
+    "contrast": "[[I can stay.]] → [[So can I.]] [[I can’t stay.]] → [[Neither can I.]]",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "Друг говорит I listen to jazz on Sundays. Вы тоже. Как ответить?",
+        "answer": "So do I.",
+        "options": [
+          "So am I.",
+          "So do I.",
+          "Neither do I."
+        ]
+      },
+      {
+        "kind": "text",
+        "prompt": "На I heard that album yesterday ответьте So ___ I. Вставьте вспомогательный глагол.",
+        "answer": "did"
+      },
+      {
+        "kind": "order",
+        "prompt": "Оба не могут остаться. Соберите короткое согласие с neither.",
+        "answer": "Neither can I.",
+        "options": [
+          "I.",
+          "Neither",
+          "can"
+        ]
+      },
+      {
+        "kind": "match",
+        "prompt": "Подберите ответ к каждой исходной реплике.",
+        "answer": "So am I.|Neither can I.|So do I.",
+        "options": [
+          "So do I.",
+          "Neither can I.",
+          "So am I."
+        ],
+        "targets": [
+          "I’m looking for a used pressing.",
+          "I can’t wait after six.",
+          "I listen to jazz at home."
+        ]
+      },
+      {
+        "kind": "choice",
+        "prompt": "В другом контексте: I don’t drive at night. Вы тоже не водите по ночам.",
+        "answer": "Neither do I.",
+        "options": [
+          "Neither don’t I.",
+          "So do I.",
+          "Neither do I."
+        ]
+      }
+    ]
   }
 }

@@ -440,6 +440,16 @@ export const chapters:ChapterNode[]=[
           "order": 26
         },
         "id": "communication/recycling-dropoff"
+      },
+      {
+        "meta": {
+          "title": "На ярмарке пластинок: So do I и Neither can I",
+          "icon": "BookOpen",
+          "tag": "B1",
+          "lesson": "record-fair",
+          "order": 27
+        },
+        "id": "communication/record-fair"
       }
     ]
   }
@@ -466,6 +476,7 @@ export const pages:Record<string,ComponentType<{id:string}>>={"basics/first-step
 "communication/photo-walk": dynamic(() => import("../chapters/communication/photo-walk")),
 "communication/playtest-feedback": dynamic(() => import("../chapters/communication/playtest-feedback")),
 "communication/print-desk": dynamic(() => import("../chapters/communication/print-desk")),
+"communication/record-fair": dynamic(() => import("../chapters/communication/record-fair")),
 "communication/recycling-dropoff": dynamic(() => import("../chapters/communication/recycling-dropoff")),
 "communication/register-and-nuance": dynamic(() => import("../chapters/communication/register-and-nuance")),
 "communication/rehearsal-habits": dynamic(() => import("../chapters/communication/rehearsal-habits")),

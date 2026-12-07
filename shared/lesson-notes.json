@@ -4005,5 +4005,120 @@
       "criteria": "Первая реплика использует mind + -ing, вторая if I + прошедшую форму. Ответ не ограничен Yes/No: по нему ясно, можно ли оставить пакет и что делать, если нельзя.",
       "example": "Would you mind showing me the paper bay? Would you mind if I left this bag here for a moment? I’m afraid you can’t leave it here. You can keep it with you while I check."
     }
+  },
+  "record-fair": {
+    "heading": "Совпало мнение? Подберите вспомогательный глагол",
+    "paragraphs": [
+      "На ярмарке винила вы выбираете пластинку вместе. Одному нравится джаз, оба могут остаться ненадолго. Короткий ответ показывает, что совпадает именно предпочтение, опыт или ограничение; предложение о покупке нужно озвучить отдельно.",
+      "[[I listen to jazz at home.]] — [[So do I.]] У **listen** нет своего вспомогательного глагола в утвердительном настоящем, поэтому берём **do**. Прошлое [[I heard it yesterday.]] — [[So did I.]]",
+      "[[I’m looking for a used pressing.]] — [[So am I.]] Здесь **am** уже есть. Если в исходной фразе есть **can**, берите **can**: [[I can listen now.]] — [[So can I.]]",
+      "[[I can’t stay after six.]] — [[Neither can I.]] Оба не могут остаться. В полном разговорном варианте порядок обычный: [[I can’t either.]] Не соединяйте **neither** с **can’t** в этом шаблоне.",
+      "Обратите внимание на места слов: [[So do I.]] значит «Я тоже», но [[So you do.]] в подходящем контексте подтверждает, что **вы** это делаете. Если вкусы не совпадают, не соглашайтесь из вежливости: [[I usually listen to soul instead. Shall we try one track each?]]"
+    ],
+    "patterns": [
+      {
+        "label": "Положительная привычка",
+        "example": "So do I.",
+        "explanation": "[[I listen to jazz at home.]] Обычное действие в present simple: **so + do + I**. Не повторяем **listen**.",
+        "image": {
+          "src": "/art/record-fair/habit.webp",
+          "alt": "Две полки с джазовыми пластинками и стрелка от listen к do."
+        }
+      },
+      {
+        "label": "Состояние с be",
+        "example": "So am I.",
+        "explanation": "[[I’m looking for a used pressing.]] В исходной реплике уже есть **am**. Мы сохраняем **be**, а не добавляем **do**.",
+        "image": {
+          "src": "/art/record-fair/state.webp",
+          "alt": "Два посетителя одновременно ищут подержанную пластинку; на ответе выделено am."
+        }
+      },
+      {
+        "label": "Общее ограничение",
+        "example": "Neither can I.",
+        "explanation": "[[I can’t stay after six.]] **Neither** уже несёт отрицание: после него **can**, не **can’t**. Можно сказать и [[I can’t either.]]",
+        "image": {
+          "src": "/art/record-fair/limit.webp",
+          "alt": "Оба посетителя отмечают один и тот же предел времени; знак минус остаётся в neither."
+        }
+      },
+      {
+        "label": "Совпадение в прошлом",
+        "example": "So did I.",
+        "explanation": "[[I heard that album yesterday.]] Прошлое действие без отдельного вспомогательного глагола: **so + did + I**, не **so do I**.",
+        "image": {
+          "src": "/art/record-fair/past.webp",
+          "alt": "Календарь показывает вчерашний день; две реплики соединены маркером did."
+        }
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "a record sleeve",
+        "translation": "конверт пластинки",
+        "example": "The record sleeve has a small crease.",
+        "image": {
+          "src": "/art/record-fair/sleeve.webp",
+          "alt": "Полукруг пластинки выходит из квадратного конверта с загнутым углом."
+        }
+      },
+      {
+        "term": "a listening station",
+        "translation": "место для прослушивания",
+        "example": "Is there a free listening station?",
+        "image": {
+          "src": "/art/record-fair/station.webp",
+          "alt": "Отдельный стол с проигрывателем и парой наушников предназначен для прослушивания."
+        }
+      },
+      {
+        "term": "a turntable",
+        "translation": "проигрыватель пластинок",
+        "example": "Could we try it on that turntable?",
+        "image": {
+          "src": "/art/record-fair/turntable.webp",
+          "alt": "Круглый диск и тонарм выделены на корпусе проигрывателя."
+        }
+      },
+      {
+        "term": "a pressing",
+        "translation": "тираж / издание на виниле",
+        "example": "This pressing sounds different from the one I heard yesterday.",
+        "image": {
+          "src": "/art/record-fair/pressing.webp",
+          "alt": "Два диска одного альбома отмечены как разные издания."
+        }
+      },
+      {
+        "term": "a hairline scratch",
+        "translation": "тонкая царапина",
+        "example": "I can see a hairline scratch near the edge.",
+        "image": {
+          "src": "/art/record-fair/scratch.webp",
+          "alt": "В увеличенном круге на краю диска видна тонкая линия поперёк дорожек."
+        }
+      },
+      {
+        "term": "to skip a track",
+        "translation": "пропустить композицию",
+        "example": "Let’s skip a track and start with the next one.",
+        "image": {
+          "src": "/art/record-fair/skip.webp",
+          "alt": "Маркер перескакивает со второй композиции на третью."
+        }
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "Плюс или минус? Затем глагол",
+        "description": "Утверждение → so, отрицание → neither. Вспомните do/did, be или can; затем назовите себя: I."
+      }
+    ],
+    "free": {
+      "prompt": "Друг говорит: «Вчера я слышал этот альбом» и «Я не могу остаться после шести». Согласитесь с обеими репликами, затем предложите один следующий шаг без обязательства купить пластинку.",
+      "criteria": "В первом ответе so + did + I; во втором neither + can + I или I can’t either. Разделите совпадение и предложение. Не подтверждайте покупку, которой не было.",
+      "example": "So did I. Neither can I. Let’s listen to one track now and decide later."
+    }
   }
 }
