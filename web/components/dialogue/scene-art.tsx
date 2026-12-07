@@ -22,6 +22,7 @@ export function SceneArt({ variant }: { variant: Scenario["visual"] }) {
   if (variant === "mural") return <img className={styles.art} width="360" height="160" src="/art/mural-planning/cover.webp" alt="Эскиз птицы и образцы краски у кирпичной стены." />;
   if (variant === "print") return <img className={styles.art} width="360" height="160" src="/art/print-desk/desk.webp" alt="Рядом с экраном предпросмотра стоит библиотечный принтер." />;
   if (variant === "lantern") return <img className={styles.art} width="360" height="160" src="/art/lantern-trail/table.webp" alt="Фишки и карточки на столе рядом с картой реки." />;
+  if (variant === "recycling") return <img className={styles.art} width="360" height="160" src="/art/recycling-dropoff/yard.webp" alt="У стойки пункта приёма стоят рядом отсек для картона и контейнер для смешанного сырья." />;
   if (variant === "monitor") return <img className={styles.art} width="360" height="160" src="/art/monitor-swap/desk.webp" alt="Продавец и покупатель у включённого монитора." />;
   if (variant === "radio") return <img className={styles.art} width="360" height="160" src="/art/event-radio/desk.webp" alt="Волонтёры у палатки с рацией и браслетами." />;
   if (variant === "wardrobe") return <img className={styles.art} width="360" height="160" src="/art/wardrobe-fitting/table.webp" alt="На столе театрального ателье лежит сценическая куртка, рядом лист заказа." />;

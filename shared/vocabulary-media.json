@@ -988,5 +988,47 @@
       "src": "/art/monitor-swap/pickup.webp",
       "alt": "Покупатель забирает упакованный монитор со стойки."
     }
+  },
+  "a drop-off point": {
+    "image": {
+      "src": "/art/recycling-dropoff/dropoff.webp",
+      "alt": "У входной вывески с пиктограммой контейнера посетитель несёт коробку к стойке."
+    },
+    "example": "Is there a drop-off point near the station?"
+  },
+  "a sorting bay": {
+    "image": {
+      "src": "/art/recycling-dropoff/bay.webp",
+      "alt": "Два отсека разделены перегородкой; картон виден только в одном."
+    },
+    "example": "Which sorting bay is for cardboard?"
+  },
+  "mixed recycling": {
+    "image": {
+      "src": "/art/recycling-dropoff/mixed.webp",
+      "alt": "В одном контейнере рядом лежат бумага, банка и бутылка; это пример, а не список приёма."
+    },
+    "example": "The sign says mixed recycling, but let’s check what it accepts."
+  },
+  "to flatten a box": {
+    "image": {
+      "src": "/art/recycling-dropoff/flatten.webp",
+      "alt": "Открытая коробка слева и плоский сложенный картон справа показывают действие."
+    },
+    "example": "I can flatten the box before I put it in."
+  },
+  "a collection slot": {
+    "image": {
+      "src": "/art/recycling-dropoff/slot.webp",
+      "alt": "Широкая коробка не проходит в узкую щель под крышкой."
+    },
+    "example": "The collection slot is too narrow for the box."
+  },
+  "to take it back home": {
+    "image": {
+      "src": "/art/recycling-dropoff/back-home.webp",
+      "alt": "Посетитель уходит с той же сумкой обратно к дому, не оставляя её у ворот."
+    },
+    "example": "I’ll take it back home if it isn’t accepted here."
   }
 }

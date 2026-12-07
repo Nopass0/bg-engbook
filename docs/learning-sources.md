@@ -178,3 +178,16 @@
 [Cambridge Grammar: Would rather](https://dictionary.cambridge.org/grammar/british-grammar/would-rather)
 и [Cambridge Grammar: Prefer](https://dictionary.cambridge.org/grammar/british-grammar/prefer).
 Урок факультативный; обязательные этапы не переставляются.
+
+### В пункте переработки: Would you mind…? (B1)
+
+- Результат: ученик различает просьбу к другому человеку и разрешение
+  для себя, а также отвечает на вопрос с mind без двусмысленного yes/no.
+  Опора: формы на -ing, простое прошедшее и базовый вопрос с can.
+- [Cambridge Grammar: Mind](https://dictionary.cambridge.org/grammar/british-grammar/mind)
+  для противопоставления `mind + -ing`, `would you mind if I + past`
+  и ответа без возражения; [British Council: Permission](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/permission)
+  для контраста ответа на `Can I…?`.
+- Маршрут и правила пункта вымышлены. В реальности материалы принимают по
+  местным правилам. Урок факультативный; открытое задание сверяется локально,
+  серверный тест не переставляет обязательные этапы.

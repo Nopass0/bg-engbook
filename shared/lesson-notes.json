@@ -3890,5 +3890,120 @@
       "criteria": "В первой фразе назовите продавца через you и поставьте прошедшую форму после would rather. Во второй используйте not + базовый глагол. Не обещайте купить монитор.",
       "example": "I’d rather you showed me a solid test pattern first. I’d rather not decide before the test."
     }
+  },
+  "recycling-dropoff": {
+    "heading": "Кто действует и что значит No?",
+    "paragraphs": [
+      "Вы в вымышленном пункте приёма. На вывеске есть два отсека, но неясно, куда отнести картон и разрешено ли пройти за стойку. Не угадывайте местные правила: уточните материал и место.",
+      "[[Would you mind showing me the cardboard bay?]] Вы просите, чтобы **сотрудник показал** отсек. После **mind** непосредственно следует **showing**. Более короткий вариант: [[Could you show me the cardboard bay?]] В нём **show** без **-ing**.",
+      "[[Would you mind if I left the box here?]] Здесь действуете **вы**: **if I left**. Прошедшая форма смягчает просьбу, а не переносит её во вчера. Ошибка: [[Would you mind if I to leave it here?]] Поправка: [[Would you mind if I left it here?]]",
+      "На вопрос с **mind** ответ [[No, not at all. Go ahead.]] означает «Совсем не против, пожалуйста». В ответ на [[Can I leave it here?]] полярность другая: [[Yes, go ahead.]] В шумном месте понятнее сказать **Go ahead** или назвать ограничение целой фразой.",
+      "Отделяйте разрешение от догадки: [[I’m afraid this bay is closed. Please use the one by the gate.]] Это не запрет сдавать картон вообще. Если подходящий отсек не подтверждён, уточните у сотрудника или унесите предмет с собой."
+    ],
+    "patterns": [
+      {
+        "label": "Просьба к сотруднику",
+        "example": "Would you mind showing me the cardboard bay?",
+        "explanation": "После **Would you mind** ставим **-ing**, если просим действовать собеседника: **showing**, не **to show**. Вопрос относится к действию сейчас.",
+        "image": {
+          "src": "/art/recycling-dropoff/ask-staff.webp",
+          "alt": "Бирюзовая стрелка ведёт от вопроса посетителя к жесту сотрудника, указывающему на контейнер."
+        }
+      },
+      {
+        "label": "Разрешение для себя",
+        "example": "Would you mind if I left the box here?",
+        "explanation": "После **if I** называем своё действие прошедшей формой **left**. Коробку вы хотите оставить сейчас, не вчера.",
+        "image": {
+          "src": "/art/recycling-dropoff/ask-self.webp",
+          "alt": "Посетитель держит коробку над площадкой и ждёт разрешения; сотрудник не берёт коробку."
+        }
+      },
+      {
+        "label": "Согласие без двусмысленности",
+        "example": "No, not at all. Go ahead.",
+        "explanation": "**No** отвечает на «Вы не против?», а не на действие. **Go ahead** снимает двусмысленность: действие разрешено.",
+        "image": {
+          "src": "/art/recycling-dropoff/permission.webp",
+          "alt": "Сотрудник открывает проход: отрицание возражения означает, что пройти можно."
+        }
+      },
+      {
+        "label": "Отказ с альтернативой",
+        "example": "I’m afraid that bay is closed. You can use the one by the gate.",
+        "explanation": "Вместо голого **Yes** в ответ на mind назовите ограничение, а потом разрешённый вариант. **The one** здесь обозначает другой отсек.",
+        "image": {
+          "src": "/art/recycling-dropoff/alternative.webp",
+          "alt": "На одном отсеке висит закрывающая табличка, стрелка ведёт к открытому отсеку у ворот."
+        }
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "a drop-off point",
+        "translation": "пункт приёма",
+        "example": "Is there a drop-off point near the station?",
+        "image": {
+          "src": "/art/recycling-dropoff/dropoff.webp",
+          "alt": "У входной вывески с пиктограммой контейнера посетитель несёт коробку к стойке."
+        }
+      },
+      {
+        "term": "a sorting bay",
+        "translation": "отсек для сортировки",
+        "example": "Which sorting bay is for cardboard?",
+        "image": {
+          "src": "/art/recycling-dropoff/bay.webp",
+          "alt": "Два отсека разделены перегородкой; картон виден только в одном."
+        }
+      },
+      {
+        "term": "mixed recycling",
+        "translation": "смешанное вторсырьё",
+        "example": "The sign says mixed recycling, but let’s check what it accepts.",
+        "image": {
+          "src": "/art/recycling-dropoff/mixed.webp",
+          "alt": "В одном контейнере рядом лежат бумага, банка и бутылка; это пример, а не список приёма."
+        }
+      },
+      {
+        "term": "to flatten a box",
+        "translation": "сложить коробку плоско",
+        "example": "I can flatten the box before I put it in.",
+        "image": {
+          "src": "/art/recycling-dropoff/flatten.webp",
+          "alt": "Открытая коробка слева и плоский сложенный картон справа показывают действие."
+        }
+      },
+      {
+        "term": "a collection slot",
+        "translation": "приёмная щель",
+        "example": "The collection slot is too narrow for the box.",
+        "image": {
+          "src": "/art/recycling-dropoff/slot.webp",
+          "alt": "Широкая коробка не проходит в узкую щель под крышкой."
+        }
+      },
+      {
+        "term": "to take it back home",
+        "translation": "забрать это обратно домой",
+        "example": "I’ll take it back home if it isn’t accepted here.",
+        "image": {
+          "src": "/art/recycling-dropoff/back-home.webp",
+          "alt": "Посетитель уходит с той же сумкой обратно к дому, не оставляя её у ворот."
+        }
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "Кто делает? Кто не против?",
+        "description": "Сотрудник: mind showing. Я: mind if I left. No, not at all — возражения нет; go ahead подтверждает разрешение."
+      }
+    ],
+    "free": {
+      "prompt": "Вы у стойки нового пункта. Попросите сотрудника показать отсек для бумаги, затем спросите, можно ли вам оставить тут пакет до проверки. Напишите также ясный ответ сотрудника с альтернативой.",
+      "criteria": "Первая реплика использует mind + -ing, вторая if I + прошедшую форму. Ответ не ограничен Yes/No: по нему ясно, можно ли оставить пакет и что делать, если нельзя.",
+      "example": "Would you mind showing me the paper bay? Would you mind if I left this bag here for a moment? I’m afraid you can’t leave it here. You can keep it with you while I check."
+    }
   }
 }

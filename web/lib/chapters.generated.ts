@@ -430,6 +430,16 @@ export const chapters:ChapterNode[]=[
           "order": 25
         },
         "id": "communication/monitor-swap"
+      },
+      {
+        "meta": {
+          "title": "В пункте переработки: Would you mind…?",
+          "icon": "BookOpen",
+          "tag": "B1",
+          "lesson": "recycling-dropoff",
+          "order": 26
+        },
+        "id": "communication/recycling-dropoff"
       }
     ]
   }
@@ -456,6 +466,7 @@ export const pages:Record<string,ComponentType<{id:string}>>={"basics/first-step
 "communication/photo-walk": dynamic(() => import("../chapters/communication/photo-walk")),
 "communication/playtest-feedback": dynamic(() => import("../chapters/communication/playtest-feedback")),
 "communication/print-desk": dynamic(() => import("../chapters/communication/print-desk")),
+"communication/recycling-dropoff": dynamic(() => import("../chapters/communication/recycling-dropoff")),
 "communication/register-and-nuance": dynamic(() => import("../chapters/communication/register-and-nuance")),
 "communication/rehearsal-habits": dynamic(() => import("../chapters/communication/rehearsal-habits")),
 "communication/repair-counter": dynamic(() => import("../chapters/communication/repair-counter")),
