@@ -3660,5 +3660,120 @@
       "criteria": "Названа вещь и действие в третьей форме в первой фразе; человек и базовый глагол без to во второй. Срок сформулирован как условие или вопрос, а не как уже подтверждённый факт.",
       "example": "Can we have the case repaired by Friday? I’ll have Maya check the spare one."
     }
+  },
+  "event-radio": {
+    "heading": "Передаём действие, а не просто повторяем слова",
+    "paragraphs": [
+      "Вы помогаете на небольшом фестивале. Рядом включили музыку, а коллега у входа слышал только обрывок разговора. Передайте ему, кто попросил принести браслеты и что нельзя делать с боковым входом.",
+      "В прямой речи Мина говорит: [[Ben, could you bring the wristbands, please?]] Это просьба о действии, а не вопрос о способностях Бена. Другому человеку можно сказать [[Mina asked Ben to bring the wristbands.]]",
+      "Для инструкции [[Switch channels.]] называем адресата: [[Mina told us to switch channels.]] Для запрета [[Don’t open the side entrance.]] отрицание переходит к действию: [[Mina told us not to open the side entrance.]]",
+      "Не смешивайте **said** с моделью **told + person + to**: **Mina said us to switch** звучит неверно. Чтобы передать услышанный статус, используйте целое предложение: [[Mina said that the side entrance was closed.]]",
+      "Слова **me**, **us**, **Ben** зависят от того, кому дали просьбу, а не от того, кто сейчас говорит в рацию. Если услышали не всё, не угадывайте: [[Could you say that again, please?]]"
+    ],
+    "patterns": [
+      {
+        "label": "Просьба",
+        "example": "Mina asked Ben to bring the wristbands.",
+        "explanation": "Для просьбы: **asked + кому + to + глагол**. Мина попросила Бена принести браслеты. Это не означает, что он уже принёс их.",
+        "image": {
+          "src": "/art/event-radio/ask.webp",
+          "alt": "Мина с рацией просит Бена принести коробку браслетов."
+        }
+      },
+      {
+        "label": "Инструкция",
+        "example": "Mina told us to switch channels.",
+        "explanation": "**Told + кому + to + глагол** передаёт инструкцию. В этой смене указание относится к нам, поэтому **us**. После **told** не опускайте адресата в этой конструкции.",
+        "image": {
+          "src": "/art/event-radio/tell.webp",
+          "alt": "Сообщение Мины направлено всей команде; рация показывает канал 2."
+        }
+      },
+      {
+        "label": "Не делать",
+        "example": "Mina told us not to open the side entrance.",
+        "explanation": "Чтобы передать запрет, ставим **not** перед **to**. Сохраняйте отрицание даже в очень коротком сообщении.",
+        "image": {
+          "src": "/art/event-radio/negative.webp",
+          "alt": "Боковой вход перекрыт, рядом выделена подпись NOT TO."
+        }
+      },
+      {
+        "label": "Сообщение о факте",
+        "example": "Mina said that the side entrance was closed.",
+        "explanation": "**Said + (that) + предложение** передаёт факт, а не поручение. Это статус, услышанный в прошлом; если важно, открыт ли вход прямо сейчас, уточните.",
+        "image": {
+          "src": "/art/event-radio/said.webp",
+          "alt": "Одна подпись сообщает текущий на момент разговора статус двери, не даёт команду."
+        }
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "a radio check",
+        "translation": "проверка связи",
+        "example": "Let’s do a radio check before we open.",
+        "image": {
+          "src": "/art/event-radio/check.webp",
+          "alt": "Две рации показывают, что одна передаёт, а другая принимает."
+        }
+      },
+      {
+        "term": "a wristband",
+        "translation": "браслет участника",
+        "example": "Please show your wristband at the gate.",
+        "image": {
+          "src": "/art/event-radio/wristband.webp",
+          "alt": "Бирюзовый бумажный браслет защёлкивается на запястье."
+        }
+      },
+      {
+        "term": "a side entrance",
+        "translation": "боковой вход",
+        "example": "The side entrance is next to the tent.",
+        "image": {
+          "src": "/art/event-radio/side.webp",
+          "alt": "На плане площадки боковой вход справа от входной зоны."
+        }
+      },
+      {
+        "term": "to switch channels",
+        "translation": "переключаться на другой канал",
+        "example": "We need to switch channels when the stage team comes on.",
+        "image": {
+          "src": "/art/event-radio/switch.webp",
+          "alt": "Индикатор рации меняется с первого канала на второй."
+        }
+      },
+      {
+        "term": "to stand by",
+        "translation": "ожидать дальнейших указаний",
+        "example": "Please stand by while I find out.",
+        "image": {
+          "src": "/art/event-radio/standby.webp",
+          "alt": "Дежурная держит рацию, но новый приказ пока не поступил."
+        }
+      },
+      {
+        "term": "a hand signal",
+        "translation": "сигнал рукой",
+        "example": "Use a hand signal if you can’t hear me.",
+        "image": {
+          "src": "/art/event-radio/signal.webp",
+          "alt": "Волонтёр поднимает раскрытую ладонь, коллега видит её через площадку."
+        }
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "Проверь три координаты",
+        "description": "Откуда сообщение, кому оно адресовано и какое действие требуется? Если услышали don’t, проверьте, что осталось not to."
+      }
+    ],
+    "free": {
+      "prompt": "Нур сказала вам: «Please check the wristbands. Don’t open the side entrance.» Передайте обе реплики коллеге, который не слышал рацию.",
+      "criteria": "Первую просьбу передайте через asked me to, вторую инструкцию через told me not to. Не подменяйте действие сообщением о том, что вход уже закрыт.",
+      "example": "Noor asked me to check the wristbands. She told me not to open the side entrance."
+    }
   }
 }

@@ -1,3 +1,4 @@
+import { eventRadioScenario } from "./event-radio-scenario";
 import { wardrobeFittingScenario } from "./wardrobe-fitting-scenario";
 import { lanternTrailScenario } from "./lantern-trail-scenario";
 import { toolLibraryScenario } from "./tool-library-scenario";
@@ -34,6 +35,7 @@ export const scenarios = {
   "tool-library": toolLibraryScenario,
   "lantern-trail": lanternTrailScenario,
   "wardrobe-fitting": wardrobeFittingScenario,
+  "event-radio": eventRadioScenario,
   "observatory-night": observatoryScenario,
   "night-bus": nightBusScenario,
   "shift-handover": handoverScenario,

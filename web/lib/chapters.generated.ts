@@ -410,6 +410,16 @@ export const chapters:ChapterNode[]=[
           "order": 23
         },
         "id": "communication/wardrobe-fitting"
+      },
+      {
+        "meta": {
+          "title": "Рация на фестивале: передаём просьбы и инструкции",
+          "icon": "BookOpen",
+          "tag": "B1",
+          "lesson": "event-radio",
+          "order": 24
+        },
+        "id": "communication/event-radio"
       }
     ]
   }
@@ -423,6 +433,7 @@ export const pages:Record<string,ComponentType<{id:string}>>={"basics/first-step
 "communication/community-kitchen": dynamic(() => import("../chapters/communication/community-kitchen")),
 "communication/damaged-parcel": dynamic(() => import("../chapters/communication/damaged-parcel")),
 "communication/discord-chat": dynamic(() => import("../chapters/communication/discord-chat")),
+"communication/event-radio": dynamic(() => import("../chapters/communication/event-radio")),
 "communication/film-night": dynamic(() => import("../chapters/communication/film-night")),
 "communication/hotel-late-arrival": dynamic(() => import("../chapters/communication/hotel-late-arrival")),
 "communication/lantern-trail": dynamic(() => import("../chapters/communication/lantern-trail")),
