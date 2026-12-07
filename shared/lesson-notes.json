@@ -4120,5 +4120,120 @@
       "criteria": "В первом ответе so + did + I; во втором neither + can + I или I can’t either. Разделите совпадение и предложение. Не подтверждайте покупку, которой не было.",
       "example": "So did I. Neither can I. Let’s listen to one track now and decide later."
     }
+  },
+  "plant-swap": {
+    "heading": "Хватит ли света, места и грунта?",
+    "paragraphs": [
+      "На обмене у района три возможности: взять черенок сразу, выбрать меньший горшок или вернуться после замера. Проговорите конкретное ограничение: какой предмет, какой предел и что из этого следует.",
+      "[[The pot is very wide.]] — просто описание. [[The pot is too wide for this shelf.]] — ширина уже мешает. **Too** сравнивает признак с пределом для конкретной цели.",
+      "[[The shelf is wide enough to hold this pot.]] Здесь достаточно **ширины**, поэтому **enough** после **wide**. А в [[We have enough space for one pot.]] речь о количестве **места**, поэтому **enough** перед **space**.",
+      "[[This corner isn’t bright enough for this cutting.]] Света не хватает. Если сказать [[This corner is too dark for this cutting.]] смысл близок, но точка зрения меняется: не хватает света или слишком темно.",
+      "Типичная ошибка: `enough wide`. Исправьте на **wide enough**. Сравните отвечающие разные вопросы фразы: [[We have enough clean pots.]] — хватает чистых горшков; [[The pots are clean enough to use.]] — имеющиеся горшки достаточно чистые."
+    ],
+    "patterns": [
+      {
+        "label": "Препятствие: too + признак",
+        "example": "The shelf is too narrow to hold this pot.",
+        "explanation": "**Too narrow** не просто «очень узкая»: горшок не помещается. После `too + adjective` можно назвать действие через `to`.",
+        "image": {
+          "src": "/art/plant-swap/too.webp",
+          "alt": "Широкий горшок выходит за края узкой полки."
+        }
+      },
+      {
+        "label": "Достаточно места: признак + enough",
+        "example": "The shelf is wide enough to hold this pot.",
+        "explanation": "Описываем ширину, поэтому **enough** идёт после **wide**. Горшок помещается; запас ширины может быть небольшим.",
+        "image": {
+          "src": "/art/plant-swap/fit.webp",
+          "alt": "Горшок помещается на полке между двумя отметками."
+        }
+      },
+      {
+        "label": "Достаточное количество: enough + предмет",
+        "example": "We have enough potting mix for one pot.",
+        "explanation": "Когда считаем или измеряем предмет, **enough** ставим перед существительным. Здесь речь о количестве грунта, а не о его качестве.",
+        "image": {
+          "src": "/art/plant-swap/quantity.webp",
+          "alt": "Одна мерная чашка грунта доходит до отметки для одного горшка."
+        }
+      },
+      {
+        "label": "Не хватает света: not + признак + enough",
+        "example": "This corner isn’t bright enough for this cutting.",
+        "explanation": "Света меньше, чем нужно для этого черенка. **Not bright enough** указывает на недостаток, а **too dark** описывает ту же проблему с другой стороны.",
+        "image": {
+          "src": "/art/plant-swap/shade.webp",
+          "alt": "У тёмной полки шкала света останавливается ниже отметки."
+        }
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "a cutting",
+        "translation": "черенок",
+        "example": "This cutting already has two small roots.",
+        "image": {
+          "src": "/art/plant-swap/cutting.webp",
+          "alt": "Черенок с двумя светлыми корнями стоит в прозрачной банке."
+        }
+      },
+      {
+        "term": "a drainage hole",
+        "translation": "дренажное отверстие",
+        "example": "Does this pot have a drainage hole?",
+        "image": {
+          "src": "/art/plant-swap/drainage.webp",
+          "alt": "Из отверстия в перевёрнутом горшке падает капля."
+        }
+      },
+      {
+        "term": "potting mix",
+        "translation": "готовый грунт для горшков",
+        "example": "Do we have enough potting mix for this pot?",
+        "image": {
+          "src": "/art/plant-swap/mix.webp",
+          "alt": "Совок набирает рыхлый грунт из раскрытого пакета."
+        }
+      },
+      {
+        "term": "direct sunlight",
+        "translation": "прямой солнечный свет",
+        "example": "This shelf gets direct sunlight at noon.",
+        "image": {
+          "src": "/art/plant-swap/sunlight.webp",
+          "alt": "Прямые лучи из окна падают на растение на полке."
+        }
+      },
+      {
+        "term": "to repot",
+        "translation": "пересадить в другой горшок",
+        "example": "I can repot it at home.",
+        "image": {
+          "src": "/art/plant-swap/repot.webp",
+          "alt": "Земляной ком переносят из маленького горшка в более широкий."
+        }
+      },
+      {
+        "term": "to wilt",
+        "translation": "вянуть",
+        "example": "These leaves started to wilt on the way here.",
+        "image": {
+          "src": "/art/plant-swap/wilt.webp",
+          "alt": "На одном черенке листья опустились, на соседнем держатся прямо."
+        }
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "Enough по разные стороны",
+        "description": "Признак → wide enough. Предмет → enough space. Если признак сам мешает действию, ставьте too перед ним."
+      }
+    ],
+    "free": {
+      "prompt": "Полка 18 см. Большой горшок 25 см, меньший 14 см. Грунта на один горшок хватит. Скажите организатору, что не подходит, что подходит и что вы сделаете.",
+      "criteria": "Одно препятствие через too + adjective, один подходящий вариант через adjective + enough и количество через enough + noun. Дайте конкретный следующий шаг, не перепутайте ширину и вес.",
+      "example": "The large pot is too wide for my shelf. The shelf is wide enough for the small pot. We have enough potting mix, so I’ll take the small one."
+    }
   }
 }
