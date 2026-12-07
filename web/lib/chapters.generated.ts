@@ -450,6 +450,16 @@ export const chapters:ChapterNode[]=[
           "order": 27
         },
         "id": "communication/record-fair"
+      },
+      {
+        "meta": {
+          "title": "На обмене растениями: too и enough",
+          "icon": "BookOpen",
+          "tag": "B1",
+          "lesson": "plant-swap",
+          "order": 28
+        },
+        "id": "communication/plant-swap"
       }
     ]
   }
@@ -474,6 +484,7 @@ export const pages:Record<string,ComponentType<{id:string}>>={"basics/first-step
 "communication/museum-source-check": dynamic(() => import("../chapters/communication/museum-source-check")),
 "communication/observatory-night": dynamic(() => import("../chapters/communication/observatory-night")),
 "communication/photo-walk": dynamic(() => import("../chapters/communication/photo-walk")),
+"communication/plant-swap": dynamic(() => import("../chapters/communication/plant-swap")),
 "communication/playtest-feedback": dynamic(() => import("../chapters/communication/playtest-feedback")),
 "communication/print-desk": dynamic(() => import("../chapters/communication/print-desk")),
 "communication/record-fair": dynamic(() => import("../chapters/communication/record-fair")),

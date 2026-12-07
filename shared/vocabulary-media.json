@@ -1072,5 +1072,47 @@
       "alt": "Маркер перескакивает со второй композиции на третью."
     },
     "example": "Let’s skip a track and start with the next one."
+  },
+  "a cutting": {
+    "image": {
+      "src": "/art/plant-swap/cutting.webp",
+      "alt": "Черенок с двумя светлыми корнями стоит в прозрачной банке."
+    },
+    "example": "This cutting already has two small roots."
+  },
+  "a drainage hole": {
+    "image": {
+      "src": "/art/plant-swap/drainage.webp",
+      "alt": "Из отверстия в перевёрнутом горшке падает капля."
+    },
+    "example": "Does this pot have a drainage hole?"
+  },
+  "potting mix": {
+    "image": {
+      "src": "/art/plant-swap/mix.webp",
+      "alt": "Совок набирает рыхлый грунт из раскрытого пакета."
+    },
+    "example": "Do we have enough potting mix for this pot?"
+  },
+  "direct sunlight": {
+    "image": {
+      "src": "/art/plant-swap/sunlight.webp",
+      "alt": "Прямые лучи из окна падают на растение на полке."
+    },
+    "example": "This shelf gets direct sunlight at noon."
+  },
+  "to repot": {
+    "image": {
+      "src": "/art/plant-swap/repot.webp",
+      "alt": "Земляной ком переносят из маленького горшка в более широкий."
+    },
+    "example": "I can repot it at home."
+  },
+  "to wilt": {
+    "image": {
+      "src": "/art/plant-swap/wilt.webp",
+      "alt": "На одном черенке листья опустились, на соседнем держатся прямо."
+    },
+    "example": "These leaves started to wilt on the way here."
   }
 }

@@ -2749,5 +2749,73 @@
         ]
       }
     ]
+  },
+  "plant-swap": {
+    "title": "На обмене растениями: too и enough",
+    "rule": "Too + прилагательное показывает, что признак мешает действию. Enough после прилагательного показывает достаточную степень; перед существительным — достаточное количество. Not + adjective + enough сообщает, чего не хватает.",
+    "formula": "too + adjective + to … · adjective + enough + to … · enough + noun",
+    "example": "The shelf is too narrow to hold this pot.",
+    "example2": "The shelf is wide enough to hold this pot.",
+    "negative": "This corner isn’t bright enough for this cutting.",
+    "question": "Do we have enough potting mix for one pot?",
+    "term": "a cutting",
+    "translation": "черенок",
+    "memory": "Прилагательное перед enough: wide enough. Существительное после enough: enough space.",
+    "contrast": "[[The pot is very wide.]] говорит о размере. [[The pot is too wide for this shelf.]] говорит, что он не помещается.",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "Полка 18 см, горшок 25 см. Выберите фразу, которая прямо объясняет, почему он не помещается.",
+        "answer": "The shelf is too narrow to hold this pot.",
+        "options": [
+          "The shelf is wide enough to hold this pot.",
+          "The shelf is too narrow to hold this pot.",
+          "The pot is very wide."
+        ]
+      },
+      {
+        "kind": "text",
+        "prompt": "Грунта точно хватит на пересадку. Вставьте одно слово: We have ___ potting mix for one pot.",
+        "answer": "enough"
+      },
+      {
+        "kind": "order",
+        "prompt": "Соберите фразу: на полке достаточно места для этого горшка.",
+        "answer": "The shelf is wide enough for this pot.",
+        "options": [
+          "enough",
+          "for this pot.",
+          "The shelf",
+          "wide",
+          "is"
+        ]
+      },
+      {
+        "kind": "match",
+        "prompt": "Подберите фразу к каждому измеримому итогу.",
+        "answer": "too heavy|light enough|enough room",
+        "options": [
+          "enough room",
+          "too heavy",
+          "light enough"
+        ],
+        "targets": [
+          "Ящик 18 кг при пределе 10 кг.",
+          "Ящик 8 кг при пределе 10 кг.",
+          "В сумке есть место для ещё одного горшка."
+        ]
+      },
+      {
+        "kind": "choice",
+        "prompt": "В другом контексте итоговый файл занимает 19 МБ при лимите 25 МБ. Выберите вывод о загрузке.",
+        "answer": "The file is small enough to upload.",
+        "options": [
+          "The file is too large to upload.",
+          "The file is small enough to upload.",
+          "The file is enough small to upload."
+        ]
+      }
+    ]
   }
 }
