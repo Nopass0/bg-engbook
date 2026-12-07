@@ -460,6 +460,16 @@ export const chapters:ChapterNode[]=[
           "order": 28
         },
         "id": "communication/plant-swap"
+      },
+      {
+        "meta": {
+          "title": "На игровом турнире: whose, my и mine",
+          "icon": "BookOpen",
+          "tag": "A2",
+          "lesson": "lan-gear",
+          "order": 29
+        },
+        "id": "communication/lan-gear"
       }
     ]
   }
@@ -476,6 +486,7 @@ export const pages:Record<string,ComponentType<{id:string}>>={"basics/first-step
 "communication/event-radio": dynamic(() => import("../chapters/communication/event-radio")),
 "communication/film-night": dynamic(() => import("../chapters/communication/film-night")),
 "communication/hotel-late-arrival": dynamic(() => import("../chapters/communication/hotel-late-arrival")),
+"communication/lan-gear": dynamic(() => import("../chapters/communication/lan-gear")),
 "communication/lantern-trail": dynamic(() => import("../chapters/communication/lantern-trail")),
 "communication/library-renewal": dynamic(() => import("../chapters/communication/library-renewal")),
 "communication/linking-ideas": dynamic(() => import("../chapters/communication/linking-ideas")),

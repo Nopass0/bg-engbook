@@ -1,0 +1,12 @@
+.controls { display:flex; gap:.5rem; flex-wrap:wrap; margin:1rem 0; }
+.controls button { border:1px solid currentColor; color:inherit; border-radius:.65rem; background:transparent; padding:.55rem .85rem; text-align:left; }
+.controls button[aria-pressed="true"] { background:color-mix(in srgb, #3176e4 22%, transparent); }
+.controls button:focus-visible,.draft:focus-visible { outline:2px solid currentColor; outline-offset:3px; }
+.readout,.quick { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; align-items:center; }
+.quick > div { border-inline-start:.26rem solid #5574ce; padding:.65rem .8rem; }
+.quick dt { font-weight:650; }
+.quick dd { margin:.3rem 0 0; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr)); gap:1rem; }
+.tile { min-width:0; padding:.6rem; border:1px solid color-mix(in srgb,currentColor 24%,transparent); border-radius:.75rem; }
+.draft { width:100%; font:inherit; resize:vertical; padding:.55rem; color:inherit; background:transparent; border:1px solid currentColor; border-radius:.45rem; }
+@media(max-width:680px){ .readout,.quick { grid-template-columns:1fr; } }
