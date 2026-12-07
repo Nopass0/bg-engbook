@@ -213,3 +213,8 @@
 - [British Council — Possessives: pronouns](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/possessives-pronouns): самостоятельные притяжательные формы и вопросы с whose.
 - [Cambridge English Grammar Today — Pronouns: possessive](https://dictionary.cambridge.org/grammar/british-grammar/pronouns-possessive): именная группа с my/your/her/our и её замена на mine/yours/hers/ours.
 - Опора: is/are, this/these и базовые цвета. Результат: спросить, чья вещь, и по метке уточнить владельца без повторения названия. Диалог, иллюстрации и упражнения авторские, глава факультативна.
+
+### B2: Trail Camera — выводы о прошлом
+
+- [British Council — Modals: deductions about the past](https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-deductions-about-past): сильный вывод, возможная версия и исключение версии по фактам; форма modal + have + past participle.
+- Опора: причастия, прошедшее и простое чтение времени на часах. Результат: сформулировать вывод разной силы, назвать подтверждающую улику и не перепутать предположение с фактом. Глава факультативна; все снимки, улики и реплики авторские и вымышленные.

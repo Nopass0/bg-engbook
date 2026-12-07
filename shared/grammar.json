@@ -2884,5 +2884,73 @@
         ]
       }
     ]
+  },
+  "trail-camera": {
+    "title": "Лесная камера: must have, might have и can’t have",
+    "rule": "Must have + V3: сильный вывод о прошлом. Might/may have + V3: возможная версия. Can’t/couldn’t have + V3: версия не согласуется с доказательствами.",
+    "formula": "must / might / can’t + have + past participle",
+    "example": "The battery must have run out at 02:14.",
+    "example2": "A branch might have covered the lens.",
+    "negative": "The camera can’t have filmed the river at midnight.",
+    "question": "You mean it might have stopped before dawn?",
+    "term": "a trail camera",
+    "translation": "лесная фотоловушка",
+    "memory": "Сначала отметьте, что известно; потом выберите степень уверенности. После модального — have + V3.",
+    "contrast": "[[The battery must have run out.]] — по журналу это очень вероятно. [[The battery might have run out.]] — это одна из возможных версий.",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "В журнале в 02:14 разряд до нуля и отключение. Выберите сильный вывод о причине, не распоряжение.",
+        "answer": "The battery must have run out at 02:14.",
+        "options": [
+          "The battery must run out at 02:14.",
+          "The battery must have run out at 02:14.",
+          "The battery can’t have run out at 02:14."
+        ]
+      },
+      {
+        "kind": "text",
+        "prompt": "Ветер мог закрыть объектив веткой. Вставьте одно слово: A branch might ___ covered the lens.",
+        "answer": "have"
+      },
+      {
+        "kind": "order",
+        "prompt": "Камера весь понедельник была в помещении. Соберите вывод: она не могла снять реку в понедельник.",
+        "answer": "The camera can’t have filmed the river on Monday.",
+        "options": [
+          "the river",
+          "can’t have",
+          "on Monday.",
+          "filmed",
+          "The camera"
+        ]
+      },
+      {
+        "kind": "match",
+        "prompt": "Подберите степень уверенности к каждому выводу.",
+        "answer": "must have stopped|might have moved|can’t have recorded",
+        "options": [
+          "might have moved",
+          "can’t have recorded",
+          "must have stopped"
+        ],
+        "targets": [
+          "В журнале нулевой заряд, и дальше нет кадров.",
+          "По смазанному кадру нельзя исключить, что ветка сдвинулась.",
+          "В указанное время камера была выключена, проверили журнал."
+        ]
+      },
+      {
+        "kind": "choice",
+        "prompt": "В другой ситуации: следом за отключением камеры файл исчез из списка. Карта читается, а причину удаления точно не знают. Выберите осторожный вывод.",
+        "answer": "A newer clip might have overwritten it.",
+        "options": [
+          "A newer clip must have overwritten it.",
+          "A newer clip might of overwritten it.",
+          "A newer clip might have overwritten it."
+        ]
+      }
+    ]
   }
 }

@@ -1156,5 +1156,47 @@
       "alt": "Разъём гарнитуры совмещают с гнездом сбоку компьютера."
     },
     "example": "Can I plug in my headset here?"
+  },
+  "a trail camera": {
+    "image": {
+      "src": "/art/trail-camera/camera.webp",
+      "alt": "Фотоловушка закреплена ремешком на сосне; видны объектив и датчик."
+    },
+    "example": "The trail camera takes pictures at night."
+  },
+  "a memory card": {
+    "image": {
+      "src": "/art/trail-camera/card.webp",
+      "alt": "Карта памяти с контактами рядом с гнездом фотоловушки."
+    },
+    "example": "Is there a spare memory card?"
+  },
+  "a timestamp": {
+    "image": {
+      "src": "/art/trail-camera/clock.webp",
+      "alt": "В углу кадра видна метка 02:14 рядом со шкалой времени."
+    },
+    "example": "The timestamp shows 02:14."
+  },
+  "a battery compartment": {
+    "image": {
+      "src": "/art/trail-camera/battery.webp",
+      "alt": "Под открытой крышкой фотоловушки видны четыре батарейки."
+    },
+    "example": "Check the battery compartment before we leave."
+  },
+  "a lens cap": {
+    "image": {
+      "src": "/art/trail-camera/cap.webp",
+      "alt": "Круглую крышку снимают с объектива, под ней видно стекло."
+    },
+    "example": "Someone left the lens cap on."
+  },
+  "to overwrite": {
+    "image": {
+      "src": "/art/trail-camera/overwrite.webp",
+      "alt": "На схеме новый файл заменяет старый в одном слоте памяти."
+    },
+    "example": "A new clip might have overwritten the old one."
   }
 }

@@ -470,6 +470,16 @@ export const chapters:ChapterNode[]=[
           "order": 29
         },
         "id": "communication/lan-gear"
+      },
+      {
+        "meta": {
+          "title": "Лесная камера: must have, might have и can’t have",
+          "icon": "BookOpen",
+          "tag": "B2",
+          "lesson": "trail-camera",
+          "order": 30
+        },
+        "id": "communication/trail-camera"
       }
     ]
   }
@@ -506,6 +516,7 @@ export const pages:Record<string,ComponentType<{id:string}>>={"basics/first-step
 "communication/shift-handover": dynamic(() => import("../chapters/communication/shift-handover")),
 "communication/studio-lost-property": dynamic(() => import("../chapters/communication/studio-lost-property")),
 "communication/tool-library": dynamic(() => import("../chapters/communication/tool-library")),
+"communication/trail-camera": dynamic(() => import("../chapters/communication/trail-camera")),
 "communication/wardrobe-fitting": dynamic(() => import("../chapters/communication/wardrobe-fitting")),
 "grammar/future-continuous": dynamic(() => import("../chapters/grammar/future-continuous")),
 "grammar/future-perfect-continuous": dynamic(() => import("../chapters/grammar/future-perfect-continuous")),

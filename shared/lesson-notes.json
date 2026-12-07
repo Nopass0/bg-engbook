@@ -4350,5 +4350,120 @@
       "criteria": "Один вопрос с **whose**; в ответе **mine** без существительного после него. Назовите различимый цвет, форму или букву.",
       "example": "Whose headset is this? Mine has a blue sticker with an M on it."
     }
+  },
+  "trail-camera": {
+    "heading": "Вывод о прошлом: доказательства решают",
+    "paragraphs": [
+      "Команда проверяет ночную фотоловушку на тропе у реки. Последний файл отмечен в 02:14; после него нет кадров. Но отсутствие снимков ещё не объясняет, почему камера остановилась.",
+      "Журнал сообщает, что заряд упал до нуля и камера отключилась. [[The battery must have run out at 02:14.]] Здесь **must have** не значит «должна была разрядиться»: это сильный вывод по уликам.",
+      "Тёмный кадр сам по себе ничего не доказывает. [[A branch might have covered the lens.]] Возможно, мешала ветка; также могла остаться крышка. **May have** и **could have** тоже выражают возможность, но **could have** в других контекстах может передавать неиспользованную возможность — здесь работаем с **might have**.",
+      "В 00:00 камера была в транспортном ящике и попала на дерево только в 01:00. [[The camera can’t have filmed the river at midnight.]] В этом задании факты исключают конкретную версию, не все ночные снимки.",
+      "Типичные ошибки: `must had run out`, `might of covered`, `must have ran out`. Выберите **have**, а после него причастие: **run**, **covered**, **filmed**."
+    ],
+    "patterns": [
+      {
+        "label": "Сильный вывод: must have",
+        "example": "The battery must have run out at 02:14.",
+        "explanation": "Журнал отметил нулевой заряд и больше ничего не записал. **Must have run out** здесь вывод, а не обязанность: это наиболее убедительное объяснение.",
+        "image": {
+          "src": "/art/trail-camera/must.webp",
+          "alt": "График заряда доходит до нуля; рядом появляется запись о выключении."
+        }
+      },
+      {
+        "label": "Возможная версия: might have",
+        "example": "A branch might have covered the lens.",
+        "explanation": "Две версии остаются открыты. **Might have covered** сообщает, что ветка могла закрыть объектив, но не утверждает, что так и было. **May have** тоже возможно.",
+        "image": {
+          "src": "/art/trail-camera/might.webp",
+          "alt": "На схеме рядом показаны две возможные причины тёмного кадра: ветка и крышка."
+        }
+      },
+      {
+        "label": "Не сходится с доказательствами: can’t have",
+        "example": "The camera can’t have filmed the river at midnight.",
+        "explanation": "В полночь камера лежала в закрытом ящике, на дерево её повесили в 01:00. **Can’t have filmed** исключает предложенный вариант. Также возможно **couldn’t have filmed**.",
+        "image": {
+          "src": "/art/trail-camera/cant.webp",
+          "alt": "Полночь на шкале раньше отметки 01:00, когда камеру достали из ящика."
+        }
+      },
+      {
+        "label": "Переспрос: не превратить версию в факт",
+        "example": "You mean it might have stopped before dawn?",
+        "explanation": "В переспросе сохраняем **might**, а время уточняем в конце. В устной фразе **have** может звучать слабо, но пишем именно **have**, не **of**.",
+        "image": {
+          "src": "/art/trail-camera/check.webp",
+          "alt": "Одна реплика с вопросительным знаком повторяет MIGHT, а не заменяет его на MUST."
+        }
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "a trail camera",
+        "translation": "лесная фотоловушка",
+        "example": "The trail camera takes pictures at night.",
+        "image": {
+          "src": "/art/trail-camera/camera.webp",
+          "alt": "Фотоловушка закреплена ремешком на сосне; видны объектив и датчик."
+        }
+      },
+      {
+        "term": "a memory card",
+        "translation": "карта памяти",
+        "example": "Is there a spare memory card?",
+        "image": {
+          "src": "/art/trail-camera/card.webp",
+          "alt": "Карта памяти с контактами рядом с гнездом фотоловушки."
+        }
+      },
+      {
+        "term": "a timestamp",
+        "translation": "метка даты и времени",
+        "example": "The timestamp shows 02:14.",
+        "image": {
+          "src": "/art/trail-camera/clock.webp",
+          "alt": "В углу кадра видна метка 02:14 рядом со шкалой времени."
+        }
+      },
+      {
+        "term": "a battery compartment",
+        "translation": "батарейный отсек",
+        "example": "Check the battery compartment before we leave.",
+        "image": {
+          "src": "/art/trail-camera/battery.webp",
+          "alt": "Под открытой крышкой фотоловушки видны четыре батарейки."
+        }
+      },
+      {
+        "term": "a lens cap",
+        "translation": "крышка объектива",
+        "example": "Someone left the lens cap on.",
+        "image": {
+          "src": "/art/trail-camera/cap.webp",
+          "alt": "Круглую крышку снимают с объектива, под ней видно стекло."
+        }
+      },
+      {
+        "term": "to overwrite",
+        "translation": "перезаписать, заменив старые данные",
+        "example": "A new clip might have overwritten the old one.",
+        "image": {
+          "src": "/art/trail-camera/overwrite.webp",
+          "alt": "На схеме новый файл заменяет старый в одном слоте памяти."
+        }
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "Доказательства → степень уверенности",
+        "description": "Много улик: must have. Версия возможна: might have. Факты исключают её: can’t have. Во всех случаях have + V3."
+      }
+    ],
+    "free": {
+      "prompt": "В мастерской пропала запись. Журнал отключения есть, но причина неизвестна; в час ночи камера точно была выключена. Напишите одну возможную причину и один невозможный сценарий.",
+      "criteria": "Явная версия с **might have**, исключение с **can’t have**, и в обоих случаях причастие после **have**. Не выдавайте причину за доказанный факт.",
+      "example": "The card might have filled up. The camera can’t have recorded anything at one a.m.; it was off."
+    }
   }
 }
