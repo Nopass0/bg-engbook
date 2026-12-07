@@ -207,3 +207,9 @@
 - [British Council — Using enough](https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/using-enough): порядок с прилагательными и существительными, отрицание и цель с инфинитивом.
 - [Cambridge English Grammar Today — Too](https://dictionary.cambridge.org/us/grammar/british-grammar/too-enough): отличие избыточного признака от усилителя very.
 - Опора: прилагательные, простые размеры, `be` и инфинитив с `to`. Результат: описать предел, сказать, ресурса хватает ли, и предложить рабочий следующий шаг. Диалоги, иллюстрации и задания авторские; это ситуационная практика, а не руководство по уходу за конкретными растениями.
+
+### A2: LAN Gear — whose, my и mine
+
+- [British Council — Possessives: pronouns](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/possessives-pronouns): самостоятельные притяжательные формы и вопросы с whose.
+- [Cambridge English Grammar Today — Pronouns: possessive](https://dictionary.cambridge.org/grammar/british-grammar/pronouns-possessive): именная группа с my/your/her/our и её замена на mine/yours/hers/ours.
+- Опора: is/are, this/these и базовые цвета. Результат: спросить, чья вещь, и по метке уточнить владельца без повторения названия. Диалог, иллюстрации и упражнения авторские, глава факультативна.

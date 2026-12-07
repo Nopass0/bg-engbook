@@ -1114,5 +1114,47 @@
       "alt": "На одном черенке листья опустились, на соседнем держатся прямо."
     },
     "example": "These leaves started to wilt on the way here."
+  },
+  "a headset": {
+    "image": {
+      "src": "/art/lan-gear/headset.webp",
+      "alt": "На синей гарнитуре видны амбушюры и гибкий микрофон."
+    },
+    "example": "My headset has a blue sticker."
+  },
+  "a gamepad": {
+    "image": {
+      "src": "/art/lan-gear/gamepad.webp",
+      "alt": "Геймпад с двумя стиками и коралловой кнопкой."
+    },
+    "example": "Is this gamepad yours?"
+  },
+  "a sticker": {
+    "image": {
+      "src": "/art/lan-gear/sticker.webp",
+      "alt": "Рука поддевает угол синей наклейки с буквой M."
+    },
+    "example": "The sticker on mine is blue."
+  },
+  "a spare cable": {
+    "image": {
+      "src": "/art/lan-gear/cable.webp",
+      "alt": "Запасной кабель лежит рядом с подключённым наушником."
+    },
+    "example": "The spare cable is ours."
+  },
+  "a charging dock": {
+    "image": {
+      "src": "/art/lan-gear/dock.webp",
+      "alt": "Геймпад вставлен в настольную зарядную станцию."
+    },
+    "example": "The gamepad is on the charging dock."
+  },
+  "to plug in": {
+    "image": {
+      "src": "/art/lan-gear/plug.webp",
+      "alt": "Разъём гарнитуры совмещают с гнездом сбоку компьютера."
+    },
+    "example": "Can I plug in my headset here?"
   }
 }

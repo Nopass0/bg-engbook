@@ -1,3 +1,4 @@
+import { lanGearScenario } from "./lan-gear-scenario";
 import { plantSwapScenario } from "./plant-swap-scenario";
 import { recordFairScenario } from "./record-fair-scenario";
 import { recyclingDropoffScenario } from "./recycling-dropoff-scenario";
@@ -44,6 +45,7 @@ export const scenarios = {
   "recycling-dropoff": recyclingDropoffScenario,
   "record-fair": recordFairScenario,
   "plant-swap": plantSwapScenario,
+  "lan-gear": lanGearScenario,
   "observatory-night": observatoryScenario,
   "night-bus": nightBusScenario,
   "shift-handover": handoverScenario,

@@ -4235,5 +4235,120 @@
       "criteria": "Одно препятствие через too + adjective, один подходящий вариант через adjective + enough и количество через enough + noun. Дайте конкретный следующий шаг, не перепутайте ширину и вес.",
       "example": "The large pot is too wide for my shelf. The shelf is wide enough for the small pot. We have enough potting mix, so I’ll take the small one."
     }
+  },
+  "lan-gear": {
+    "heading": "Назовите владельца и проверьте метку",
+    "paragraphs": [
+      "До первого матча пять минут. На столе две похожие гарнитуры: на вашей круглая синяя метка M, на гарнитуре Норы оранжевая N. Отдельно лежат два кабеля с биркой команды.",
+      "Сначала узнайте, кому принадлежит вещь: [[Whose headset is this?]] Затем назовите её отличительный признак. [[Mine has a blue sticker.]] Теперь не нужно повторять **my headset**.",
+      "Выберите форму, которая подходит к месту в предложении: [[This is her headset.]] или [[This headset is hers.]] **Her** стоит перед названием вещи, **hers** заменяет его вместе с **her**.",
+      "Сравните [[Whose cable is this?]] и [[Whose cables are these?]] Один или несколько предметов меняют **is / are**, но не владельца: [[It’s ours.]] или [[They’re ours.]]",
+      "Типичные ошибки: `mine headset`, `It’s my.` и `Who’s headset is this?` Правильно: **my headset**, **It’s mine**, **Whose headset is this?**"
+    ],
+    "patterns": [
+      {
+        "label": "Чья вещь? whose + предмет",
+        "example": "Whose headset is this?",
+        "explanation": "**Whose** спрашивает о владельце. В **who’s** апостроф: это сокращение от **who is** или **who has**, а не «чей».",
+        "image": {
+          "src": "/art/lan-gear/whose.webp",
+          "alt": "На стойке гарнитура и две подписи владельцев; вопросительный знак указывает на наклейку."
+        }
+      },
+      {
+        "label": "С предметом: my + headset",
+        "example": "This is my headset.",
+        "explanation": "После **my**, **your**, **her**, **our** назовите предмет. Здесь **my headset**, не **mine headset**.",
+        "image": {
+          "src": "/art/lan-gear/my.webp",
+          "alt": "На табличке два соединённых блока MY и HEADSET рядом с гарнитурой."
+        }
+      },
+      {
+        "label": "Без повтора: mine",
+        "example": "This headset is mine.",
+        "explanation": "**Mine** заменяет **my headset**, если уже понятно, о какой вещи речь. Так же: **yours**, **hers**, **ours**.",
+        "image": {
+          "src": "/art/lan-gear/mine.webp",
+          "alt": "Карточка MINE занимает место двух блоков MY HEADSET."
+        }
+      },
+      {
+        "label": "Чьи вещи? these + are",
+        "example": "Whose cables are these?",
+        "explanation": "С несколькими предметами **these** и **are**. В ответе [[They’re ours.]] Сами **mine / ours** не меняются по числу вещей.",
+        "image": {
+          "src": "/art/lan-gear/these.webp",
+          "alt": "Два запасных кабеля ведут к одной бирке TEAM; подпись THESE CABLES."
+        }
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "a headset",
+        "translation": "гарнитура",
+        "example": "My headset has a blue sticker.",
+        "image": {
+          "src": "/art/lan-gear/headset.webp",
+          "alt": "На синей гарнитуре видны амбушюры и гибкий микрофон."
+        }
+      },
+      {
+        "term": "a gamepad",
+        "translation": "геймпад",
+        "example": "Is this gamepad yours?",
+        "image": {
+          "src": "/art/lan-gear/gamepad.webp",
+          "alt": "Геймпад с двумя стиками и коралловой кнопкой."
+        }
+      },
+      {
+        "term": "a sticker",
+        "translation": "наклейка",
+        "example": "The sticker on mine is blue.",
+        "image": {
+          "src": "/art/lan-gear/sticker.webp",
+          "alt": "Рука поддевает угол синей наклейки с буквой M."
+        }
+      },
+      {
+        "term": "a spare cable",
+        "translation": "запасной кабель",
+        "example": "The spare cable is ours.",
+        "image": {
+          "src": "/art/lan-gear/cable.webp",
+          "alt": "Запасной кабель лежит рядом с подключённым наушником."
+        }
+      },
+      {
+        "term": "a charging dock",
+        "translation": "зарядная станция",
+        "example": "The gamepad is on the charging dock.",
+        "image": {
+          "src": "/art/lan-gear/dock.webp",
+          "alt": "Геймпад вставлен в настольную зарядную станцию."
+        }
+      },
+      {
+        "term": "to plug in",
+        "translation": "подключить кабелем",
+        "example": "Can I plug in my headset here?",
+        "image": {
+          "src": "/art/lan-gear/plug.webp",
+          "alt": "Разъём гарнитуры совмещают с гнездом сбоку компьютера."
+        }
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "Бирка и название",
+        "description": "My ждёт название вещи. Mine уже включает и владельца, и известную вещь."
+      }
+    ],
+    "free": {
+      "prompt": "Вы нашли две похожие гарнитуры. Спросите, чья одна из них, и объясните, как отличить свою.",
+      "criteria": "Один вопрос с **whose**; в ответе **mine** без существительного после него. Назовите различимый цвет, форму или букву.",
+      "example": "Whose headset is this? Mine has a blue sticker with an M on it."
+    }
   }
 }

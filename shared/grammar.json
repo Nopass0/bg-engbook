@@ -2817,5 +2817,72 @@
         ]
       }
     ]
+  },
+  "lan-gear": {
+    "title": "На игровом турнире: whose, my и mine",
+    "rule": "Whose спрашивает о владельце. My/your/her/our идут перед предметом; mine/yours/hers/ours заменяют сочетание целиком.",
+    "formula": "Whose + предмет + is/are? · my + предмет · предмет + is/are + mine",
+    "example": "Whose headset is this?",
+    "example2": "This headset is mine.",
+    "negative": "It isn’t yours. It’s hers.",
+    "question": "Whose cables are these?",
+    "term": "a headset",
+    "translation": "гарнитура",
+    "memory": "Есть название вещи сразу после? My headset. Нет? Mine.",
+    "contrast": "[[This is my headset.]] и [[This headset is mine.]] сообщают об одном владельце: меняется место, где стоит слово headset.",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "Вы видите одну незнакомую гарнитуру. Как спросить, чья она?",
+        "answer": "Whose headset is this?",
+        "options": [
+          "Who’s this headset?",
+          "Whose headset is this?",
+          "Whose headset are these?"
+        ]
+      },
+      {
+        "kind": "text",
+        "prompt": "Гарнитура принадлежит вам. Вставьте одно слово: This headset is ___.",
+        "answer": "mine"
+      },
+      {
+        "kind": "order",
+        "prompt": "Соберите вопрос: чьи это кабели?",
+        "answer": "Whose cables are these?",
+        "options": [
+          "these?",
+          "Whose",
+          "are",
+          "cables"
+        ]
+      },
+      {
+        "kind": "match",
+        "prompt": "Сопоставьте продолжение с владельцем предмета.",
+        "answer": "yours|hers|ours",
+        "options": [
+          "hers",
+          "ours",
+          "yours"
+        ],
+        "targets": [
+          "It belongs to you. It’s …",
+          "It belongs to her. It’s …",
+          "It belongs to our team. It’s …"
+        ]
+      },
+      {
+        "kind": "choice",
+        "prompt": "У другого стола лежит запасной геймпад. Он принадлежит Мии. Назовите владельца без повторения слова gamepad после ответа.",
+        "answer": "The spare gamepad is hers.",
+        "options": [
+          "The spare gamepad is her.",
+          "The spare gamepad is our.",
+          "The spare gamepad is hers."
+        ]
+      }
+    ]
   }
 }
