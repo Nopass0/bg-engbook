@@ -480,6 +480,16 @@ export const chapters:ChapterNode[]=[
           "order": 30
         },
         "id": "communication/trail-camera"
+      },
+      {
+        "meta": {
+          "title": "Радиорынок: another, other, the other и others",
+          "icon": "BookOpen",
+          "tag": "B1",
+          "lesson": "parts-counter",
+          "order": 31
+        },
+        "id": "communication/parts-counter"
       }
     ]
   }
@@ -504,6 +514,7 @@ export const pages:Record<string,ComponentType<{id:string}>>={"basics/first-step
 "communication/mural-planning": dynamic(() => import("../chapters/communication/mural-planning")),
 "communication/museum-source-check": dynamic(() => import("../chapters/communication/museum-source-check")),
 "communication/observatory-night": dynamic(() => import("../chapters/communication/observatory-night")),
+"communication/parts-counter": dynamic(() => import("../chapters/communication/parts-counter")),
 "communication/photo-walk": dynamic(() => import("../chapters/communication/photo-walk")),
 "communication/plant-swap": dynamic(() => import("../chapters/communication/plant-swap")),
 "communication/playtest-feedback": dynamic(() => import("../chapters/communication/playtest-feedback")),

@@ -4465,5 +4465,120 @@
       "criteria": "Явная версия с **might have**, исключение с **can’t have**, и в обоих случаях причастие после **have**. Не выдавайте причину за доказанный факт.",
       "example": "The card might have filled up. The camera can’t have recorded anything at one a.m.; it was off."
     }
+  },
+  "parts-counter": {
+    "heading": "Любая замена или конкретный оставшийся?",
+    "paragraphs": [
+      "У вас кассетный плеер с растянутым ремнём. На столе лежат два кандидата. Один провисает. Когда вы просите **the other**, продавец знает, какую деталь достать.",
+      "[[Have you got another belt in this size?]] Выбор не ограничен двумя ремнями; важно получить ещё один подходящий. **Another** может значить «ещё один» или «другой» в зависимости от ситуации.",
+      "[[Do you sell other sizes?]] Спрашиваем о других размерах. **Other** относится к слову **sizes**, а **others** его заменяет: [[These fit. Others are too wide.]]",
+      "[[The other belt doesn’t fit either.]] В паре артикль **the** означает, что оставшийся вариант определён. Для нескольких известных оставшихся предметов: **the other belts** или **the others**.",
+      "Типичные ошибки: **an other belt**, **others sizes**, **the others belts**. Исправьте на **another belt**, **other sizes**, **the other belts**. Оборот **another two days** означает «ещё два дня»; он не нужен, чтобы попросить одну деталь."
+    ],
+    "patterns": [
+      {
+        "label": "another + один предмет",
+        "example": "Have you got another belt in this size?",
+        "explanation": "Подойдёт любой ещё один ремень нужного размера. **Another** пишется слитно; здесь за ним единственное число. Слово **belt** можно опустить, если и так понятно, о чём речь: [[Can I try another?]]",
+        "image": {
+          "src": "/art/parts-counter/another.webp",
+          "alt": "Один новый ремень вынут из открытого лотка с деталями того же размера."
+        }
+      },
+      {
+        "label": "other + существительное",
+        "example": "Do you sell other sizes?",
+        "explanation": "Вопрос о других размерах без указания конкретного набора. **Other** перед существительным не получает окончания -s: **other sizes**, не **others sizes**.",
+        "image": {
+          "src": "/art/parts-counter/other.webp",
+          "alt": "На прилавке три ремня разных размеров."
+        }
+      },
+      {
+        "label": "the other + известный второй",
+        "example": "Could I try the other belt?",
+        "explanation": "На столе ровно два ремня, один уже проверили. **The other** указывает на конкретный оставшийся. Можно опустить слово **belt**, если предмет ясен.",
+        "image": {
+          "src": "/art/parts-counter/the-other.webp",
+          "alt": "Из двух ремней первый проверен, стрелка указывает на второй."
+        }
+      },
+      {
+        "label": "others = другие без повторения",
+        "example": "Some belts are new. Others are used.",
+        "explanation": "**Others** заменяет существительное во множественном числе. **The others** означает всех остальных из указанной группы: [[I tried one; the others stayed in the box.]]",
+        "image": {
+          "src": "/art/parts-counter/others.webp",
+          "alt": "Несколько ремней распределены по лоткам NEW и USED."
+        }
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "a drive belt",
+        "translation": "приводной ремень",
+        "example": "The drive belt turns the mechanism.",
+        "image": {
+          "src": "/art/parts-counter/belt.webp",
+          "alt": "Резиновый ремень огибает шкивы кассетного плеера."
+        }
+      },
+      {
+        "term": "a spare",
+        "translation": "запасная деталь",
+        "example": "Do you have a spare for this player?",
+        "image": {
+          "src": "/art/parts-counter/spare.webp",
+          "alt": "Рядом с установленным ремнём лежит запасной."
+        }
+      },
+      {
+        "term": "to fit",
+        "translation": "подходить по размеру",
+        "example": "This belt fits the small pulley.",
+        "image": {
+          "src": "/art/parts-counter/fit.webp",
+          "alt": "Ремень охватывает два шкива без провисания."
+        }
+      },
+      {
+        "term": "a size gauge",
+        "translation": "калибр для проверки размера",
+        "example": "Use the size gauge before you buy it.",
+        "image": {
+          "src": "/art/parts-counter/gauge.webp",
+          "alt": "Линейка с делениями лежит у измеряемого ремня."
+        }
+      },
+      {
+        "term": "a stall",
+        "translation": "торговый прилавок",
+        "example": "The stall by the entrance sells old players.",
+        "image": {
+          "src": "/art/parts-counter/stall.webp",
+          "alt": "Под навесом рынка выложены кассетные плееры и детали."
+        }
+      },
+      {
+        "term": "to set aside",
+        "translation": "отложить, оставить про запас",
+        "example": "Could you set this belt aside until noon?",
+        "image": {
+          "src": "/art/parts-counter/set-aside.webp",
+          "alt": "Отдельный пакет с ремнём помечен RESERVED."
+        }
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "Сначала определите набор",
+        "description": "Любой ещё один → another. Конкретный оставшийся → the other. Несколько без существительного → others / the others по контексту."
+      }
+    ],
+    "free": {
+      "prompt": "В ящике два кабеля. Первый короткий. Сначала попросите конкретно второй, затем спросите про любые другие длины на случай, если и он не подойдёт.",
+      "criteria": "Назовите конкретный остаток пары через **the other (cable)**, затем попросите **other lengths**. Обе фразы должны относиться к одному разговору.",
+      "example": "Could I try the other cable? Do you have any other lengths if this one is too short?"
+    }
   }
 }

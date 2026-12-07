@@ -1198,5 +1198,47 @@
       "alt": "На схеме новый файл заменяет старый в одном слоте памяти."
     },
     "example": "A new clip might have overwritten the old one."
+  },
+  "a drive belt": {
+    "image": {
+      "src": "/art/parts-counter/belt.webp",
+      "alt": "Резиновый ремень огибает шкивы кассетного плеера."
+    },
+    "example": "The drive belt turns the mechanism."
+  },
+  "a spare": {
+    "image": {
+      "src": "/art/parts-counter/spare.webp",
+      "alt": "Рядом с установленным ремнём лежит запасной."
+    },
+    "example": "Do you have a spare for this player?"
+  },
+  "to fit": {
+    "image": {
+      "src": "/art/parts-counter/fit.webp",
+      "alt": "Ремень охватывает два шкива без провисания."
+    },
+    "example": "This belt fits the small pulley."
+  },
+  "a size gauge": {
+    "image": {
+      "src": "/art/parts-counter/gauge.webp",
+      "alt": "Линейка с делениями лежит у измеряемого ремня."
+    },
+    "example": "Use the size gauge before you buy it."
+  },
+  "a stall": {
+    "image": {
+      "src": "/art/parts-counter/stall.webp",
+      "alt": "Под навесом рынка выложены кассетные плееры и детали."
+    },
+    "example": "The stall by the entrance sells old players."
+  },
+  "to set aside": {
+    "image": {
+      "src": "/art/parts-counter/set-aside.webp",
+      "alt": "Отдельный пакет с ремнём помечен RESERVED."
+    },
+    "example": "Could you set this belt aside until noon?"
   }
 }

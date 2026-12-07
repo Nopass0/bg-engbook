@@ -1,3 +1,4 @@
+import { partsCounterScenario } from "./parts-counter-scenario";
 import { trailCameraScenario } from "./trail-camera-scenario";
 import { lanGearScenario } from "./lan-gear-scenario";
 import { plantSwapScenario } from "./plant-swap-scenario";
@@ -48,6 +49,7 @@ export const scenarios = {
   "plant-swap": plantSwapScenario,
   "lan-gear": lanGearScenario,
   "trail-camera": trailCameraScenario,
+  "parts-counter": partsCounterScenario,
   "observatory-night": observatoryScenario,
   "night-bus": nightBusScenario,
   "shift-handover": handoverScenario,
