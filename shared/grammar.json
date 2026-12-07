@@ -2616,5 +2616,72 @@
         ]
       }
     ]
+  },
+  "recycling-dropoff": {
+    "title": "В пункте переработки: Would you mind…?",
+    "rule": "Сперва определите исполнителя. Просьба к собеседнику: Would you mind + -ing? Разрешение для себя: Would you mind if I + прошедшая форма? No, not at all означает «Не против»; добавьте понятное действие.",
+    "formula": "Would you mind + -ing? · Would you mind if I + past simple? · No, not at all. Go ahead.",
+    "example": "Would you mind showing me the cardboard bay?",
+    "example2": "Would you mind if I left the box here?",
+    "negative": "I’m afraid you can’t leave it here.",
+    "question": "Would you mind if I took a photo of the sign?",
+    "term": "a drop-off point",
+    "translation": "пункт приёма",
+    "memory": "Mind showing: действие собеседника. If I left: действие говорящего. No, go ahead: возражения нет.",
+    "contrast": "[[Would you mind showing me the label?]] Показываете вы. [[Would you mind if I checked the label?]] Проверяю я.",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "Вам нужно, чтобы сотрудник показал картонный отсек. Выберите просьбу с mind.",
+        "answer": "Would you mind showing me the cardboard bay?",
+        "options": [
+          "Would you mind to show me the cardboard bay?",
+          "Would you mind showing me the cardboard bay?",
+          "Would you mind if I showed you the cardboard bay?"
+        ]
+      },
+      {
+        "kind": "text",
+        "prompt": "Вы спрашиваете разрешение для себя. Вставьте прошедшую форму leave: Would you mind if I ___ the box here?",
+        "answer": "left"
+      },
+      {
+        "kind": "order",
+        "prompt": "Соберите вежливое «Вы не против, если я проверю табличку?»",
+        "answer": "Would you mind if I checked the sign?",
+        "options": [
+          "checked",
+          "Would you mind",
+          "the sign?",
+          "if I"
+        ]
+      },
+      {
+        "kind": "match",
+        "prompt": "Сопоставьте реплику и намерение.",
+        "answer": "Would you mind if I left the box here?|Would you mind showing me the cardboard bay?|No, not at all. Go ahead.",
+        "options": [
+          "No, not at all. Go ahead.",
+          "Would you mind if I left the box here?",
+          "Would you mind showing me the cardboard bay?"
+        ],
+        "targets": [
+          "Разрешение на своё действие",
+          "Просьба к собеседнику",
+          "Ясное согласие на действие"
+        ]
+      },
+      {
+        "kind": "choice",
+        "prompt": "В мастерской вас спрашивают: Would you mind if I moved the chair? Вы согласны. Ответьте однозначно.",
+        "answer": "No, not at all. Go ahead.",
+        "options": [
+          "Yes, please don’t move it.",
+          "No, not at all. Go ahead.",
+          "I’m afraid you can’t move it."
+        ]
+      }
+    ]
   }
 }
