@@ -2952,5 +2952,72 @@
         ]
       }
     ]
+  },
+  "parts-counter": {
+    "title": "Радиорынок: another, other, the other и others",
+    "rule": "Another просит ещё один предмет. Other стоит перед существительным; others его заменяет во множественном числе. The other указывает на оставшийся известный предмет, the others — на остаток названной группы.",
+    "formula": "another + singular noun · other + plural noun · the other (one) · others",
+    "example": "Have you got another belt in this size?",
+    "example2": "Do you sell other sizes?",
+    "negative": "The other belt doesn’t fit either.",
+    "question": "Could I try the other belt?",
+    "term": "a drive belt",
+    "translation": "приводной ремень",
+    "memory": "Любой ещё один — another. Конкретный оставшийся — the other. Не повторяем множественное существительное — others.",
+    "contrast": "[[Can I try another belt?]] — любой ещё один. [[Can I try the other belt?]] — точно оставшийся из пары.",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "На витрине ровно два ремня. Первый уже проверили. Как попросить именно оставшийся?",
+        "answer": "Could I try the other belt?",
+        "options": [
+          "Can I try other belts?",
+          "Could I try the other belt?",
+          "Could I try another size?"
+        ]
+      },
+      {
+        "kind": "text",
+        "prompt": "Первый ремень порвался. Нужен любой ещё один такого же размера. Впишите слово: Have you got ___ belt in this size?",
+        "answer": "another"
+      },
+      {
+        "kind": "order",
+        "prompt": "Соберите вопрос: у вас есть другие размеры?",
+        "answer": "Do you sell other sizes?",
+        "options": [
+          "other",
+          "sell",
+          "sizes?",
+          "Do you"
+        ]
+      },
+      {
+        "kind": "match",
+        "prompt": "Соедините фразу с ситуацией.",
+        "answer": "another key|the other key|others",
+        "options": [
+          "others",
+          "another key",
+          "the other key"
+        ],
+        "targets": [
+          "Нужен ещё один ключ, любой подходящий.",
+          "Было два ключа. Нужен конкретно оставшийся.",
+          "Часть ключей латунная; другие стальные. Слово keys уже названо."
+        ]
+      },
+      {
+        "kind": "choice",
+        "prompt": "На столе пять ремней; один вы взяли, а все остальные оставили. Как сказать именно про остаток этой группы?",
+        "answer": "I took one; the others stayed on the table.",
+        "options": [
+          "I took one; others stayed on the table.",
+          "I took one; the others stayed on the table.",
+          "I took one; the other stayed on the table."
+        ]
+      }
+    ]
   }
 }

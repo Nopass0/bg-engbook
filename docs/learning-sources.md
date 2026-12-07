@@ -218,3 +218,9 @@
 
 - [British Council — Modals: deductions about the past](https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-deductions-about-past): сильный вывод, возможная версия и исключение версии по фактам; форма modal + have + past participle.
 - Опора: причастия, прошедшее и простое чтение времени на часах. Результат: сформулировать вывод разной силы, назвать подтверждающую улику и не перепутать предположение с фактом. Глава факультативна; все снимки, улики и реплики авторские и вымышленные.
+
+### Радиорынок: ещё один или оставшийся
+
+- [Cambridge English Grammar Today — Other, others, the other or another?](https://dictionary.cambridge.org/grammar/british-grammar/other-others-the-other-or-another): различие между определителем перед существительным и местоимением; отдельный случай another перед числом.
+- [Council of Europe, CEFR Companion Volume — Obtaining goods and services](https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4#page=78): выбор и уточнение товара в бытовой ситуации. B1 здесь — уровень учебной задачи, а не сертификация отдельного правила.
+- Авторская сцена: покупатель сравнивает два приводных ремня, уточняет другие размеры, затем покупает, резервирует или идёт к другому прилавку. Примеры и все упражнения оригинальные.
