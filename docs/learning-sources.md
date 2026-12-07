@@ -191,3 +191,13 @@
 - Маршрут и правила пункта вымышлены. В реальности материалы принимают по
   местным правилам. Урок факультативный; открытое задание сверяется локально,
   серверный тест не переставляет обязательные этапы.
+
+### На ярмарке пластинок: So do I и Neither can I (B1)
+
+- Результат: коротко подтвердить общее предпочтение, опыт или ограничение
+  и выбрать вспомогательный глагол. Опора: present/past simple, be и can.
+- [Cambridge Grammar: So am I, so do I, neither do I](https://dictionary.cambridge.org/grammar/british-grammar/so-do-i-neither-do-i)
+  и [British Council: Short forms](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/short-forms):
+  порядок слов, замена смыслового глагола do/did и согласие с отрицанием.
+- Пластинки, реплики и упражнения вымышлены; покупка не требуется. Глава
+  факультативная, открытый ответ сверяется по критериям локально.
