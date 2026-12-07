@@ -224,3 +224,12 @@
 - [Cambridge English Grammar Today — Other, others, the other or another?](https://dictionary.cambridge.org/grammar/british-grammar/other-others-the-other-or-another): различие между определителем перед существительным и местоимением; отдельный случай another перед числом.
 - [Council of Europe, CEFR Companion Volume — Obtaining goods and services](https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4#page=78): выбор и уточнение товара в бытовой ситуации. B1 здесь — уровень учебной задачи, а не сертификация отдельного правила.
 - Авторская сцена: покупатель сравнивает два приводных ремня, уточняет другие размеры, затем покупает, резервирует или идёт к другому прилавку. Примеры и все упражнения оригинальные.
+
+### Прокат на катке: as … as и not as … as (A2+)
+
+[Cambridge English Grammar Today: comparisons of equality](https://dictionary.cambridge.org/grammar/british-grammar/comparisons).
+Равное качество и равный способ действия различаем через прилагательное и
+наречие, а количество через much с неисчисляемым и many со счётным
+существительным. В разговоре показываем распространённое not as … as.
+Опорные знания: be, обычная форма прилагательного и базовая лексика одежды.
+Бесплатная практика не меняет обязательный маршрут.

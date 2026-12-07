@@ -1240,5 +1240,47 @@
       "alt": "Отдельный пакет с ремнём помечен RESERVED."
     },
     "example": "Could you set this belt aside until noon?"
+  },
+  "a rental desk": {
+    "image": {
+      "src": "/art/ice-rink/desk.webp",
+      "alt": "За стойкой с табличкой RENTAL DESK стоят ряды коньков."
+    },
+    "example": "The rental desk is next to the entrance."
+  },
+  "a lace": {
+    "image": {
+      "src": "/art/ice-rink/lace.webp",
+      "alt": "Светлый шнурок крупным планом продет сквозь люверсы."
+    },
+    "example": "One lace is missing from this skate."
+  },
+  "an eyelet": {
+    "image": {
+      "src": "/art/ice-rink/eyelet.webp",
+      "alt": "Один круглый металлический люверс выделен на ботинке."
+    },
+    "example": "Put the lace through this eyelet."
+  },
+  "a skate guard": {
+    "image": {
+      "src": "/art/ice-rink/guard.webp",
+      "alt": "На лезвие ботинка надет бирюзовый защитный чехол."
+    },
+    "example": "Put a skate guard on before you leave the mat."
+  },
+  "snug": {
+    "image": {
+      "src": "/art/ice-rink/snug.webp",
+      "alt": "Мягкая подкладка облегает пятку без сдавливания."
+    },
+    "example": "The boot feels snug, not painful."
+  },
+  "to sit this one out": {
+    "image": {
+      "src": "/art/ice-rink/sit-out.webp",
+      "alt": "Зритель с шарфом сидит на скамейке рядом с катком."
+    },
+    "example": "I’ll sit this one out and watch from the bench."
   }
 }

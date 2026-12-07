@@ -3019,5 +3019,72 @@
         ]
       }
     ]
+  },
+  "ice-rink": {
+    "title": "Прокат на катке: as … as и not as … as",
+    "rule": "Сравнивайте один признак за раз: as + признак + as показывает равенство, not as + признак + as — меньшую степень. Между as остаётся обычная форма слова.",
+    "formula": "as + adjective/adverb + as · not as + adjective/adverb + as · as much/many + noun + as",
+    "example": "The blue skates are as light as the black ones.",
+    "example2": "These laces slide as easily as the old ones.",
+    "negative": "The blue skates aren’t as stiff as the black ones.",
+    "question": "Are they as comfortable as your own skates?",
+    "term": "a rental desk",
+    "translation": "стойка проката",
+    "memory": "Два as обрамляют признак. not сначала сообщает, что до той же отметки не дошли.",
+    "contrast": "[[The blue skates are as light as the black ones.]] Вес одинаковый. [[They aren’t as stiff as the black ones.]] По жёсткости синие уступают.",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "На весах две пары показывают одинаковый вес. Как это сказать?",
+        "answer": "The blue skates are as light as the black ones.",
+        "options": [
+          "The blue skates are as light as the black ones.",
+          "The blue skates are as lighter as the black ones.",
+          "The blue skates are as light than the black ones."
+        ]
+      },
+      {
+        "kind": "text",
+        "prompt": "Вставьте одно слово: The blue skates aren’t as stiff ___ the black ones.",
+        "answer": "as"
+      },
+      {
+        "kind": "order",
+        "prompt": "Соберите: Эти шнурки скользят так же легко, как старые.",
+        "answer": "These laces slide as easily as the old ones.",
+        "options": [
+          "the old ones.",
+          "as easily as",
+          "slide",
+          "These laces"
+        ]
+      },
+      {
+        "kind": "match",
+        "prompt": "Соотнесите наблюдение и то, что в нём сравнивают.",
+        "answer": "as light as|not as stiff as|as much room as",
+        "options": [
+          "not as stiff as",
+          "as much room as",
+          "as light as"
+        ],
+        "targets": [
+          "Вес одинаковый.",
+          "Новая пара менее жёсткая.",
+          "Внутри столько же свободного места."
+        ]
+      },
+      {
+        "kind": "choice",
+        "prompt": "Вы сравниваете число люверсов, а не свободное место. Как сказать, что их поровну?",
+        "answer": "These have as many eyelets as my own skates.",
+        "options": [
+          "These have as much eyelets as my own skates.",
+          "These have as many eyelets as my own skates.",
+          "These have as many eyelets than my own skates."
+        ]
+      }
+    ]
   }
 }
