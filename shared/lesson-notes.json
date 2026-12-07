@@ -4580,5 +4580,120 @@
       "criteria": "Назовите конкретный остаток пары через **the other (cable)**, затем попросите **other lengths**. Обе фразы должны относиться к одному разговору.",
       "example": "Could I try the other cable? Do you have any other lengths if this one is too short?"
     }
+  },
+  "ice-rink": {
+    "heading": "Равны по одному признаку, но не обязательно по всем",
+    "paragraphs": [
+      "На катке Мина даёт вам две пары примерить. По весу они одинаковые, но одна пара жёстче. Не говорите просто **the same**: назовите признак, по которому они совпадают.",
+      "[[The blue skates are as light as the black ones.]] После первого **as** ставим **light**, после второго — то, с чем сравниваем. Пара **ones** здесь заменяет **skates**, чтобы не повторять слово.",
+      "[[The blue skates aren’t as stiff as the black ones.]] Это не просто «другие коньки». Синие именно менее жёсткие. Если поменять группы местами, утверждение уже не будет верным.",
+      "Уточните, что сравниваете: лёгкость вещи (**light**), лёгкость движения (**easily**) или количество (**much room**, **many eyelets**).",
+      "Частые ошибки: **as lighter as** и **as light than**. С **as … as** используйте **light**; отдельно можно сказать **lighter than**, если одна пара действительно легче."
+    ],
+    "patterns": [
+      {
+        "label": "as + прилагательное + as",
+        "example": "The blue skates are as light as the black ones.",
+        "explanation": "Вес одинаковый, не всё остальное. **As light as**, не **as lighter as**: сравнительная форма с **-er** здесь не нужна.",
+        "image": {
+          "src": "/art/ice-rink/equal.webp",
+          "alt": "Две пары коньков на весах одинаковой высоты."
+        }
+      },
+      {
+        "label": "not as + прилагательное + as",
+        "example": "The blue skates aren’t as stiff as the black ones.",
+        "explanation": "Синие коньки менее жёсткие. Не ставьте **than** после **not as stiff**. В русском переводе можно сказать «не такие жёсткие, как».",
+        "image": {
+          "src": "/art/ice-rink/stiff.webp",
+          "alt": "Голенище синих коньков сгибается больше при одном и том же нажатии."
+        }
+      },
+      {
+        "label": "as + наречие + as",
+        "example": "These laces slide as easily as the old ones.",
+        "explanation": "**Easily** рассказывает, как движутся шнурки. Если сравниваем сам предмет, нужно прилагательное: [[These laces are as smooth as the old ones.]]",
+        "image": {
+          "src": "/art/ice-rink/easily.webp",
+          "alt": "Две дорожки шнурков проводят стрелки к одной метке движения."
+        }
+      },
+      {
+        "label": "as much + неисчисляемое + as",
+        "example": "This pair has as much room as my own skates.",
+        "explanation": "**Room** здесь означает свободное место, а не комнату. Перед таким значением используйте **much**. Если считаете предметы, берите **many**: [[Both pairs have as many eyelets as the sample pair.]]",
+        "image": {
+          "src": "/art/ice-rink/room.webp",
+          "alt": "Промежутки внутри двух ботинок отмечены одинаковыми мерками."
+        }
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "a rental desk",
+        "translation": "стойка проката",
+        "example": "The rental desk is next to the entrance.",
+        "image": {
+          "src": "/art/ice-rink/desk.webp",
+          "alt": "За стойкой с табличкой RENTAL DESK стоят ряды коньков."
+        }
+      },
+      {
+        "term": "a lace",
+        "translation": "шнурок",
+        "example": "One lace is missing from this skate.",
+        "image": {
+          "src": "/art/ice-rink/lace.webp",
+          "alt": "Светлый шнурок крупным планом продет сквозь люверсы."
+        }
+      },
+      {
+        "term": "an eyelet",
+        "translation": "люверс, отверстие для шнурка",
+        "example": "Put the lace through this eyelet.",
+        "image": {
+          "src": "/art/ice-rink/eyelet.webp",
+          "alt": "Один круглый металлический люверс выделен на ботинке."
+        }
+      },
+      {
+        "term": "a skate guard",
+        "translation": "защитный чехол на лезвие конька",
+        "example": "Put a skate guard on before you leave the mat.",
+        "image": {
+          "src": "/art/ice-rink/guard.webp",
+          "alt": "На лезвие ботинка надет бирюзовый защитный чехол."
+        }
+      },
+      {
+        "term": "snug",
+        "translation": "плотно сидящий, но не давящий",
+        "example": "The boot feels snug, not painful.",
+        "image": {
+          "src": "/art/ice-rink/snug.webp",
+          "alt": "Мягкая подкладка облегает пятку без сдавливания."
+        }
+      },
+      {
+        "term": "to sit this one out",
+        "translation": "пропустить этот раз",
+        "example": "I’ll sit this one out and watch from the bench.",
+        "image": {
+          "src": "/art/ice-rink/sit-out.webp",
+          "alt": "Зритель с шарфом сидит на скамейке рядом с катком."
+        }
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "Отметьте признак между двумя as",
+        "description": "Равенство — as [признак] as. Меньшая степень — not as [признак] as. not меняет утверждение, но не порядок сравнения."
+      }
+    ],
+    "free": {
+      "prompt": "Две пары роликов весят одинаково, но прокатные менее удобны, чем ваши. Напишите две реплики сотруднику и попросите другую пару.",
+      "criteria": "Сформулируйте одно равенство через **as light as**, одно различие через **not as comfortable as**. Сохраните порядок пар и не ставьте than.",
+      "example": "These roller skates are as light as mine, but they aren’t as comfortable as mine. Could I try a different pair?"
+    }
   }
 }
