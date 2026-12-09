@@ -3086,5 +3086,72 @@
         ]
       }
     ]
+  },
+  "gallery-opening": {
+    "title": "Перед открытием выставки: Having checked…",
+    "rule": "Начальное Having + V3 показывает уже завершённое первое действие. Его исполнитель совпадает с подлежащим после запятой. Если действуют разные люди, оставьте After + подлежащее + глагол.",
+    "formula": "Having + past participle, subject + verb · After + subject + verb, subject + verb",
+    "example": "Having checked the loan list, I signed the condition sheet.",
+    "example2": "Holding the caption strip against the wall, I checked the height.",
+    "negative": "Not having checked the frame, I left the print in the crate.",
+    "question": "Who checked the seal before the crate was opened?",
+    "term": "a caption strip",
+    "translation": "полоска с подписью",
+    "memory": "Две отметки на линии времени, один исполнитель. Если человек меняется, назовите обоих.",
+    "contrast": "[[Having checked the seal, Maya opened the crate.]] Майя сделала оба действия. [[After Maya checked the seal, I opened the crate.]] Проверила Майя, открыл я.",
+    "premium": false,
+    "questions": [
+      {
+        "kind": "choice",
+        "prompt": "Сначала Майя проверила пломбу, затем сама открыла ящик. Выберите точную запись.",
+        "answer": "Having checked the seal, Maya opened the crate.",
+        "options": [
+          "Having checked the seal, Maya opened the crate.",
+          "Having checked the seal, the crate was opened.",
+          "Having opened the crate, Maya checked the seal."
+        ]
+      },
+      {
+        "kind": "text",
+        "prompt": "Вставьте одно слово: Having ___ the frame, I signed the condition sheet. (check)",
+        "answer": "checked"
+      },
+      {
+        "kind": "order",
+        "prompt": "Соберите: Закончив сверку списка, я подписал лист состояния.",
+        "answer": "Having checked the loan list, I signed the condition sheet.",
+        "options": [
+          "I signed",
+          "the condition sheet.",
+          "the loan list,",
+          "Having checked"
+        ]
+      },
+      {
+        "kind": "match",
+        "prompt": "Соотнесите запись и смысл первого действия.",
+        "answer": "Having checked|Holding|After Maya checked",
+        "options": [
+          "Holding",
+          "After Maya checked",
+          "Having checked"
+        ],
+        "targets": [
+          "Я уже закончил проверку и перехожу к следующему действию.",
+          "Я продолжаю держать полоску во время замера.",
+          "Майя проверила, но следующее действие делаю я."
+        ]
+      },
+      {
+        "kind": "choice",
+        "prompt": "Майя проверила пломбу; я открыл ящик. Как назвать обоих исполнителей?",
+        "answer": "After Maya checked the seal, I opened the crate.",
+        "options": [
+          "Having checked the seal, I opened the crate.",
+          "After Maya checked the seal, I opened the crate.",
+          "Holding the seal, I opened the crate."
+        ]
+      }
+    ]
   }
 }

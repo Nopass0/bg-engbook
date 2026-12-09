@@ -1282,5 +1282,47 @@
       "alt": "Зритель с шарфом сидит на скамейке рядом с катком."
     },
     "example": "I’ll sit this one out and watch from the bench."
+  },
+  "a caption strip": {
+    "image": {
+      "src": "/art/gallery-opening/caption.webp",
+      "alt": "Узкая полоска с подписью прикладывается под синей гравюрой."
+    },
+    "example": "The caption strip goes below the print."
+  },
+  "a crate seal": {
+    "image": {
+      "src": "/art/gallery-opening/seal.webp",
+      "alt": "Пронумерованная пломба соединяет крышку и стенку ящика."
+    },
+    "example": "The crate seal was intact when the print arrived."
+  },
+  "a condition sheet": {
+    "image": {
+      "src": "/art/gallery-opening/sheet.webp",
+      "alt": "На листе состояния отмечен загнутый угол гравюры."
+    },
+    "example": "Maya noted the bent corner on the condition sheet."
+  },
+  "a spare mount": {
+    "image": {
+      "src": "/art/gallery-opening/mount.webp",
+      "alt": "Запасное светлое паспарту лежит в выдвижном плоском ящике."
+    },
+    "example": "There is a spare mount in the flat drawer."
+  },
+  "to hold back a piece": {
+    "image": {
+      "src": "/art/gallery-opening/hold.webp",
+      "alt": "Одна работа остаётся на мягкой подставке за закрытой дверью."
+    },
+    "example": "Let’s hold back this piece until we can check the frame."
+  },
+  "to sign off on something": {
+    "image": {
+      "src": "/art/gallery-opening/sign.webp",
+      "alt": "Куратор подписывает финальный лист готовности экспозиции."
+    },
+    "example": "Only Maya can sign off on the final display."
   }
 }

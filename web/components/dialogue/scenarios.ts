@@ -1,3 +1,4 @@
+import { galleryOpeningScenario } from "./gallery-opening-scenario";
 import { iceRinkScenario } from "./ice-rink-scenario";
 import { partsCounterScenario } from "./parts-counter-scenario";
 import { trailCameraScenario } from "./trail-camera-scenario";
@@ -52,6 +53,7 @@ export const scenarios = {
   "trail-camera": trailCameraScenario,
   "parts-counter": partsCounterScenario,
   "ice-rink": iceRinkScenario,
+  "gallery-opening": galleryOpeningScenario,
   "observatory-night": observatoryScenario,
   "night-bus": nightBusScenario,
   "shift-handover": handoverScenario,

@@ -4695,5 +4695,120 @@
       "criteria": "Сформулируйте одно равенство через **as light as**, одно различие через **not as comfortable as**. Сохраните порядок пар и не ставьте than.",
       "example": "These roller skates are as light as mine, but they aren’t as comfortable as mine. Could I try a different pair?"
     }
+  },
+  "gallery-opening": {
+    "heading": "Сначала сверка, потом подпись. Кто сделал оба действия?",
+    "paragraphs": [
+      "Временная выставка откроется в шесть. У вас две гравюры: одна уже сверена, у другой на рамке заметна царапина. В журнале нужен не пересказ всего дня, а понятный порядок действий и имя ответственного.",
+      "[[Having checked the loan list, I signed the condition sheet.]] Форма **having + V3** делает завершённость явной. Она не задаёт время всей фразы: в нашем примере прошедшее выражает **signed**.",
+      "Прочтите главную часть после запятой: [[I signed the condition sheet.]] Подлежащее **I** относится и к проверке. Сравните [[After Maya checked the list, I signed the condition sheet.]] Так вы не присваиваете чужую проверку себе.",
+      "[[Holding the caption strip against the wall, I checked the height.]] Здесь полоска у меня в руках во время замера. У формы **-ing** есть и другие значения, но в этой сцене важна именно одновременность.",
+      "В живой речи вариант [[After I checked the loan list, I signed the condition sheet.]] часто звучит проще. Сжатое having удобно в заметке. Ни одна конструкция не означает, что спорный экспонат автоматически разрешено выставлять."
+    ],
+    "patterns": [
+      {
+        "label": "Having + V3: сначала закончить",
+        "example": "Having checked the loan list, I signed the condition sheet.",
+        "explanation": "Проверка закончилась **до** подписи, и оба действия сделал **I**. Это сжатый письменный вариант: [[After I checked the loan list, I signed the condition sheet.]]",
+        "image": {
+          "src": "/art/gallery-opening/sequence.webp",
+          "alt": "Отметка завершённой проверки стоит левее подписи на временной линии."
+        }
+      },
+      {
+        "label": "V-ing: действие или состояние на фоне",
+        "example": "Holding the caption strip against the wall, I checked the height.",
+        "explanation": "Я держу полоску с подписью и **в тот же момент** проверяю высоту. Не добавляйте having, если хотите показать, что первое действие продолжается.",
+        "image": {
+          "src": "/art/gallery-opening/overlap.webp",
+          "alt": "Две полосы на схеме перекрываются: подпись держат во время замера."
+        }
+      },
+      {
+        "label": "Один и тот же исполнитель",
+        "example": "Having checked the seal, Maya opened the crate.",
+        "explanation": "Кто проверил пломбу? **Maya**. Поставьте исполнителя сразу после запятой. [[Having checked the seal, the crate was opened.]] В таком виде выходит, будто коробка проверила пломбу.",
+        "image": {
+          "src": "/art/gallery-opening/actor.webp",
+          "alt": "Один сотрудник связан стрелками и с пломбой, и с открытием ящика."
+        }
+      },
+      {
+        "label": "After + подлежащее: исполнители разные",
+        "example": "After Maya checked the seal, I opened the crate.",
+        "explanation": "Когда первую и вторую операции делают разные люди, назовите обоих. Не сжимайте две части в having, иначе действие перейдёт к подлежащему главной части.",
+        "image": {
+          "src": "/art/gallery-opening/handoff.webp",
+          "alt": "Слева Майя проверяет пломбу; справа другой сотрудник открывает ящик."
+        }
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "a caption strip",
+        "translation": "полоска с подписью",
+        "example": "The caption strip goes below the print.",
+        "image": {
+          "src": "/art/gallery-opening/caption.webp",
+          "alt": "Узкая полоска с подписью прикладывается под синей гравюрой."
+        }
+      },
+      {
+        "term": "a crate seal",
+        "translation": "контрольная пломба на ящике",
+        "example": "The crate seal was intact when the print arrived.",
+        "image": {
+          "src": "/art/gallery-opening/seal.webp",
+          "alt": "Пронумерованная пломба соединяет крышку и стенку ящика."
+        }
+      },
+      {
+        "term": "a condition sheet",
+        "translation": "лист состояния экспоната",
+        "example": "Maya noted the bent corner on the condition sheet.",
+        "image": {
+          "src": "/art/gallery-opening/sheet.webp",
+          "alt": "На листе состояния отмечен загнутый угол гравюры."
+        }
+      },
+      {
+        "term": "a spare mount",
+        "translation": "запасное паспарту",
+        "example": "There is a spare mount in the flat drawer.",
+        "image": {
+          "src": "/art/gallery-opening/mount.webp",
+          "alt": "Запасное светлое паспарту лежит в выдвижном плоском ящике."
+        }
+      },
+      {
+        "term": "to hold back a piece",
+        "translation": "временно не выставлять работу",
+        "example": "Let’s hold back this piece until we can check the frame.",
+        "image": {
+          "src": "/art/gallery-opening/hold.webp",
+          "alt": "Одна работа остаётся на мягкой подставке за закрытой дверью."
+        }
+      },
+      {
+        "term": "to sign off on something",
+        "translation": "официально утвердить что-то",
+        "example": "Only Maya can sign off on the final display.",
+        "image": {
+          "src": "/art/gallery-opening/sign.webp",
+          "alt": "Куратор подписывает финальный лист готовности экспозиции."
+        }
+      }
+    ],
+    "mnemonics": [
+      {
+        "title": "Две отметки, один ключ от ящика",
+        "description": "У having исполнитель общий. Если ключ передали другому, напишите After с двумя явно названными людьми."
+      }
+    ],
+    "free": {
+      "prompt": "Напишите сменщику две строки. Вы сначала проверили крепление, потом повесили подпись. Майя отдельно проверила рамку, а вы решили пока не выставлять вторую работу.",
+      "criteria": "В первой строке есть **Having + V3** и один исполнитель. Во второй есть **After** и два названных исполнителя. Не обещайте, что вторая работа уже на стене.",
+      "example": "Having checked the mounting, I put up the caption. After Maya checked the frame, I held back the second piece."
+    }
   }
 }
