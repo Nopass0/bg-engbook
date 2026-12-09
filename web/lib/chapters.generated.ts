@@ -500,6 +500,16 @@ export const chapters:ChapterNode[]=[
           "order": 32
         },
         "id": "communication/ice-rink"
+      },
+      {
+        "meta": {
+          "title": "Перед открытием выставки: Having checked…",
+          "icon": "BookOpen",
+          "tag": "B2",
+          "lesson": "gallery-opening",
+          "order": 33
+        },
+        "id": "communication/gallery-opening"
       }
     ]
   }
@@ -515,6 +525,7 @@ export const pages:Record<string,ComponentType<{id:string}>>={"basics/first-step
 "communication/discord-chat": dynamic(() => import("../chapters/communication/discord-chat")),
 "communication/event-radio": dynamic(() => import("../chapters/communication/event-radio")),
 "communication/film-night": dynamic(() => import("../chapters/communication/film-night")),
+"communication/gallery-opening": dynamic(() => import("../chapters/communication/gallery-opening")),
 "communication/hotel-late-arrival": dynamic(() => import("../chapters/communication/hotel-late-arrival")),
 "communication/ice-rink": dynamic(() => import("../chapters/communication/ice-rink")),
 "communication/lan-gear": dynamic(() => import("../chapters/communication/lan-gear")),
